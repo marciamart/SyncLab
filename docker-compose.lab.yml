@@ -1,0 +1,52 @@
+# SyncLab - deploy em uma maquina do laboratorio (um unico container).
+#
+#   Subir:                 docker compose -f docker-compose.lab.yml up -d --build
+#   Subir com tunel:       docker compose -f docker-compose.lab.yml --profile tunnel up -d --build
+#   Ver link do tunel:     docker compose -f docker-compose.lab.yml logs cloudflared
+#
+# Normalmente quem roda isso e o deploy-lab.ps1.
+
+# Nome proprio: sem ele, o projeto herdaria o nome da pasta e se misturaria com o
+# docker-compose.yml de desenvolvimento (um apagaria os containers do outro).
+name: synclab-lab
+
+services:
+  synclab:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: synclab:lab
+    container_name: synclab
+    restart: unless-stopped
+    env_file:
+      - .env
+    ports:
+      - "${SYNCLAB_PORT:-8080}:10000"
+    volumes:
+      - synclab-data:/srv/data
+      # CSVs das rodadas de teste (protocolo de testes) direto na pasta do projeto.
+      - ./resultados:/srv/data/metrics
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "http://localhost:10000/health"]
+      interval: 30s
+      timeout: 5s
+      retries: 5
+      start_period: 30s
+
+  # Opcional: link HTTPS publico (*.trycloudflare.com) sem abrir portas no roteador.
+  # O link muda a cada reinicio do container; para um endereco fixo, crie um tunel
+  # nomeado no painel da Cloudflare e troque o command por:
+  #   tunnel --no-autoupdate run --token ${CLOUDFLARE_TUNNEL_TOKEN}
+  cloudflared:
+    image: cloudflare/cloudflared:2025.8.1
+    container_name: synclab-tunnel
+    restart: unless-stopped
+    profiles: ["tunnel"]
+    command: tunnel --no-autoupdate --url http://synclab:10000
+    depends_on:
+      synclab:
+        condition: service_healthy
+
+volumes:
+  synclab-data:
+    name: synclab-data

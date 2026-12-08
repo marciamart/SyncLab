@@ -1,0 +1,7 @@
+---
+- name: SyncLab - Ping de conectividade em todas as maquinas
+  hosts: all
+  gather_facts: false
+  tasks:
+    - name: Testar conectividade via modulo ping
+      ansible.windows.win_ping:

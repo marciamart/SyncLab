@@ -1,0 +1,105 @@
+{
+  "run_id": "7cf1a805-311d-41e4-a157-6ab1cdb56edc",
+  "experiment": "E1",
+  "timestamp": "2026-11-17T17:51:54.020Z",
+  "host": {
+    "so": "Windows-10-10.0.26300-SP0",
+    "python": "3.10.11",
+    "maquina": "AMD64",
+    "cpu": "13th Gen Intel(R) Core(TM) i5-13450HX",
+    "nucleos": 10,
+    "threads": 16,
+    "ram_gb": 15.7,
+    "so_nome": "Microsoft Windows 11 Pro",
+    "so_versao": "10.0.26300",
+    "so_build": "26300"
+  },
+  "git": {
+    "commit": "9bd65f02fec349e1767db3c8b80f2993929fe82d",
+    "branch": "main",
+    "arvore_suja": true
+  },
+  "llm": {
+    "provedor": "openai",
+    "modelo": "gpt-4o-mini",
+    "temperatura": [
+      0.2
+    ],
+    "response_format": "json_object",
+    "timeout_s": 45
+  },
+  "internet": {
+    "velocidade_internet_download_mbps": null,
+    "velocidade_internet_upload_mbps": null,
+    "como_medida": "ex.: speedtest.net no host, antes da bateria",
+    "observacoes": ""
+  },
+  "config_avaliacao": {
+    "_comentario": "Parametros da avaliacao (protocolo spec/PROTOCOLO_AVALIACAO.md). Edite antes de cada bateria; o arquivo e copiado para os metadados do ambiente.",
+    "api_url": "http://localhost:8000",
+    "backend_container": "synclab-backend",
+    "inventory_in_container": "/srv/data/inventory/inventory.yml",
+    "hypervisor": "auto",
+    "snapshots": {
+      "base_limpa": "base-limpa",
+      "pos_onboarding": "pos-onboarding"
+    },
+    "vms": [
+      {
+        "name": "LAB-PC01",
+        "hostname": "LAB-PC01",
+        "ip": "192.168.0.201",
+        "machine_uuid": ""
+      },
+      {
+        "name": "LAB-PC02",
+        "hostname": "LAB-PC02",
+        "ip": "192.168.0.202",
+        "machine_uuid": ""
+      },
+      {
+        "name": "LAB-PC03",
+        "hostname": "LAB-PC03",
+        "ip": "192.168.0.203",
+        "machine_uuid": ""
+      }
+    ],
+    "e2": {
+      "cenarios_n_vms": [
+        1,
+        2,
+        3
+      ],
+      "repeticoes": 5,
+      "timeout_online_s": 900,
+      "timeout_sincronizacao_s": 5400,
+      "intervalo_poll_s": 5,
+      "espera_apos_online_s": 30
+    },
+    "e1": {
+      "repeticoes": 3,
+      "condicoes": [
+        "com_busca",
+        "so_llm"
+      ],
+      "pausa_entre_chamadas_s": 1.0
+    },
+    "ambiente": {
+      "velocidade_internet_download_mbps": null,
+      "velocidade_internet_upload_mbps": null,
+      "como_medida": "ex.: speedtest.net no host, antes da bateria",
+      "observacoes": ""
+    }
+  },
+  "synclab": {
+    "eval_mode_no_env_local": "true",
+    "heartbeat_offline_minutes": "30"
+  },
+  "condicoes": [
+    "com_busca",
+    "so_llm"
+  ],
+  "repeticoes": 1,
+  "entradas": 4,
+  "dry_run": true
+}

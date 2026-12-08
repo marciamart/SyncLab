@@ -1,0 +1,191 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="800" viewBox="0 0 1400 800" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#334155"/>
+    </marker>
+    <style>
+      .t  { font-size: 13px; fill: #1e293b; }
+      .ts { font-size: 11.5px; fill: #475569; }
+      .h  { font-size: 16px; font-weight: 700; fill: #0f172a; }
+      .hs { font-size: 12px; fill: #475569; }
+      .b  { font-weight: 600; }
+      .lbl{ font-size: 11.5px; fill: #334155; font-weight: 600; }
+      .ln { stroke: #334155; stroke-width: 1.8; fill: none; }
+    </style>
+  </defs>
+
+  <rect width="1400" height="800" fill="#ffffff"/>
+
+  <!-- Título -->
+  <text x="40" y="44" font-size="24" font-weight="700" fill="#0f172a">SyncLab · Arquitetura do sistema</text>
+  <text x="40" y="68" class="hs">Visão simplificada: frontend, backend, automação com Ansible e máquinas do laboratório</text>
+
+  <!-- ============ Usuário ============ -->
+  <rect x="40" y="330" width="170" height="110" rx="12" fill="#f1f5f9" stroke="#94a3b8"/>
+  <circle cx="125" cy="360" r="13" fill="#64748b"/>
+  <path d="M100,395 a25,20 0 0 1 50,0 z" fill="#64748b"/>
+  <text x="125" y="418" text-anchor="middle" class="t b">Administrador</text>
+  <text x="125" y="434" text-anchor="middle" class="ts">navegador web</text>
+
+  <!-- ============ Host Docker ============ -->
+  <rect x="250" y="95" width="700" height="650" rx="16" fill="#f8fafc" stroke="#94a3b8" stroke-dasharray="7 5"/>
+  <text x="270" y="122" class="t b" fill="#334155">Servidor · Docker Compose (rede sync-network)</text>
+
+  <!-- Frontend -->
+  <rect x="275" y="140" width="255" height="310" rx="12" fill="#eff6ff" stroke="#3b82f6" stroke-width="1.5"/>
+  <text x="292" y="167" class="h">vm-connect-hub</text>
+  <text x="292" y="186" class="hs">Frontend · React 19 · Vite</text>
+  <text x="292" y="202" class="hs">TanStack Router + Query</text>
+  <rect x="290" y="216" width="225" height="118" rx="8" fill="#ffffff" stroke="#bfdbfe"/>
+  <text x="302" y="236" class="t b">Páginas</text>
+  <text x="302" y="256" class="ts">• Login</text>
+  <text x="302" y="274" class="ts">• Onboarding (download do script)</text>
+  <text x="302" y="292" class="ts">• Dashboard e Status das máquinas</text>
+  <text x="302" y="310" class="ts">• Configurações (ferramentas /</text>
+  <text x="314" y="326" class="ts">sincronização)</text>
+  <rect x="290" y="344" width="225" height="42" rx="8" fill="#ffffff" stroke="#bfdbfe"/>
+  <text x="302" y="362" class="t b">Servidor Node (SSR)</text>
+  <text x="302" y="378" class="ts">porta 8080 · proxy de /api</text>
+  <text x="292" y="410" class="ts">Polling periódico (5s / 15s / 30s)</text>
+  <text x="292" y="428" class="ts">para status em tempo quase real</text>
+
+  <!-- Volumes -->
+  <rect x="275" y="490" width="255" height="230" rx="12" fill="#fefce8" stroke="#ca8a04" stroke-width="1.5"/>
+  <text x="292" y="517" class="h">Volumes Docker</text>
+  <text x="292" y="536" class="hs">persistidos em /srv/data</text>
+  <g class="ts">
+    <text x="302" y="566">▪ database   (SQLite app.db)</text>
+    <text x="302" y="590">▪ inventory  (inventory.yml)</text>
+    <text x="302" y="614">▪ playbooks  (playbooks gerados)</text>
+    <text x="302" y="638">▪ logs       (execuções Ansible)</text>
+    <text x="302" y="662">▪ ssh        (chave Ed25519)</text>
+  </g>
+
+  <!-- Backend -->
+  <rect x="580" y="140" width="345" height="580" rx="12" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.5"/>
+  <text x="597" y="167" class="h">vm-connect-api</text>
+  <text x="597" y="186" class="hs">Backend · FastAPI · Python 3.11 · porta 8000</text>
+
+  <text x="597" y="214" class="t b">API REST  /api/v1</text>
+  <g>
+    <rect x="597" y="224" width="152" height="50" rx="8" fill="#fff" stroke="#86efac"/>
+    <text x="609" y="245" class="t b">auth</text>
+    <text x="609" y="263" class="ts">login e sessões</text>
+
+    <rect x="757" y="224" width="152" height="50" rx="8" fill="#fff" stroke="#86efac"/>
+    <text x="769" y="245" class="t b">machines</text>
+    <text x="769" y="263" class="ts">registro · heartbeat</text>
+
+    <rect x="597" y="282" width="152" height="50" rx="8" fill="#fff" stroke="#86efac"/>
+    <text x="609" y="303" class="t b">bootstrap</text>
+    <text x="609" y="321" class="ts">chave pública · scripts</text>
+
+    <rect x="757" y="282" width="152" height="50" rx="8" fill="#fff" stroke="#86efac"/>
+    <text x="769" y="303" class="t b">sync</text>
+    <text x="769" y="321" class="ts">jobs de sincronização</text>
+
+    <rect x="597" y="340" width="312" height="50" rx="8" fill="#fff" stroke="#86efac"/>
+    <text x="609" y="361" class="t b">playbook_tools</text>
+    <text x="609" y="379" class="ts">catálogo de ferramentas + resolvedor de pacotes</text>
+  </g>
+
+  <rect x="597" y="410" width="312" height="148" rx="10" fill="#dcfce7" stroke="#16a34a"/>
+  <text x="609" y="432" class="t b">Motor de automação</text>
+  <text x="609" y="456" class="ts">1. Gerador de inventário dinâmico</text>
+  <text x="624" y="472" class="ts">(máquinas online → inventory.yml)</text>
+  <text x="609" y="494" class="ts">2. Gerador de playbooks (Chocolatey)</text>
+  <text x="609" y="516" class="ts">3. Ansible Runner</text>
+  <text x="624" y="532" class="ts">ansible-core + ansible.windows</text>
+  <text x="624" y="548" class="ts">logs em streaming</text>
+
+  <rect x="597" y="574" width="312" height="58" rx="10" fill="#fff" stroke="#86efac"/>
+  <text x="609" y="597" class="t b">Banco de dados SQLite</text>
+  <text x="609" y="616" class="ts">usuários · sessões · máquinas · jobs · ferramentas</text>
+
+  <rect x="597" y="644" width="312" height="58" rx="10" fill="#fff" stroke="#86efac"/>
+  <text x="609" y="667" class="t b">Par de chaves SSH Ed25519</text>
+  <text x="609" y="686" class="ts">gerado automaticamente no primeiro uso</text>
+
+  <!-- ============ VMs Windows ============ -->
+  <rect x="1062" y="152" width="310" height="410" rx="12" fill="#faf5ff" stroke="#c4b5fd"/>
+  <rect x="1051" y="146" width="310" height="410" rx="12" fill="#faf5ff" stroke="#c4b5fd"/>
+  <rect x="1040" y="140" width="310" height="410" rx="12" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.5"/>
+  <text x="1057" y="167" class="h">Máquinas Windows</text>
+  <text x="1057" y="186" class="hs">laboratório (N máquinas)</text>
+
+  <rect x="1055" y="200" width="280" height="118" rx="8" fill="#fff" stroke="#ddd6fe"/>
+  <text x="1067" y="221" class="t b">SyncLab-Setup.ps1</text>
+  <text x="1067" y="238" class="ts">instalador executado uma vez</text>
+  <text x="1067" y="258" class="ts">• instala e configura OpenSSH Server</text>
+  <text x="1067" y="276" class="ts">• autoriza a chave pública do SyncLab</text>
+  <text x="1067" y="294" class="ts">• registra a máquina na API</text>
+  <text x="1067" y="312" class="ts">• instala o agente permanente</text>
+
+  <rect x="1055" y="328" width="280" height="100" rx="8" fill="#fff" stroke="#ddd6fe"/>
+  <text x="1067" y="349" class="t b">SyncLab-Agent.ps1</text>
+  <text x="1067" y="366" class="ts">tarefa agendada do Windows</text>
+  <text x="1067" y="386" class="ts">• heartbeat periódico</text>
+  <text x="1067" y="404" class="ts">• auto-reparo das tarefas</text>
+  <text x="1067" y="422" class="ts">• re-registro automático</text>
+
+  <rect x="1055" y="438" width="280" height="44" rx="8" fill="#fff" stroke="#ddd6fe"/>
+  <text x="1067" y="458" class="t b">OpenSSH Server · porta 22</text>
+  <text x="1067" y="474" class="ts">alvo das execuções do Ansible</text>
+
+  <rect x="1055" y="492" width="280" height="44" rx="8" fill="#fff" stroke="#ddd6fe"/>
+  <text x="1067" y="512" class="t b">Ferramentas instaladas</text>
+  <text x="1067" y="528" class="ts">via Chocolatey</text>
+
+  <!-- Internet -->
+  <rect x="1040" y="620" width="310" height="100" rx="12" fill="#fff7ed" stroke="#ea580c" stroke-width="1.5"/>
+  <text x="1057" y="648" class="h">Internet</text>
+  <text x="1057" y="670" class="ts">Repositório Chocolatey e fontes</text>
+  <text x="1057" y="688" class="ts">de pacotes (instaladores, metadados)</text>
+
+  <!-- ============ Setas ============ -->
+  <!-- Usuário -> Frontend -->
+  <line x1="210" y1="385" x2="273" y2="385" class="ln" marker-end="url(#ah)"/>
+  <text x="241" y="375" text-anchor="middle" class="lbl">HTTP</text>
+
+  <!-- Frontend -> Backend -->
+  <line x1="530" y1="300" x2="578" y2="300" class="ln" marker-end="url(#ah)"/>
+  <text x="554" y="290" text-anchor="middle" class="lbl">/api</text>
+  <text x="554" y="318" text-anchor="middle" class="lbl">REST</text>
+
+  <!-- Backend <-> Volumes -->
+  <line x1="580" y1="605" x2="532" y2="605" class="ln" marker-end="url(#ah)" marker-start="url(#ah)" stroke-dasharray="4 3"/>
+
+  <!-- VM -> Backend (registro/heartbeat) -->
+  <line x1="1040" y1="260" x2="927" y2="260" class="ln" marker-end="url(#ah)"/>
+  <text x="983" y="236" text-anchor="middle" class="lbl">chave pública</text>
+  <text x="983" y="250" text-anchor="middle" class="lbl">registro</text>
+  <text x="983" y="278" text-anchor="middle" class="lbl">heartbeat</text>
+  <text x="983" y="292" text-anchor="middle" class="lbl">(HTTP)</text>
+
+  <!-- Backend -> VM (Ansible SSH) -->
+  <line x1="909" y1="470" x2="1053" y2="470" class="ln" marker-end="url(#ah)" style="stroke:#7c3aed"/>
+  <text x="983" y="448" text-anchor="middle" class="lbl" fill="#6d28d9">Ansible</text>
+  <text x="983" y="462" text-anchor="middle" class="lbl" fill="#6d28d9">via SSH</text>
+  <text x="983" y="488" text-anchor="middle" class="lbl" fill="#6d28d9">chave Ed25519</text>
+
+  <!-- VM -> Internet -->
+  <line x1="1195" y1="550" x2="1195" y2="618" class="ln" marker-end="url(#ah)"/>
+  <text x="1205" y="590" class="lbl">choco install</text>
+
+  <!-- Backend -> Internet (resolvedor de pacotes) -->
+  <line x1="925" y1="670" x2="1038" y2="670" class="ln" style="stroke:#ea580c" stroke-dasharray="4 3" marker-end="url(#ah)"/>
+  <text x="981" y="660" text-anchor="middle" class="lbl" fill="#c2410c">resolvedor</text>
+  <text x="981" y="688" text-anchor="middle" class="lbl" fill="#c2410c">de pacotes</text>
+
+  <!-- Legenda -->
+  <g transform="translate(40,768)">
+    <line x1="0" y1="0" x2="30" y2="0" class="ln" marker-end="url(#ah)"/>
+    <text x="38" y="4" class="ts">requisição HTTP</text>
+    <line x1="160" y1="0" x2="190" y2="0" class="ln" style="stroke:#7c3aed" marker-end="url(#ah)"/>
+    <text x="198" y="4" class="ts">automação Ansible / SSH</text>
+    <line x1="370" y1="0" x2="400" y2="0" class="ln" style="stroke:#ea580c" stroke-dasharray="4 3" marker-end="url(#ah)"/>
+    <text x="408" y="4" class="ts">busca de pacotes (resolvedor)</text>
+    <line x1="600" y1="0" x2="630" y2="0" class="ln" stroke-dasharray="4 3" marker-end="url(#ah)" marker-start="url(#ah)"/>
+    <text x="638" y="4" class="ts">persistência em volume</text>
+  </g>
+</svg>

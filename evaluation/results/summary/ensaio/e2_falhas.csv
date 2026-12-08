@@ -1,0 +1,2 @@
+run_id,host,ferramenta,status_validacao,mensagem_erro
+3e8379c0-5ddd-4b81-913a-b44e80306a0a,LAB-PC01,postgresql,failed,- postgresql18 (exited 1) - Error while running 'C:\ProgramData\chocolatey\lib\postgresql18\tools\chocolateyInstall.ps1'.

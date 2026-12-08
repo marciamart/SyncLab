@@ -1,0 +1,26 @@
+.venv/
+__pycache__/
+*.pyc
+app/database/*.db
+
+# Chave SSH real gerada localmente pelo backend (app/bootstrap/keys.py) para
+# conectar nas VMs de laboratório — nunca deve ir para o repositório.
+app/ssh/
+*.pem
+id_ed25519
+id_ed25519.pub
+id_rsa
+id_rsa.pub
+
+# Estado de runtime gerado localmente ao rodar a API fora do Docker (inventário
+# dinâmico com IPs/hostnames reais de VMs testadas, known_hosts, caminho local
+# da máquina). Nunca versionar — equivalente ao volume /srv/data do container.
+app/ansible/inventory/
+app/ansible/ssh/
+
+# Artefatos de execução de teste (bancos sqlite temporários e diretórios
+# ansible_* gerados a cada rodada de pytest — não são fixtures versionadas).
+.pytest_cache/
+tests/data/*.db
+tests/data/ansible_*/
+tmp_ansible_lint/

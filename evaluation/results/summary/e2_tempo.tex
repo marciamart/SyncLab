@@ -1,0 +1,20 @@
+% Gerado por evaluation/scripts/analyze.py em 2026-11-30T13:30:28.263Z
+% Requer \usepackage{booktabs}
+\begin{table}[htbp]
+  \centering
+  \caption{Tempo total de sincronização por número de máquinas}
+  \label{tab:e2-tempo}
+  \begin{tabular}{llrrrrr}
+    \toprule
+    $N$ (VMs) & Execução & Repetições & Média (min) & DP (min) & Mín. (min) & Máx. (min) \\
+    \midrule
+    1 & Primeira & 5 & 7,78 & 0,11 & 7,63 & 7,93 \\
+    1 & Reexecução & 5 & 3,37 & 0,03 & 3,33 & 3,41 \\
+    2 & Primeira & 5 & 8,77 & 0,22 & 8,63 & 9,17 \\
+    2 & Reexecução & 5 & 4,68 & 0,12 & 4,54 & 4,80 \\
+    3 & Primeira & 5 & 8,55 & 1,50 & 6,14 & 9,79 \\
+    3 & Reexecução & 5 & 6,04 & 0,67 & 5,54 & 7,21 \\
+    \bottomrule
+  \end{tabular}
+  \par\smallskip\footnotesize Tempo total: do início do primeiro host ao fim do último host da rodada (makespan).
+\end{table}

@@ -1,0 +1,12 @@
+.venv/
+.venv*/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+app/ansible/logs/*.log
+app/ansible/inventory/
+app/database/*.db
+tests/
+*.md

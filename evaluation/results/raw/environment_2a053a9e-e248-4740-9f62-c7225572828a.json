@@ -1,0 +1,178 @@
+{
+  "run_id": "2a053a9e-e248-4740-9f62-c7225572828a",
+  "experiment": "E2",
+  "timestamp": "2026-11-21T18:00:18.441Z",
+  "host": {
+    "so": "Windows-10-10.0.26300-SP0",
+    "python": "3.10.11",
+    "maquina": "AMD64",
+    "cpu": "13th Gen Intel(R) Core(TM) i5-13450HX",
+    "nucleos": 10,
+    "threads": 16,
+    "ram_gb": 15.7,
+    "so_nome": "Microsoft Windows 11 Pro",
+    "so_versao": "10.0.26300",
+    "so_build": "26300"
+  },
+  "git": {
+    "commit": "9bd65f02fec349e1767db3c8b80f2993929fe82d",
+    "branch": "main",
+    "arvore_suja": true
+  },
+  "llm": {
+    "provedor": "openai",
+    "modelo": "gpt-4o-mini",
+    "temperatura": [
+      0.2
+    ],
+    "response_format": "json_object",
+    "timeout_s": 45
+  },
+  "internet": {
+    "velocidade_internet_download_mbps": 475.2,
+    "velocidade_internet_upload_mbps": 97.74,
+    "como_medida": "ex.: speedtest.net no host, antes da bateria",
+    "observacoes": ""
+  },
+  "config_avaliacao": {
+    "_comentario": "Parametros da avaliacao (protocolo spec/PROTOCOLO_AVALIACAO.md). Edite antes de cada bateria; o arquivo e copiado para os metadados do ambiente.",
+    "api_url": "http://localhost:8000",
+    "backend_container": "synclab-backend",
+    "inventory_in_container": "/srv/data/inventory/inventory.yml",
+    "hypervisor": "auto",
+    "snapshots": {
+      "base_limpa": "base-limpa",
+      "pos_onboarding": "pos-onboarding"
+    },
+    "vms": [
+      {
+        "name": "LAB-PC01",
+        "hostname": "LAB-PC01",
+        "ip": "192.168.100.201",
+        "machine_uuid": ""
+      },
+      {
+        "name": "LAB-PC02",
+        "hostname": "LAB-PC02",
+        "ip": "192.168.100.202",
+        "machine_uuid": ""
+      },
+      {
+        "name": "LAB-PC03",
+        "hostname": "LAB-PC03",
+        "ip": "192.168.100.203",
+        "machine_uuid": ""
+      }
+    ],
+    "e2": {
+      "cenarios_n_vms": [
+        1,
+        2,
+        3
+      ],
+      "repeticoes": 5,
+      "timeout_online_s": 900,
+      "timeout_sincronizacao_s": 5400,
+      "intervalo_poll_s": 5,
+      "espera_apos_online_s": 30
+    },
+    "e1": {
+      "repeticoes": 3,
+      "condicoes": [
+        "com_busca",
+        "so_llm"
+      ],
+      "pausa_entre_chamadas_s": 1.0
+    },
+    "ambiente": {
+      "velocidade_internet_download_mbps": 475.2,
+      "velocidade_internet_upload_mbps": 97.74,
+      "como_medida": "ex.: speedtest.net no host, antes da bateria",
+      "observacoes": ""
+    }
+  },
+  "synclab": {
+    "eval_mode_no_env_local": "true",
+    "heartbeat_offline_minutes": "30"
+  },
+  "hipervisor": {
+    "hipervisor": "Hyper-V",
+    "versao": "10.0.26100.9949",
+    "versoes_config_vm_suportadas": [
+      "8.0",
+      "8.1",
+      "8.2",
+      "8.3",
+      "9.0",
+      "9.1",
+      "9.2",
+      "9.3",
+      "10.0",
+      "10.5",
+      "11.0",
+      "11.1",
+      "11.2",
+      "12.0"
+    ],
+    "switches": [
+      "SyncLab-Interno (Internal)",
+      "Default Switch (Internal)",
+      "WSL (Hyper-V firewall) (Internal)"
+    ],
+    "processadores_logicos": 16
+  },
+  "vms": [
+    {
+      "name": "LAB-PC01",
+      "erro": "No linha:1 caractere:365\n+ ... kpoints=@(Get-VMCheckpoint -VM $_ | ForEach-Object Name) }} }} | Conv ...\n+                                                                 ~\nToken '}' inesperado na expressÆo ou instru‡Æo.\nNo linha:1 caractere:366\n+ ... points=@(Get-VMCheckpoint -VM $_ | ForEach-Objec"
+    },
+    {
+      "name": "LAB-PC02",
+      "erro": "No linha:1 caractere:365\n+ ... kpoints=@(Get-VMCheckpoint -VM $_ | ForEach-Object Name) }} }} | Conv ...\n+                                                                 ~\nToken '}' inesperado na expressÆo ou instru‡Æo.\nNo linha:1 caractere:366\n+ ... points=@(Get-VMCheckpoint -VM $_ | ForEach-Objec"
+    },
+    {
+      "name": "LAB-PC03",
+      "erro": "No linha:1 caractere:365\n+ ... kpoints=@(Get-VMCheckpoint -VM $_ | ForEach-Object Name) }} }} | Conv ...\n+                                                                 ~\nToken '}' inesperado na expressÆo ou instru‡Æo.\nNo linha:1 caractere:366\n+ ... points=@(Get-VMCheckpoint -VM $_ | ForEach-Objec"
+    }
+  ],
+  "maquinas_api": [
+    {
+      "hostname": "DESKTOP-T9ETTQI",
+      "ip": "54.232.189.113",
+      "operating_system": "Microsoft Windows 11 Pro",
+      "os_version": "10.0.26200",
+      "machine_uuid": "191daa56-8e7c-4907-9b38-13a9758a6b98",
+      "is_online": false
+    },
+    {
+      "hostname": "LAB-PC01",
+      "ip": "192.168.100.201",
+      "operating_system": "Microsoft Windows 11 Enterprise Evaluation",
+      "os_version": "10.0.26300",
+      "machine_uuid": "e8a89488-8b1d-4a47-9768-83a5200f8e86",
+      "is_online": true
+    },
+    {
+      "hostname": "LAB-PC02",
+      "ip": "192.168.100.202",
+      "operating_system": "Microsoft Windows 11 Enterprise Evaluation",
+      "os_version": "10.0.26300",
+      "machine_uuid": "56de8c3a-8509-473e-b330-c3180327615e",
+      "is_online": true
+    },
+    {
+      "hostname": "LAB-PC03",
+      "ip": "192.168.100.203",
+      "operating_system": "Microsoft Windows 11 Enterprise Evaluation",
+      "os_version": "10.0.26300",
+      "machine_uuid": "b0096639-d28e-4579-86d7-fc58b2ecd8ad",
+      "is_online": true
+    }
+  ],
+  "playbook_fingerprint": "885e5d3539c2a1c7",
+  "cenarios": [
+    1
+  ],
+  "repeticoes": 1,
+  "sem_restaurar": true
+}

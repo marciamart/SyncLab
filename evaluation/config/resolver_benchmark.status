@@ -1,0 +1,12 @@
+REVISADO
+# O gabarito (pacote_esperado) em resolver_benchmark.csv e uma PROPOSTA.
+# Formato de pacote_esperado:
+#   ids do Chocolatey separados por "|"   (ex.: vscode|vscode.install)
+#   url:<trecho>  aceita um instalador por URL que contenha o trecho
+#                 (o catalogo interno instala Python, Git, Node, VS Code, 7-Zip,
+#                  Docker, Notepad++ e IntelliJ por URL oficial, nao pelo Chocolatey)
+#   NONE          a ferramenta nao existe: o correto e recusar
+# A autora deve revisar cada linha (ids em https://community.chocolatey.org/packages)
+# e entao trocar a PRIMEIRA linha deste arquivo para: REVISADO
+# O e1_resolver.py so roda a bateria completa depois disso (--dry-run funciona antes).
+# Revise ANTES de rodar e nao altere depois de ver resultados (protocolo, secao 1).

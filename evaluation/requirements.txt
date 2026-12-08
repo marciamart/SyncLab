@@ -1,0 +1,9 @@
+# Scripts de avaliacao (rodam no host Windows, Python 3.10+)
+httpx>=0.27
+pandas>=2.0
+matplotlib>=3.7
+pytest>=8.0
+# E1 importa o resolvedor do backend: instale tambem as dependencias dele
+-r ../vm-connect-api/requirements.txt
+# opcional (o resolvedor cai para httpx se ausente)
+openai>=1.0

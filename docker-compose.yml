@@ -1,0 +1,75 @@
+services:
+  backend:
+    build:
+      context: ./vm-connect-api
+      dockerfile: Dockerfile
+    container_name: synclab-backend
+    restart: unless-stopped
+    networks:
+      - sync-network
+    env_file:
+      - .env
+    environment:
+      UVICORN_HOST: "0.0.0.0"
+      UVICORN_PORT: "8000"
+      SYNCLAB_DB_DIR: "/srv/data/database"
+      SYNCLAB_DB_FILE: "/srv/data/database/app.db"
+      SYNCLAB_PLAYBOOKS_DIR: "/srv/data/playbooks"
+      SYNCLAB_INVENTORY_FILE: "/srv/data/inventory/inventory.yml"
+      SYNCLAB_LOGS_DIR: "/srv/data/logs"
+      SYNCLAB_SSH_DIR: "/srv/data/ssh"
+      SYNCLAB_BOOTSTRAP_SCRIPTS_DIR: "/srv/app/vm-connect-api/bootstrap-scripts"
+      SYNCLAB_BOOTSTRAP_SETUP_TEMPLATE: "SyncLab-Setup.ps1"
+      SYNCLAB_DEFAULT_HOMEPAGE: "/dashboard"
+    ports:
+      - "8000:8000"
+    volumes:
+      - synclab-database:/srv/data/database
+      - synclab-playbooks:/srv/data/playbooks
+      - synclab-inventory:/srv/data/inventory
+      - synclab-logs:/srv/data/logs
+      - synclab-ssh:/srv/data/ssh
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "http://localhost:8000/health"]
+      interval: 30s
+      timeout: 5s
+      retries: 5
+      start_period: 20s
+
+  frontend:
+    build:
+      context: ./vm-connect-hub
+      dockerfile: Dockerfile
+      args:
+        VITE_API_BASE_URL: ""
+    container_name: synclab-frontend
+    restart: unless-stopped
+    networks:
+      - sync-network
+    depends_on:
+      backend:
+        condition: service_healthy
+    ports:
+      - "8080:3000"
+    environment:
+      NODE_ENV: production
+      PORT: "3000"
+      SYNC_BACKEND_HOST: synclab-backend
+      SYNC_BACKEND_PORT: "8000"
+
+networks:
+  sync-network:
+    name: sync-network
+    driver: bridge
+
+volumes:
+  synclab-database:
+    name: synclab-database
+  synclab-playbooks:
+    name: synclab-playbooks
+  synclab-inventory:
+    name: synclab-inventory
+  synclab-logs:
+    name: synclab-logs
+  synclab-ssh:
+    name: synclab-ssh

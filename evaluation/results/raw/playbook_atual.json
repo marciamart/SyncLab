@@ -1,0 +1,96 @@
+{
+  "fingerprint": "84c7d0ce0ea3e13f",
+  "gravado_em": "2026-11-21T18:42:32.513Z",
+  "total_tasks": 39,
+  "ferramentas": [
+    {
+      "name": "chocolatey",
+      "display_name": "Chocolatey",
+      "install_method": "exe",
+      "package_name": null,
+      "version": "2.2.2",
+      "order": 0
+    },
+    {
+      "name": "visual-studio-code",
+      "display_name": "Visual Studio Code",
+      "install_method": "exe",
+      "package_name": null,
+      "version": "1.95.1",
+      "order": 2
+    },
+    {
+      "name": "python",
+      "display_name": "Python 3.11",
+      "install_method": "chocolatey",
+      "package_name": "python311",
+      "version": "3.11",
+      "order": 3
+    },
+    {
+      "name": "git",
+      "display_name": "Git for Windows",
+      "install_method": "exe",
+      "package_name": null,
+      "version": "2.46.0",
+      "order": 4
+    },
+    {
+      "name": "node-js",
+      "display_name": "Node.js 22 LTS",
+      "install_method": "msi",
+      "package_name": null,
+      "version": "22.11.0",
+      "order": 5
+    },
+    {
+      "name": "7-zip",
+      "display_name": "7-Zip (descompactador)",
+      "install_method": "msi",
+      "package_name": null,
+      "version": "24.09",
+      "order": 6
+    },
+    {
+      "name": "google-chrome",
+      "display_name": "Google Chrome",
+      "install_method": "chocolatey",
+      "package_name": "GoogleChrome",
+      "version": "120.0.6099.225",
+      "order": 7
+    },
+    {
+      "name": "notepad",
+      "display_name": "Notepad++",
+      "install_method": "exe",
+      "package_name": null,
+      "version": "8.7.5",
+      "order": 8
+    },
+    {
+      "name": "postgresql",
+      "display_name": "PostgreSQL",
+      "install_method": "chocolatey",
+      "package_name": "postgresql",
+      "version": "18.7.1",
+      "order": 9
+    },
+    {
+      "name": "openjdk",
+      "display_name": "OpenJDK",
+      "install_method": "chocolatey",
+      "package_name": "openjdk",
+      "version": "27.0.1.101",
+      "order": 10
+    },
+    {
+      "name": "mysql-workbench",
+      "display_name": "MySQL Workbench",
+      "install_method": "chocolatey",
+      "package_name": "mysql.workbench",
+      "version": "8",
+      "order": 11
+    }
+  ],
+  "avisos": []
+}

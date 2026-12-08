@@ -1,0 +1,48 @@
+run_id,host,ferramenta,status_validacao,mensagem_erro
+b7574e4f-ffcc-4c54-a99f-5d24de5db6e0,LAB-PC01,postgresql,failed,- postgresql18 (exited 1) - Error while running 'C:\ProgramData\chocolatey\lib\postgresql18\tools\chocolateyInstall.ps1'.
+420293ea-19d0-425d-abc9-b46e75f9484e,LAB-PC01,postgresql,failed,- postgresql18 (exited 1) - Error while running 'C:\ProgramData\chocolatey\lib\postgresql18\tools\chocolateyInstall.ps1'.
+95eb979b-6efb-43d3-ab37-c9b48f5a7b99,LAB-PC01,postgresql,failed,- postgresql18 (exited 1) - Error while running 'C:\ProgramData\chocolatey\lib\postgresql18\tools\chocolateyInstall.ps1'.
+f9b370b7-1db2-4221-8368-140a1f51da49,LAB-PC01,postgresql,failed,- postgresql18 (exited 1) - Error while running 'C:\ProgramData\chocolatey\lib\postgresql18\tools\chocolateyInstall.ps1'.
+d057ad86-755a-460a-a4fe-0bf998b43c1a,LAB-PC01,postgresql,failed,- postgresql18 (exited 1) - Error while running 'C:\ProgramData\chocolatey\lib\postgresql18\tools\chocolateyInstall.ps1'.
+c90cdf17-fcb8-4569-bcc5-c06ab15f1016,LAB-PC01,postgresql,failed,- postgresql18 (exited 1) - Error while running 'C:\ProgramData\chocolatey\lib\postgresql18\tools\chocolateyInstall.ps1'.
+c90cdf17-fcb8-4569-bcc5-c06ab15f1016,LAB-PC02,postgresql,failed,- postgresql18 (exited 1) - Error while running 'C:\ProgramData\chocolatey\lib\postgresql18\tools\chocolateyInstall.ps1'.
+9b1c7045-eaa7-40dd-af4a-290440e36814,LAB-PC01,postgresql,failed,- postgresql18 (exited 1) - Error while running 'C:\ProgramData\chocolatey\lib\postgresql18\tools\chocolateyInstall.ps1'.
+9b1c7045-eaa7-40dd-af4a-290440e36814,LAB-PC02,postgresql,failed,- postgresql18 (exited 1) - Error while running 'C:\ProgramData\chocolatey\lib\postgresql18\tools\chocolateyInstall.ps1'.
+d353c808-19e1-4522-ab3f-b8e5bfc18ce5,LAB-PC01,postgresql,failed,- postgresql18 (exited 1) - Error while running 'C:\ProgramData\chocolatey\lib\postgresql18\tools\chocolateyInstall.ps1'.
+d353c808-19e1-4522-ab3f-b8e5bfc18ce5,LAB-PC02,postgresql,failed,- postgresql18 (exited 1) - Error while running 'C:\ProgramData\chocolatey\lib\postgresql18\tools\chocolateyInstall.ps1'.
+76e1f7d2-5afb-4098-aad3-458338b13d1c,LAB-PC01,postgresql,failed,- postgresql18 (exited 1) - Error while running 'C:\ProgramData\chocolatey\lib\postgresql18\tools\chocolateyInstall.ps1'.
+76e1f7d2-5afb-4098-aad3-458338b13d1c,LAB-PC02,postgresql,failed,- postgresql18 (exited 1) - Error while running 'C:\ProgramData\chocolatey\lib\postgresql18\tools\chocolateyInstall.ps1'.
+5cb27615-df67-4937-86fe-ee3748d38f0f,LAB-PC01,postgresql,failed,- postgresql18 (exited 1) - Error while running 'C:\ProgramData\chocolatey\lib\postgresql18\tools\chocolateyInstall.ps1'.
+5cb27615-df67-4937-86fe-ee3748d38f0f,LAB-PC02,postgresql,failed,- postgresql18 (exited 1) - Error while running 'C:\ProgramData\chocolatey\lib\postgresql18\tools\chocolateyInstall.ps1'.
+3d1f716c-44b2-4fd3-8ff7-afd07466f358,LAB-PC01,postgresql,failed,- postgresql18 (exited 1) - Error while running 'C:\ProgramData\chocolatey\lib\postgresql18\tools\chocolateyInstall.ps1'.
+3d1f716c-44b2-4fd3-8ff7-afd07466f358,LAB-PC02,postgresql,failed,- postgresql18 (exited 1) - Error while running 'C:\ProgramData\chocolatey\lib\postgresql18\tools\chocolateyInstall.ps1'.
+3d1f716c-44b2-4fd3-8ff7-afd07466f358,LAB-PC03,postgresql,failed,- postgresql18 (exited 1) - Error while running 'C:\ProgramData\chocolatey\lib\postgresql18\tools\chocolateyInstall.ps1'.
+b7149ae4-7ef1-4748-b9ea-0a952aead43d,LAB-PC01,postgresql,failed,- postgresql18 (exited 1) - Error while running 'C:\ProgramData\chocolatey\lib\postgresql18\tools\chocolateyInstall.ps1'.
+b7149ae4-7ef1-4748-b9ea-0a952aead43d,LAB-PC02,postgresql,failed,- postgresql18 (exited 1) - Error while running 'C:\ProgramData\chocolatey\lib\postgresql18\tools\chocolateyInstall.ps1'.
+b7149ae4-7ef1-4748-b9ea-0a952aead43d,LAB-PC03,postgresql,failed,- postgresql18 (exited 1) - Error while running 'C:\ProgramData\chocolatey\lib\postgresql18\tools\chocolateyInstall.ps1'.
+211283f3-aa30-4bec-98e5-b0d0a794709d,LAB-PC01,postgresql,failed,- postgresql18 (exited 1) - Error while running 'C:\ProgramData\chocolatey\lib\postgresql18\tools\chocolateyInstall.ps1'.
+211283f3-aa30-4bec-98e5-b0d0a794709d,LAB-PC02,postgresql,failed,- postgresql18 (exited 1) - Error while running 'C:\ProgramData\chocolatey\lib\postgresql18\tools\chocolateyInstall.ps1'.
+211283f3-aa30-4bec-98e5-b0d0a794709d,LAB-PC03,postgresql,failed,- postgresql18 (exited 1) - Error while running 'C:\ProgramData\chocolatey\lib\postgresql18\tools\chocolateyInstall.ps1'.
+f2544b42-41a3-4e3c-b3ed-b6cf48af855e,LAB-PC01,postgresql,failed,- postgresql18 (exited 1) - Error while running 'C:\ProgramData\chocolatey\lib\postgresql18\tools\chocolateyInstall.ps1'.
+f2544b42-41a3-4e3c-b3ed-b6cf48af855e,LAB-PC01,openjdk,failed,- openjdk (exited 1) - openjdk not installed. An error occurred during installation:
+f2544b42-41a3-4e3c-b3ed-b6cf48af855e,LAB-PC02,python,failed,A validação final não encontrou o executável esperado.
+f2544b42-41a3-4e3c-b3ed-b6cf48af855e,LAB-PC02,postgresql,failed,A validação final não encontrou o executável esperado.
+f2544b42-41a3-4e3c-b3ed-b6cf48af855e,LAB-PC02,openjdk,failed,- openjdk (exited 1) - openjdk not installed. An error occurred during installation:
+f2544b42-41a3-4e3c-b3ed-b6cf48af855e,LAB-PC02,mysql-workbench,failed,A validação final não encontrou o executável esperado.
+f2544b42-41a3-4e3c-b3ed-b6cf48af855e,LAB-PC03,python,failed,- python311 (exited 1) - python311 not installed. An error occurred during installation:
+f2544b42-41a3-4e3c-b3ed-b6cf48af855e,LAB-PC03,google-chrome,failed,- GoogleChrome (exited 1) - GoogleChrome not installed. An error occurred during installation:
+f2544b42-41a3-4e3c-b3ed-b6cf48af855e,LAB-PC03,postgresql,failed,A validação final não encontrou o executável esperado.
+f2544b42-41a3-4e3c-b3ed-b6cf48af855e,LAB-PC03,openjdk,failed,- openjdk (exited 1) - openjdk not installed. An error occurred during installation:
+f2544b42-41a3-4e3c-b3ed-b6cf48af855e,LAB-PC03,mysql-workbench,failed,- mysql.workbench (exited 1) - mysql.workbench not installed. An error occurred during installation:
+445912d9-7248-4cd3-8234-8c75342038b8,LAB-PC01,google-chrome,failed,- GoogleChrome (exited 1) - GoogleChrome not installed. An error occurred during installation:
+445912d9-7248-4cd3-8234-8c75342038b8,LAB-PC01,postgresql,failed,A validação final não encontrou o executável esperado.
+445912d9-7248-4cd3-8234-8c75342038b8,LAB-PC01,mysql-workbench,failed,- mysql.workbench (exited 1) - mysql.workbench not installed. An error occurred during installation:
+445912d9-7248-4cd3-8234-8c75342038b8,LAB-PC02,python,failed,A validação final não encontrou o executável esperado.
+445912d9-7248-4cd3-8234-8c75342038b8,LAB-PC02,google-chrome,failed,A validação final não encontrou o executável esperado.
+445912d9-7248-4cd3-8234-8c75342038b8,LAB-PC02,postgresql,failed,A validação final não encontrou o executável esperado.
+445912d9-7248-4cd3-8234-8c75342038b8,LAB-PC02,openjdk,failed,- openjdk (exited 1) - openjdk not installed. An error occurred during installation:
+445912d9-7248-4cd3-8234-8c75342038b8,LAB-PC02,mysql-workbench,failed,A validação final não encontrou o executável esperado.
+445912d9-7248-4cd3-8234-8c75342038b8,LAB-PC03,python,failed,A validação final não encontrou o executável esperado.
+445912d9-7248-4cd3-8234-8c75342038b8,LAB-PC03,google-chrome,failed,A validação final não encontrou o executável esperado.
+445912d9-7248-4cd3-8234-8c75342038b8,LAB-PC03,postgresql,failed,A validação final não encontrou o executável esperado.
+445912d9-7248-4cd3-8234-8c75342038b8,LAB-PC03,openjdk,failed,- openjdk (exited 1) - openjdk not installed. An error occurred during installation:

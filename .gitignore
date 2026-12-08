@@ -1,0 +1,32 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+node_modules/
+.DS_Store
+.vscode/
+.idea/
+*.log
+dist/
+build/
+coverage/
+.pytest_cache/
+.venv*/
+*.local
+
+# Exceção: fixture de teste real usada por tests/test_sync_tool_outcomes.py
+# (senha real já foi redigida do conteúdo antes de versionar).
+!vm-connect-api/tests/data/sample_sync_stdout_2026-09-10.log
+
+# CSVs das rodadas de teste (docker-compose.lab.yml)
+resultados/
+vm-connect-api/app/metrics/
+
+# Avaliacao do TCC: banco descartavel do E1 e caches de teste
+evaluation/results/tmp/
+evaluation/.pytest_cache/
+
+# Modo demo (run-demo.ps1): dados simulados descartaveis
+demo-data/

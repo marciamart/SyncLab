@@ -1,0 +1,477 @@
+---
+- name: "SyncLab - Playbook Dinâmico (gerado automaticamente)"
+  hosts: all
+  gather_facts: false
+  tasks:
+    - name: "01. Validar conectividade Windows via win_ping (WinRM/PSRP)"
+      ansible.windows.win_ping:
+      when: ansible_connection in ['winrm', 'psrp']
+
+    - name: "01. Validar conectividade Windows via PowerShell (SSH)"
+      ansible.builtin.raw: Write-Output "synclab-ping-ok"
+      register: _synclab_ping
+      changed_when: false
+      failed_when: >
+        ('synclab-ping-ok' not in (_synclab_ping.stdout or ''))
+        and ('synclab-ping-ok' not in (_synclab_ping.stderr or ''))
+      when: ansible_connection == 'ssh'
+
+    - name: "02. Garantir diretório temporário SyncLab (C:\\Temp\\SyncLab)"
+      ansible.windows.win_file:
+        path: "C:\\Temp\\SyncLab"
+        state: directory
+
+    - name: "03. Instalar Chocolatey (gerenciador de pacotes)"
+      ansible.windows.win_shell: |
+        $ErrorActionPreference = 'Continue'
+        $choco = "C:\\ProgramData\\chocolatey\\bin\\choco.exe"
+        if (Test-Path $choco) { Write-Output 'chocolatey_jah_instalado'; exit 0 }
+        [Net.ServicePointManager]::SecurityProtocol = [Net.ServicePointManager]::SecurityProtocol -bor 3072
+        $installPs1 = 'C:\Temp\SyncLab\chocolatey-install.ps1'
+        try {
+          Invoke-WebRequest -UseBasicParsing -Uri "https://community.chocolatey.org/install.ps1" -OutFile $installPs1 -TimeoutSec 300 -ErrorAction Stop
+        } catch {
+          Write-Output "choco_download_fallback_offline_installer_err=$($_.Exception.Message)"
+          try {
+            $offline = "https://github.com/chocolatey/choco/releases/download/2.3.0/chocolatey.v2.3.0.zip"
+            $zip = 'C:\Temp\SyncLab\choco-offline.zip'
+            Invoke-WebRequest -UseBasicParsing -Uri $offline -OutFile $zip -TimeoutSec 600 -ErrorAction Stop
+            $dst = 'C:\ProgramData\chocolatey'
+            New-Item -ItemType Directory -Path $dst -Force -ErrorAction SilentlyContinue | Out-Null
+            Expand-Archive -LiteralPath $zip -DestinationPath $dst -Force -ErrorAction Stop
+            if (Test-Path (Join-Path $dst 'bin\choco.exe')) {
+              & (Join-Path $dst 'bin\RefreshEnv.cmd') 2>$null | Out-Null
+              Write-Output 'chocolatey_instalado_offline_com_sucesso'
+              exit 0
+            }
+          } catch {
+            Write-Output "choco_offline_err=$($_.Exception.Message)"
+          }
+          exit 0
+        }
+        $env:ChocolateyInstall = 'C:\ProgramData\chocolatey'
+        try {
+          & powershell.exe -NoProfile -ExecutionPolicy Bypass -File $installPs1 2>&1 | ForEach-Object { Write-Output $_ }
+        } catch {
+          Write-Output "choco_install_script_err=$($_.Exception.Message)"
+        }
+        exit 0
+      args:
+        creates: "C:\\ProgramData\\chocolatey\\bin\\choco.exe"
+      register: synclab_choco_install
+      ignore_errors: true
+      failed_when: false
+
+    - name: "03.1 Path máquina com binário Chocolatey"
+      ansible.windows.win_path:
+        elements:
+          - C:\ProgramData\chocolatey\bin
+        scope: machine
+        state: present
+      ignore_errors: true
+      register: synclab_choco_path
+      failed_when: false
+
+    - name: "Download: Visual Studio Code (exe)"
+      ansible.windows.win_get_url:
+        url: "https://code.visualstudio.com/sha/download?build=stable&os=win32-x64"
+        dest: "C:\\Temp\\SyncLab\\visual_studio_code.exe"
+        force: false
+      register: synclab_download_visual_studio_code
+      ignore_errors: true
+      failed_when: false
+
+    - name: "Instalar EXE: Visual Studio Code"
+      ansible.windows.win_package:
+        path: "C:\\Temp\\SyncLab\\visual_studio_code.exe"
+        arguments: /S /VERYSILENT /SUPPRESSMSGBOXES /NORESTART /MERGETASKS=!runcode
+        wait_for_children: true
+        state: present
+      register: synclab_exe_visual_studio_code
+      ignore_errors: true
+      failed_when: false
+
+    - name: "Verificar binário para atalho: Visual Studio Code"
+      ansible.windows.win_stat:
+        path: "C:\\Program Files\\Microsoft VS Code\\Code.exe"
+      register: synclab_shortcut_stat_visual_studio_code
+      ignore_errors: true
+      failed_when: false
+
+    - name: "Atalho na Área de Trabalho: Visual Studio Code"
+      community.windows.win_shortcut:
+        src: "C:\\Program Files\\Microsoft VS Code\\Code.exe"
+        dest: "C:\\Users\\Public\\Desktop\\Visual Studio Code.lnk"
+        description: "Visual Studio Code"
+      when: synclab_shortcut_stat_visual_studio_code.stat.exists | default(false)
+      register: synclab_shortcut_visual_studio_code
+      ignore_errors: true
+      failed_when: false
+
+    - name: "Instalar via Chocolatey: Python 3.11 (python311)"
+      ansible.windows.win_shell: |
+        $ErrorActionPreference = 'Continue'
+        $choco = "C:\\ProgramData\\chocolatey\\bin\\choco.exe"
+        $bin = "C:\\Python311\\python.exe"
+        $libDir = "C:\\ProgramData\\chocolatey\\lib\\python311"
+        if ((Test-Path $bin) -or (Test-Path $libDir)) { Write-Output 'tool_jah_instalado'; exit 0 }
+        if (-not (Test-Path $choco)) {
+          Write-Output 'chocolatey_ausente_falhou_instala_anteriormente'
+          exit 0
+        }
+        try { & $choco feature enable --name=allowGlobalConfirmation --no-color 2>&1 | ForEach-Object { Write-Output $_ } } catch {}
+        try {
+          & $choco install python311 -y --no-progress --limit-output --timeout 2400 --ignore-checksums --accept-license 2>&1 | ForEach-Object { Write-Output $_ }
+        } catch {
+          Write-Output "choco_install_python_err=$($_.Exception.Message)"
+        }
+        exit 0
+      args:
+        creates: "C:\\ProgramData\\chocolatey\\lib\\python311"
+      register: synclab_choco_python
+      ignore_errors: true
+      failed_when: false
+
+    - name: "Env Var [PYTHONHOME] = C:\\Python311"
+      ansible.windows.win_environment:
+        name: PYTHONHOME
+        value: "C:\\Python311"
+        level: machine
+        state: present
+      register: synclab_env_python_env0
+      ignore_errors: true
+      failed_when: false
+
+    - name: "Verificar binário para atalho: Python 3.11"
+      ansible.windows.win_stat:
+        path: "C:\\Python311\\python.exe"
+      register: synclab_shortcut_stat_python
+      ignore_errors: true
+      failed_when: false
+
+    - name: "Atalho na Área de Trabalho: Python 3.11"
+      community.windows.win_shortcut:
+        src: "C:\\Python311\\python.exe"
+        dest: "C:\\Users\\Public\\Desktop\\Python 3.11.lnk"
+        description: "Python 3.11"
+      when: synclab_shortcut_stat_python.stat.exists | default(false)
+      register: synclab_shortcut_python
+      ignore_errors: true
+      failed_when: false
+
+    - name: "Download: Git for Windows (exe)"
+      ansible.windows.win_get_url:
+        url: "https://github.com/git-for-windows/git/releases/download/v2.46.0.windows.1/Git-2.46.0-64-bit.exe"
+        dest: "C:\\Temp\\SyncLab\\Git-2.46.0-64-bit.exe"
+        force: false
+      register: synclab_download_git
+      ignore_errors: true
+      failed_when: false
+
+    - name: "Instalar EXE: Git for Windows"
+      ansible.windows.win_package:
+        path: "C:\\Temp\\SyncLab\\Git-2.46.0-64-bit.exe"
+        arguments: /S /VERYSILENT /SUPPRESSMSGBOXES /NORESTART /MERGETASKS=!runcode
+        wait_for_children: true
+        state: present
+      register: synclab_exe_git
+      ignore_errors: true
+      failed_when: false
+
+    - name: "Download: Node.js 22 LTS (msi)"
+      ansible.windows.win_get_url:
+        url: "https://nodejs.org/dist/v22.11.0/node-v22.11.0-x64.msi"
+        dest: "C:\\Temp\\SyncLab\\node-v22.11.0-x64.msi"
+        force: false
+      register: synclab_download_node_js
+      ignore_errors: true
+      failed_when: false
+
+    - name: "Instalar MSI: Node.js 22 LTS"
+      ansible.windows.win_package:
+        path: "C:\\Temp\\SyncLab\\node-v22.11.0-x64.msi"
+        arguments: /qn /norestart ALLUSERS=1
+        state: present
+      register: synclab_msi_node_js
+      ignore_errors: true
+      failed_when: false
+
+    - name: "Download: 7-Zip (descompactador) (msi)"
+      ansible.windows.win_get_url:
+        url: "https://www.7-zip.org/a/7z2409-x64.msi"
+        dest: "C:\\Temp\\SyncLab\\7z2409-x64.msi"
+        force: false
+      register: synclab_download_7_zip
+      ignore_errors: true
+      failed_when: false
+
+    - name: "Instalar MSI: 7-Zip (descompactador)"
+      ansible.windows.win_package:
+        path: "C:\\Temp\\SyncLab\\7z2409-x64.msi"
+        arguments: /qn /norestart ALLUSERS=1
+        state: present
+      register: synclab_msi_7_zip
+      ignore_errors: true
+      failed_when: false
+
+    - name: "Verificar binário para atalho: 7-Zip (descompactador)"
+      ansible.windows.win_stat:
+        path: "C:\\Program Files\\7-Zip\\7z.exe"
+      register: synclab_shortcut_stat_7_zip
+      ignore_errors: true
+      failed_when: false
+
+    - name: "Atalho na Área de Trabalho: 7-Zip (descompactador)"
+      community.windows.win_shortcut:
+        src: "C:\\Program Files\\7-Zip\\7z.exe"
+        dest: "C:\\Users\\Public\\Desktop\\7-Zip (descompactador).lnk"
+        description: "7-Zip (descompactador)"
+      when: synclab_shortcut_stat_7_zip.stat.exists | default(false)
+      register: synclab_shortcut_7_zip
+      ignore_errors: true
+      failed_when: false
+
+    - name: "Instalar via Chocolatey: Google Chrome (GoogleChrome)"
+      ansible.windows.win_shell: |
+        $ErrorActionPreference = 'Continue'
+        $choco = "C:\\ProgramData\\chocolatey\\bin\\choco.exe"
+        $bin = "C:\\ProgramData\\chocolatey\\bin\\GoogleChrome.exe"
+        $libDir = "C:\\ProgramData\\chocolatey\\lib\\GoogleChrome"
+        if ((Test-Path $bin) -or (Test-Path $libDir)) { Write-Output 'tool_jah_instalado'; exit 0 }
+        if (-not (Test-Path $choco)) {
+          Write-Output 'chocolatey_ausente_falhou_instala_anteriormente'
+          exit 0
+        }
+        try { & $choco feature enable --name=allowGlobalConfirmation --no-color 2>&1 | ForEach-Object { Write-Output $_ } } catch {}
+        try {
+          & $choco install GoogleChrome -y --no-progress --limit-output --timeout 2400 --ignore-checksums --accept-license 2>&1 | ForEach-Object { Write-Output $_ }
+        } catch {
+          Write-Output "choco_install_google-chrome_err=$($_.Exception.Message)"
+        }
+        exit 0
+      args:
+        creates: "C:\\ProgramData\\chocolatey\\lib\\GoogleChrome"
+      register: synclab_choco_google_chrome
+      ignore_errors: true
+      failed_when: false
+
+    - name: "Verificar binário para atalho: Google Chrome"
+      ansible.windows.win_stat:
+        path: "C:\\ProgramData\\chocolatey\\bin\\GoogleChrome.exe"
+      register: synclab_shortcut_stat_google_chrome
+      ignore_errors: true
+      failed_when: false
+
+    - name: "Atalho na Área de Trabalho: Google Chrome"
+      community.windows.win_shortcut:
+        src: "C:\\ProgramData\\chocolatey\\bin\\GoogleChrome.exe"
+        dest: "C:\\Users\\Public\\Desktop\\Google Chrome.lnk"
+        description: "Google Chrome"
+      when: synclab_shortcut_stat_google_chrome.stat.exists | default(false)
+      register: synclab_shortcut_google_chrome
+      ignore_errors: true
+      failed_when: false
+
+    - name: "Download: Notepad++ (exe)"
+      ansible.windows.win_get_url:
+        url: "https://github.com/notepad-plus-plus/notepad-plus-plus/releases/download/v8.7.5/npp.8.7.5.Installer.x64.exe"
+        dest: "C:\\Temp\\SyncLab\\npp.8.7.5.Installer.x64.exe"
+        force: false
+      register: synclab_download_notepad
+      ignore_errors: true
+      failed_when: false
+
+    - name: "Instalar EXE: Notepad++"
+      ansible.windows.win_package:
+        path: "C:\\Temp\\SyncLab\\npp.8.7.5.Installer.x64.exe"
+        arguments: /S /VERYSILENT /SUPPRESSMSGBOXES /NORESTART /MERGETASKS=!runcode
+        wait_for_children: true
+        state: present
+      register: synclab_exe_notepad
+      ignore_errors: true
+      failed_when: false
+
+    - name: "Verificar binário para atalho: Notepad++"
+      ansible.windows.win_stat:
+        path: "C:\\Program Files\\Notepad++\\notepad++.exe"
+      register: synclab_shortcut_stat_notepad
+      ignore_errors: true
+      failed_when: false
+
+    - name: "Atalho na Área de Trabalho: Notepad++"
+      community.windows.win_shortcut:
+        src: "C:\\Program Files\\Notepad++\\notepad++.exe"
+        dest: "C:\\Users\\Public\\Desktop\\Notepad++.lnk"
+        description: Notepad++
+      when: synclab_shortcut_stat_notepad.stat.exists | default(false)
+      register: synclab_shortcut_notepad
+      ignore_errors: true
+      failed_when: false
+
+    - name: "Instalar via Chocolatey: PostgreSQL (postgresql)"
+      ansible.windows.win_shell: |
+        $ErrorActionPreference = 'Continue'
+        $choco = "C:\\ProgramData\\chocolatey\\bin\\choco.exe"
+        $bin = "C:\\ProgramData\\chocolatey\\bin\\postgresql.exe"
+        $libDir = "C:\\ProgramData\\chocolatey\\lib\\postgresql"
+        if ((Test-Path $bin) -or (Test-Path $libDir)) { Write-Output 'tool_jah_instalado'; exit 0 }
+        if (-not (Test-Path $choco)) {
+          Write-Output 'chocolatey_ausente_falhou_instala_anteriormente'
+          exit 0
+        }
+        try { & $choco feature enable --name=allowGlobalConfirmation --no-color 2>&1 | ForEach-Object { Write-Output $_ } } catch {}
+        try {
+          & $choco install postgresql -y --no-progress --limit-output --timeout 2400 --ignore-checksums --accept-license 2>&1 | ForEach-Object { Write-Output $_ }
+        } catch {
+          Write-Output "choco_install_postgresql_err=$($_.Exception.Message)"
+        }
+        exit 0
+      args:
+        creates: "C:\\ProgramData\\chocolatey\\lib\\postgresql"
+      register: synclab_choco_postgresql
+      ignore_errors: true
+      failed_when: false
+
+    - name: "Verificar binário para atalho: PostgreSQL"
+      ansible.windows.win_stat:
+        path: "C:\\ProgramData\\chocolatey\\bin\\postgresql.exe"
+      register: synclab_shortcut_stat_postgresql
+      ignore_errors: true
+      failed_when: false
+
+    - name: "Atalho na Área de Trabalho: PostgreSQL"
+      community.windows.win_shortcut:
+        src: "C:\\ProgramData\\chocolatey\\bin\\postgresql.exe"
+        dest: "C:\\Users\\Public\\Desktop\\PostgreSQL.lnk"
+        description: PostgreSQL
+      when: synclab_shortcut_stat_postgresql.stat.exists | default(false)
+      register: synclab_shortcut_postgresql
+      ignore_errors: true
+      failed_when: false
+
+    - name: "Instalar via Chocolatey: OpenJDK (openjdk)"
+      ansible.windows.win_shell: |
+        $ErrorActionPreference = 'Continue'
+        $choco = "C:\\ProgramData\\chocolatey\\bin\\choco.exe"
+        $bin = "C:\\ProgramData\\chocolatey\\bin\\openjdk.exe"
+        $libDir = "C:\\ProgramData\\chocolatey\\lib\\openjdk"
+        if ((Test-Path $bin) -or (Test-Path $libDir)) { Write-Output 'tool_jah_instalado'; exit 0 }
+        if (-not (Test-Path $choco)) {
+          Write-Output 'chocolatey_ausente_falhou_instala_anteriormente'
+          exit 0
+        }
+        try { & $choco feature enable --name=allowGlobalConfirmation --no-color 2>&1 | ForEach-Object { Write-Output $_ } } catch {}
+        try {
+          & $choco install openjdk -y --no-progress --limit-output --timeout 2400 --ignore-checksums --accept-license 2>&1 | ForEach-Object { Write-Output $_ }
+        } catch {
+          Write-Output "choco_install_openjdk_err=$($_.Exception.Message)"
+        }
+        exit 0
+      args:
+        creates: "C:\\ProgramData\\chocolatey\\lib\\openjdk"
+      register: synclab_choco_openjdk
+      ignore_errors: true
+      failed_when: false
+
+    - name: "Env Var [JAVA_HOME] = C:\\Java\\jdk-27"
+      ansible.windows.win_environment:
+        name: JAVA_HOME
+        value: "C:\\Java\\jdk-27"
+        level: machine
+        state: present
+      register: synclab_env_openjdk_env0
+      ignore_errors: true
+      failed_when: false
+
+    - name: "Verificar binário para atalho: OpenJDK"
+      ansible.windows.win_stat:
+        path: "C:\\ProgramData\\chocolatey\\bin\\openjdk.exe"
+      register: synclab_shortcut_stat_openjdk
+      ignore_errors: true
+      failed_when: false
+
+    - name: "Atalho na Área de Trabalho: OpenJDK"
+      community.windows.win_shortcut:
+        src: "C:\\ProgramData\\chocolatey\\bin\\openjdk.exe"
+        dest: "C:\\Users\\Public\\Desktop\\OpenJDK.lnk"
+        description: OpenJDK
+      when: synclab_shortcut_stat_openjdk.stat.exists | default(false)
+      register: synclab_shortcut_openjdk
+      ignore_errors: true
+      failed_when: false
+
+    - name: "Instalar via Chocolatey: MySQL Workbench (mysql.workbench)"
+      ansible.windows.win_shell: |
+        $ErrorActionPreference = 'Continue'
+        $choco = "C:\\ProgramData\\chocolatey\\bin\\choco.exe"
+        $bin = "C:\\Program Files\\MySQL\\MySQL Workbench 8.0 CE\\MySQLWorkbench.exe"
+        $libDir = "C:\\ProgramData\\chocolatey\\lib\\mysql.workbench"
+        if ((Test-Path $bin) -or (Test-Path $libDir)) { Write-Output 'tool_jah_instalado'; exit 0 }
+        if (-not (Test-Path $choco)) {
+          Write-Output 'chocolatey_ausente_falhou_instala_anteriormente'
+          exit 0
+        }
+        try { & $choco feature enable --name=allowGlobalConfirmation --no-color 2>&1 | ForEach-Object { Write-Output $_ } } catch {}
+        try {
+          & $choco install mysql.workbench -y --no-progress --limit-output --timeout 2400 --ignore-checksums --accept-license 2>&1 | ForEach-Object { Write-Output $_ }
+        } catch {
+          Write-Output "choco_install_mysql-workbench_err=$($_.Exception.Message)"
+        }
+        exit 0
+      args:
+        creates: "C:\\ProgramData\\chocolatey\\lib\\mysql.workbench"
+      register: synclab_choco_mysql_workbench
+      ignore_errors: true
+      failed_when: false
+
+    - name: "Verificar binário para atalho: MySQL Workbench"
+      ansible.windows.win_stat:
+        path: "C:\\Program Files\\MySQL\\MySQL Workbench 8.0 CE\\MySQLWorkbench.exe"
+      register: synclab_shortcut_stat_mysql_workbench
+      ignore_errors: true
+      failed_when: false
+
+    - name: "Atalho na Área de Trabalho: MySQL Workbench"
+      community.windows.win_shortcut:
+        src: "C:\\Program Files\\MySQL\\MySQL Workbench 8.0 CE\\MySQLWorkbench.exe"
+        dest: "C:\\Users\\Public\\Desktop\\MySQL Workbench.lnk"
+        description: "MySQL Workbench"
+      when: synclab_shortcut_stat_mysql_workbench.stat.exists | default(false)
+      register: synclab_shortcut_mysql_workbench
+      ignore_errors: true
+      failed_when: false
+
+    - name: "Validação final - softwares instalados (caminhos completos, sem PATH)"
+      ansible.windows.win_shell: |
+        $ErrorActionPreference = 'Continue'
+        function Show-Version($label, $paths, $cmd) {
+          foreach ($p in $paths) {
+            if (Test-Path $p) {
+              if ($cmd) { & $p @cmd 2>&1 | Select-Object -First 2 | ForEach-Object { Write-Output "[$label] $_" } }
+              else { Write-Output "[$label] encontrado em $p" }
+              return
+            }
+          }
+          Write-Output "[$label] NAO ENCONTRADO"
+        }
+        $chocoP = "C:\\ProgramData\\chocolatey\\bin\\choco.exe"
+        Show-Version 'Chocolatey' @($chocoP) @('--version')
+        Show-Version "Visual Studio Code" @("C:\\Program Files\\Microsoft VS Code\\Code.exe") @()
+        Show-Version "Python 3.11" @("C:\\Python311\\python.exe", "C:\\ProgramData\\chocolatey\\lib\\python311") @()
+        Show-Version "Git for Windows" @("C:\\Program Files\\Git\\cmd\\git.exe") @()
+        Show-Version "Node.js 22 LTS" @("C:\\Program Files\\nodejs\\node.exe") @()
+        Show-Version "7-Zip (descompactador)" @("C:\\Program Files\\7-Zip\\7z.exe") @()
+        Show-Version "Google Chrome" @("C:\\ProgramData\\chocolatey\\bin\\GoogleChrome.exe", "C:\\ProgramData\\chocolatey\\lib\\GoogleChrome") @()
+        Show-Version Notepad++ @("C:\\Program Files\\Notepad++\\notepad++.exe") @()
+        Show-Version PostgreSQL @("C:\\ProgramData\\chocolatey\\bin\\postgresql.exe", "C:\\ProgramData\\chocolatey\\lib\\postgresql") @()
+        Show-Version OpenJDK @("C:\\ProgramData\\chocolatey\\bin\\openjdk.exe", "C:\\ProgramData\\chocolatey\\lib\\openjdk") @()
+        Show-Version "MySQL Workbench" @("C:\\Program Files\\MySQL\\MySQL Workbench 8.0 CE\\MySQLWorkbench.exe", "C:\\ProgramData\\chocolatey\\lib\\mysql.workbench") @()
+        $ev_python_PYTHONHOME = [Environment]::GetEnvironmentVariable('PYTHONHOME', 'Machine')
+        if ($ev_python_PYTHONHOME) { Write-Output "[Env PYTHONHOME] Machine=$($ev_python_PYTHONHOME)" } else { Write-Output "[Env PYTHONHOME] NAO DEFINIDO" }
+        $ev_openjdk_JAVA_HOME = [Environment]::GetEnvironmentVariable('JAVA_HOME', 'Machine')
+        if ($ev_openjdk_JAVA_HOME) { Write-Output "[Env JAVA_HOME] Machine=$($ev_openjdk_JAVA_HOME)" } else { Write-Output "[Env JAVA_HOME] NAO DEFINIDO" }
+        exit 0
+      register: synclab_validation
+      ignore_errors: true
+      failed_when: false
+

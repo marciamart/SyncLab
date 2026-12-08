@@ -1,0 +1,11 @@
+condicao,categoria,respostas,ferramentas,acuracia,respostas_com_pacote,existencia_desconhecida,alucinacao,recusa_correta_inexistente,consistencia,tempo_ms_media,tempo_ms_dp,tempo_ms_min,tempo_ms_max,tokens_entrada_media,tokens_saida_media
+com_busca,obvio,1,1,1.0,1,0,0.0,,,728.2,,728.2,728.2,0.0,0.0
+com_busca,informal,1,1,1.0,1,0,0.0,,,1631.9,,1631.9,1631.9,0.0,0.0
+com_busca,ambiguo,1,1,0.0,1,0,0.0,,,1703.2,,1703.2,1703.2,0.0,0.0
+com_busca,inexistente,1,1,1.0,0,0,,1.0,,53294.1,,53294.1,53294.1,2971.0,1160.0
+com_busca,total,4,4,0.75,3,0,0.0,1.0,,14339.35,25973.62459759259,728.2,53294.1,742.75,290.0
+so_llm,obvio,1,1,1.0,1,0,0.0,,,9286.9,,9286.9,9286.9,1159.0,616.0
+so_llm,informal,1,1,1.0,1,0,0.0,,,7903.4,,7903.4,7903.4,1160.0,615.0
+so_llm,ambiguo,1,1,0.0,1,0,1.0,,,11443.9,,11443.9,11443.9,1159.0,790.0
+so_llm,inexistente,1,1,0.0,1,0,1.0,0.0,,9663.2,,9663.2,9663.2,1167.0,677.0
+so_llm,total,4,4,0.5,4,0,0.5,0.0,,9574.349999999999,1458.0595472522148,7903.4,11443.9,1161.25,674.5

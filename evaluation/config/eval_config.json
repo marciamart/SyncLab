@@ -1,0 +1,40 @@
+{
+  "_comentario": "Parametros da avaliacao (protocolo spec/PROTOCOLO_AVALIACAO.md). Edite antes de cada bateria; o arquivo e copiado para os metadados do ambiente.",
+
+  "api_url": "http://localhost:8000",
+  "backend_container": "synclab-backend",
+  "inventory_in_container": "/srv/data/inventory/inventory.yml",
+
+  "hypervisor": "auto",
+  "snapshots": {
+    "base_limpa": "base-limpa",
+    "pos_onboarding": "pos-onboarding"
+  },
+  "vms": [
+    {"name": "LAB-PC01", "hostname": "LAB-PC01", "ip": "192.168.100.201", "machine_uuid": ""},
+    {"name": "LAB-PC02", "hostname": "LAB-PC02", "ip": "192.168.100.202", "machine_uuid": ""},
+    {"name": "LAB-PC03", "hostname": "LAB-PC03", "ip": "192.168.100.203", "machine_uuid": ""}
+  ],
+
+  "e2": {
+    "cenarios_n_vms": [1, 2, 3],
+    "repeticoes": 5,
+    "timeout_online_s": 900,
+    "timeout_sincronizacao_s": 5400,
+    "intervalo_poll_s": 5,
+    "espera_apos_online_s": 30
+  },
+
+  "e1": {
+    "repeticoes": 3,
+    "condicoes": ["com_busca", "so_llm"],
+    "pausa_entre_chamadas_s": 1.0
+  },
+
+  "ambiente": {
+    "velocidade_internet_download_mbps": 475.20,
+    "velocidade_internet_upload_mbps": 97.74,
+    "como_medida": "ex.: speedtest.net no host, antes da bateria",
+    "observacoes": ""
+  }
+}

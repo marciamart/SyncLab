@@ -1,0 +1,38 @@
+---
+- name: SyncLab - Perfil Padrao de preparacao para laboratorio
+  hosts: all
+  gather_facts: false
+  tasks:
+    - name: Validar conectividade Windows via win_ping
+      ansible.windows.win_ping:
+
+    - name: Garantir diretorio temporario SyncLab
+      ansible.windows.win_file:
+        path: C:\Temp\SyncLab
+        state: directory
+
+
+    - name: Baixar Microsoft OpenJDK 19 MSI
+      ansible.windows.win_get_url:
+        url: https://aka.ms/download-jdk/microsoft-jdk-19.0.2-windows-x64.msi
+        dest: C:\Temp\SyncLab\microsoft-openjdk-19.msi
+        force: false
+
+    - name: Instalar Java 19 (Microsoft OpenJDK)
+      ansible.windows.win_package:
+        path: C:\Temp\SyncLab\microsoft-openjdk-19.msi
+        state: present
+        arguments: /qn /norestart
+        expected_return_code: [0, 3010]
+
+    - name: Garantir Path da maquina com Java
+      ansible.windows.win_path:
+        elements:
+          - C:\Program Files\Microsoft\jdk-19.0.2-hotspot\bin
+        scope: machine
+        state: present
+
+    - name: Validacao final - versao do Java
+      ansible.windows.win_command: java -version
+      ignore_errors: true
+      register: java_version_check

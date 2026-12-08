@@ -1,0 +1,24 @@
+% Gerado por evaluation/scripts/analyze.py em 2026-11-30T13:30:27.946Z
+% Requer \usepackage{booktabs}
+\begin{table}[htbp]
+  \centering
+  \caption{Resolvedor de pacotes: acurácia, alucinação, recusa correta e consistência por condição e categoria}
+  \label{tab:e1-resolvedor}
+  \begin{tabular}{llrrrrrr}
+    \toprule
+    Condição & Categoria & $n$ & Acurácia & Alucinação & Recusa correta & Consistência & Tempo (s) \\
+    \midrule
+    Com busca & Óbvio & 30 & 100,0\% & 0,0\% & -- & 100,0\% & 25,20 (43,28) \\
+    Com busca & Informal & 30 & 90,0\% & 0,0\% & -- & 100,0\% & 31,96 (48,05) \\
+    Com busca & Ambíguo & 21 & 28,6\% & 0,0\% & -- & 100,0\% & 38,87 (53,27) \\
+    Com busca & Inexistente & 21 & 100,0\% & -- & 100,0\% & 100,0\% & 116,78 (24,71) \\
+    Com busca & Total & 102 & 82,4\% & 0,0\% & 100,0\% & 100,0\% & 48,86 (55,81) \\
+    Só LLM & Óbvio & 30 & 90,0\% & 10,0\% & -- & 90,0\% & 8,35 (1,67) \\
+    Só LLM & Informal & 30 & 96,7\% & 3,3\% & -- & 70,0\% & 8,14 (1,20) \\
+    Só LLM & Ambíguo & 21 & 19,0\% & 57,1\% & -- & 85,7\% & 9,46 (3,40) \\
+    Só LLM & Inexistente & 21 & 0,0\% & 100,0\% & 0,0\% & 85,7\% & 8,58 (0,70) \\
+    Só LLM & Total & 102 & 58,8\% & 36,3\% & 0,0\% & 82,4\% & 8,56 (1,96) \\
+    \bottomrule
+  \end{tabular}
+  \par\smallskip\footnotesize Alucinação: pacotes retornados inexistentes no repositório / respostas com pacote. Tempo: média (desvio padrão). Consistência: ferramentas com a mesma resposta em todas as repetições.
+\end{table}

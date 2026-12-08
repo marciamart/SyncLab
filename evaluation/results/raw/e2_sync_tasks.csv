@@ -1,0 +1,661 @@
+run_id,host,ferramenta,status,tempo_tarefa_s,mensagem_erro,experiment,n_vms,repetition,execucao,status_validacao,metodo,task_ansible
+b7574e4f-ffcc-4c54-a99f-5d24de5db6e0,LAB-PC01,chocolatey,changed,27.74,,E2,1,1,primeira,installed,exe,03. Instalar Chocolatey (gerenciador de pacotes)
+b7574e4f-ffcc-4c54-a99f-5d24de5db6e0,LAB-PC01,visual-studio-code,changed,56.91,,E2,1,1,primeira,installed,exe,Instalar EXE: Visual Studio Code
+b7574e4f-ffcc-4c54-a99f-5d24de5db6e0,LAB-PC01,python,changed,75.63,,E2,1,1,primeira,installed,chocolatey,Instalar via Chocolatey: Python 3.11 (python311)
+b7574e4f-ffcc-4c54-a99f-5d24de5db6e0,LAB-PC01,git,changed,21.21,,E2,1,1,primeira,installed,exe,Instalar EXE: Git for Windows
+b7574e4f-ffcc-4c54-a99f-5d24de5db6e0,LAB-PC01,node-js,changed,12.77,,E2,1,1,primeira,installed,msi,Instalar MSI: Node.js 22 LTS
+b7574e4f-ffcc-4c54-a99f-5d24de5db6e0,LAB-PC01,7-zip,changed,10.2,,E2,1,1,primeira,installed,msi,Instalar MSI: 7-Zip (descompactador)
+b7574e4f-ffcc-4c54-a99f-5d24de5db6e0,LAB-PC01,google-chrome,changed,49.7,,E2,1,1,primeira,installed,chocolatey,Instalar via Chocolatey: Google Chrome (GoogleChrome)
+b7574e4f-ffcc-4c54-a99f-5d24de5db6e0,LAB-PC01,notepad,changed,11.17,,E2,1,1,primeira,installed,exe,Instalar EXE: Notepad++
+b7574e4f-ffcc-4c54-a99f-5d24de5db6e0,LAB-PC01,postgresql,changed,46.35,- postgresql18 (exited 1) - Error while running 'C:\ProgramData\chocolatey\lib\postgresql18\tools\chocolateyInstall.ps1'.,E2,1,1,primeira,failed,chocolatey,Instalar via Chocolatey: PostgreSQL (postgresql)
+b7574e4f-ffcc-4c54-a99f-5d24de5db6e0,LAB-PC01,openjdk,changed,25.07,,E2,1,1,primeira,installed,chocolatey,Instalar via Chocolatey: OpenJDK (openjdk)
+b7574e4f-ffcc-4c54-a99f-5d24de5db6e0,LAB-PC01,mysql-workbench,changed,82.19,,E2,1,1,primeira,installed,chocolatey,Instalar via Chocolatey: MySQL Workbench (mysql.workbench)
+91c9af81-9d10-4b29-a335-0bce58579a37,LAB-PC01,chocolatey,skipped,10.71,,E2,1,1,reexecucao,already_installed,exe,03. Instalar Chocolatey (gerenciador de pacotes)
+91c9af81-9d10-4b29-a335-0bce58579a37,LAB-PC01,visual-studio-code,changed,43.97,,E2,1,1,reexecucao,installed,exe,Instalar EXE: Visual Studio Code
+91c9af81-9d10-4b29-a335-0bce58579a37,LAB-PC01,python,skipped,14.21,,E2,1,1,reexecucao,already_installed,chocolatey,Instalar via Chocolatey: Python 3.11 (python311)
+91c9af81-9d10-4b29-a335-0bce58579a37,LAB-PC01,git,changed,26.15,,E2,1,1,reexecucao,installed,exe,Instalar EXE: Git for Windows
+91c9af81-9d10-4b29-a335-0bce58579a37,LAB-PC01,node-js,ok,6.52,,E2,1,1,reexecucao,installed,msi,Instalar MSI: Node.js 22 LTS
+91c9af81-9d10-4b29-a335-0bce58579a37,LAB-PC01,7-zip,ok,8.42,,E2,1,1,reexecucao,installed,msi,Instalar MSI: 7-Zip (descompactador)
+91c9af81-9d10-4b29-a335-0bce58579a37,LAB-PC01,google-chrome,skipped,10.14,,E2,1,1,reexecucao,already_installed,chocolatey,Instalar via Chocolatey: Google Chrome (GoogleChrome)
+91c9af81-9d10-4b29-a335-0bce58579a37,LAB-PC01,notepad,changed,10.79,,E2,1,1,reexecucao,installed,exe,Instalar EXE: Notepad++
+91c9af81-9d10-4b29-a335-0bce58579a37,LAB-PC01,postgresql,changed,28.58,- postgresql18 (exited 1) - Error while running 'C:\ProgramData\chocolatey\lib\postgresql18\tools\chocolateyInstall.ps1'.,E2,1,1,reexecucao,failed,chocolatey,Instalar via Chocolatey: PostgreSQL (postgresql)
+91c9af81-9d10-4b29-a335-0bce58579a37,LAB-PC01,openjdk,skipped,7.88,,E2,1,1,reexecucao,already_installed,chocolatey,Instalar via Chocolatey: OpenJDK (openjdk)
+91c9af81-9d10-4b29-a335-0bce58579a37,LAB-PC01,mysql-workbench,skipped,8.13,,E2,1,1,reexecucao,already_installed,chocolatey,Instalar via Chocolatey: MySQL Workbench (mysql.workbench)
+420293ea-19d0-425d-abc9-b46e75f9484e,LAB-PC01,chocolatey,changed,26.28,,E2,1,2,primeira,installed,exe,03. Instalar Chocolatey (gerenciador de pacotes)
+420293ea-19d0-425d-abc9-b46e75f9484e,LAB-PC01,visual-studio-code,changed,49.79,,E2,1,2,primeira,installed,exe,Instalar EXE: Visual Studio Code
+420293ea-19d0-425d-abc9-b46e75f9484e,LAB-PC01,python,changed,78.74,,E2,1,2,primeira,installed,chocolatey,Instalar via Chocolatey: Python 3.11 (python311)
+420293ea-19d0-425d-abc9-b46e75f9484e,LAB-PC01,git,changed,21.7,,E2,1,2,primeira,installed,exe,Instalar EXE: Git for Windows
+420293ea-19d0-425d-abc9-b46e75f9484e,LAB-PC01,node-js,changed,13.1,,E2,1,2,primeira,installed,msi,Instalar MSI: Node.js 22 LTS
+420293ea-19d0-425d-abc9-b46e75f9484e,LAB-PC01,7-zip,changed,10.48,,E2,1,2,primeira,installed,msi,Instalar MSI: 7-Zip (descompactador)
+420293ea-19d0-425d-abc9-b46e75f9484e,LAB-PC01,google-chrome,changed,50.35,,E2,1,2,primeira,installed,chocolatey,Instalar via Chocolatey: Google Chrome (GoogleChrome)
+420293ea-19d0-425d-abc9-b46e75f9484e,LAB-PC01,notepad,changed,10.78,,E2,1,2,primeira,installed,exe,Instalar EXE: Notepad++
+420293ea-19d0-425d-abc9-b46e75f9484e,LAB-PC01,postgresql,changed,42.71,- postgresql18 (exited 1) - Error while running 'C:\ProgramData\chocolatey\lib\postgresql18\tools\chocolateyInstall.ps1'.,E2,1,2,primeira,failed,chocolatey,Instalar via Chocolatey: PostgreSQL (postgresql)
+420293ea-19d0-425d-abc9-b46e75f9484e,LAB-PC01,openjdk,changed,23.13,,E2,1,2,primeira,installed,chocolatey,Instalar via Chocolatey: OpenJDK (openjdk)
+420293ea-19d0-425d-abc9-b46e75f9484e,LAB-PC01,mysql-workbench,changed,83.55,,E2,1,2,primeira,installed,chocolatey,Instalar via Chocolatey: MySQL Workbench (mysql.workbench)
+96d445bb-680c-4ab4-8d80-42d4c9241bdd,LAB-PC01,chocolatey,skipped,11.63,,E2,1,2,reexecucao,already_installed,exe,03. Instalar Chocolatey (gerenciador de pacotes)
+96d445bb-680c-4ab4-8d80-42d4c9241bdd,LAB-PC01,visual-studio-code,changed,42.54,,E2,1,2,reexecucao,installed,exe,Instalar EXE: Visual Studio Code
+96d445bb-680c-4ab4-8d80-42d4c9241bdd,LAB-PC01,python,skipped,13.98,,E2,1,2,reexecucao,already_installed,chocolatey,Instalar via Chocolatey: Python 3.11 (python311)
+96d445bb-680c-4ab4-8d80-42d4c9241bdd,LAB-PC01,git,changed,27.05,,E2,1,2,reexecucao,installed,exe,Instalar EXE: Git for Windows
+96d445bb-680c-4ab4-8d80-42d4c9241bdd,LAB-PC01,node-js,ok,6.71,,E2,1,2,reexecucao,installed,msi,Instalar MSI: Node.js 22 LTS
+96d445bb-680c-4ab4-8d80-42d4c9241bdd,LAB-PC01,7-zip,ok,8.47,,E2,1,2,reexecucao,installed,msi,Instalar MSI: 7-Zip (descompactador)
+96d445bb-680c-4ab4-8d80-42d4c9241bdd,LAB-PC01,google-chrome,skipped,8.39,,E2,1,2,reexecucao,already_installed,chocolatey,Instalar via Chocolatey: Google Chrome (GoogleChrome)
+96d445bb-680c-4ab4-8d80-42d4c9241bdd,LAB-PC01,notepad,changed,10.83,,E2,1,2,reexecucao,installed,exe,Instalar EXE: Notepad++
+96d445bb-680c-4ab4-8d80-42d4c9241bdd,LAB-PC01,postgresql,changed,28.66,- postgresql18 (exited 1) - Error while running 'C:\ProgramData\chocolatey\lib\postgresql18\tools\chocolateyInstall.ps1'.,E2,1,2,reexecucao,failed,chocolatey,Instalar via Chocolatey: PostgreSQL (postgresql)
+96d445bb-680c-4ab4-8d80-42d4c9241bdd,LAB-PC01,openjdk,skipped,7.79,,E2,1,2,reexecucao,already_installed,chocolatey,Instalar via Chocolatey: OpenJDK (openjdk)
+96d445bb-680c-4ab4-8d80-42d4c9241bdd,LAB-PC01,mysql-workbench,skipped,8.2,,E2,1,2,reexecucao,already_installed,chocolatey,Instalar via Chocolatey: MySQL Workbench (mysql.workbench)
+95eb979b-6efb-43d3-ab37-c9b48f5a7b99,LAB-PC01,chocolatey,changed,27.25,,E2,1,3,primeira,installed,exe,03. Instalar Chocolatey (gerenciador de pacotes)
+95eb979b-6efb-43d3-ab37-c9b48f5a7b99,LAB-PC01,visual-studio-code,changed,47.57,,E2,1,3,primeira,installed,exe,Instalar EXE: Visual Studio Code
+95eb979b-6efb-43d3-ab37-c9b48f5a7b99,LAB-PC01,python,changed,71.52,,E2,1,3,primeira,installed,chocolatey,Instalar via Chocolatey: Python 3.11 (python311)
+95eb979b-6efb-43d3-ab37-c9b48f5a7b99,LAB-PC01,git,changed,20.47,,E2,1,3,primeira,installed,exe,Instalar EXE: Git for Windows
+95eb979b-6efb-43d3-ab37-c9b48f5a7b99,LAB-PC01,node-js,changed,13.07,,E2,1,3,primeira,installed,msi,Instalar MSI: Node.js 22 LTS
+95eb979b-6efb-43d3-ab37-c9b48f5a7b99,LAB-PC01,7-zip,changed,9.98,,E2,1,3,primeira,installed,msi,Instalar MSI: 7-Zip (descompactador)
+95eb979b-6efb-43d3-ab37-c9b48f5a7b99,LAB-PC01,google-chrome,changed,51.42,,E2,1,3,primeira,installed,chocolatey,Instalar via Chocolatey: Google Chrome (GoogleChrome)
+95eb979b-6efb-43d3-ab37-c9b48f5a7b99,LAB-PC01,notepad,changed,11.32,,E2,1,3,primeira,installed,exe,Instalar EXE: Notepad++
+95eb979b-6efb-43d3-ab37-c9b48f5a7b99,LAB-PC01,postgresql,changed,41.27,- postgresql18 (exited 1) - Error while running 'C:\ProgramData\chocolatey\lib\postgresql18\tools\chocolateyInstall.ps1'.,E2,1,3,primeira,failed,chocolatey,Instalar via Chocolatey: PostgreSQL (postgresql)
+95eb979b-6efb-43d3-ab37-c9b48f5a7b99,LAB-PC01,openjdk,changed,24.45,,E2,1,3,primeira,installed,chocolatey,Instalar via Chocolatey: OpenJDK (openjdk)
+95eb979b-6efb-43d3-ab37-c9b48f5a7b99,LAB-PC01,mysql-workbench,changed,85.75,,E2,1,3,primeira,installed,chocolatey,Instalar via Chocolatey: MySQL Workbench (mysql.workbench)
+e017f05c-f23a-4185-af69-55e800f34853,LAB-PC01,chocolatey,skipped,9.59,,E2,1,3,reexecucao,already_installed,exe,03. Instalar Chocolatey (gerenciador de pacotes)
+e017f05c-f23a-4185-af69-55e800f34853,LAB-PC01,visual-studio-code,changed,41.32,,E2,1,3,reexecucao,installed,exe,Instalar EXE: Visual Studio Code
+e017f05c-f23a-4185-af69-55e800f34853,LAB-PC01,python,skipped,13.92,,E2,1,3,reexecucao,already_installed,chocolatey,Instalar via Chocolatey: Python 3.11 (python311)
+e017f05c-f23a-4185-af69-55e800f34853,LAB-PC01,git,changed,22.59,,E2,1,3,reexecucao,installed,exe,Instalar EXE: Git for Windows
+e017f05c-f23a-4185-af69-55e800f34853,LAB-PC01,node-js,ok,10.1,,E2,1,3,reexecucao,installed,msi,Instalar MSI: Node.js 22 LTS
+e017f05c-f23a-4185-af69-55e800f34853,LAB-PC01,7-zip,ok,9.2,,E2,1,3,reexecucao,installed,msi,Instalar MSI: 7-Zip (descompactador)
+e017f05c-f23a-4185-af69-55e800f34853,LAB-PC01,google-chrome,skipped,8.35,,E2,1,3,reexecucao,already_installed,chocolatey,Instalar via Chocolatey: Google Chrome (GoogleChrome)
+e017f05c-f23a-4185-af69-55e800f34853,LAB-PC01,notepad,changed,10.87,,E2,1,3,reexecucao,installed,exe,Instalar EXE: Notepad++
+e017f05c-f23a-4185-af69-55e800f34853,LAB-PC01,postgresql,changed,29.69,- postgresql18 (exited 1) - Error while running 'C:\ProgramData\chocolatey\lib\postgresql18\tools\chocolateyInstall.ps1'.,E2,1,3,reexecucao,failed,chocolatey,Instalar via Chocolatey: PostgreSQL (postgresql)
+e017f05c-f23a-4185-af69-55e800f34853,LAB-PC01,openjdk,skipped,7.73,,E2,1,3,reexecucao,already_installed,chocolatey,Instalar via Chocolatey: OpenJDK (openjdk)
+e017f05c-f23a-4185-af69-55e800f34853,LAB-PC01,mysql-workbench,skipped,7.99,,E2,1,3,reexecucao,already_installed,chocolatey,Instalar via Chocolatey: MySQL Workbench (mysql.workbench)
+f9b370b7-1db2-4221-8368-140a1f51da49,LAB-PC01,chocolatey,changed,31.2,,E2,1,4,primeira,installed,exe,03. Instalar Chocolatey (gerenciador de pacotes)
+f9b370b7-1db2-4221-8368-140a1f51da49,LAB-PC01,visual-studio-code,changed,47.14,,E2,1,4,primeira,installed,exe,Instalar EXE: Visual Studio Code
+f9b370b7-1db2-4221-8368-140a1f51da49,LAB-PC01,python,changed,71.87,,E2,1,4,primeira,installed,chocolatey,Instalar via Chocolatey: Python 3.11 (python311)
+f9b370b7-1db2-4221-8368-140a1f51da49,LAB-PC01,git,changed,20.51,,E2,1,4,primeira,installed,exe,Instalar EXE: Git for Windows
+f9b370b7-1db2-4221-8368-140a1f51da49,LAB-PC01,node-js,changed,13.15,,E2,1,4,primeira,installed,msi,Instalar MSI: Node.js 22 LTS
+f9b370b7-1db2-4221-8368-140a1f51da49,LAB-PC01,7-zip,changed,10.14,,E2,1,4,primeira,installed,msi,Instalar MSI: 7-Zip (descompactador)
+f9b370b7-1db2-4221-8368-140a1f51da49,LAB-PC01,google-chrome,changed,52.22,,E2,1,4,primeira,installed,chocolatey,Instalar via Chocolatey: Google Chrome (GoogleChrome)
+f9b370b7-1db2-4221-8368-140a1f51da49,LAB-PC01,notepad,changed,10.78,,E2,1,4,primeira,installed,exe,Instalar EXE: Notepad++
+f9b370b7-1db2-4221-8368-140a1f51da49,LAB-PC01,postgresql,changed,46.26,- postgresql18 (exited 1) - Error while running 'C:\ProgramData\chocolatey\lib\postgresql18\tools\chocolateyInstall.ps1'.,E2,1,4,primeira,failed,chocolatey,Instalar via Chocolatey: PostgreSQL (postgresql)
+f9b370b7-1db2-4221-8368-140a1f51da49,LAB-PC01,openjdk,changed,23.62,,E2,1,4,primeira,installed,chocolatey,Instalar via Chocolatey: OpenJDK (openjdk)
+f9b370b7-1db2-4221-8368-140a1f51da49,LAB-PC01,mysql-workbench,changed,82.23,,E2,1,4,primeira,installed,chocolatey,Instalar via Chocolatey: MySQL Workbench (mysql.workbench)
+70a1fa34-4ed3-4cfe-aee2-47b8efcecd25,LAB-PC01,chocolatey,skipped,10.42,,E2,1,4,reexecucao,already_installed,exe,03. Instalar Chocolatey (gerenciador de pacotes)
+70a1fa34-4ed3-4cfe-aee2-47b8efcecd25,LAB-PC01,visual-studio-code,changed,41.85,,E2,1,4,reexecucao,installed,exe,Instalar EXE: Visual Studio Code
+70a1fa34-4ed3-4cfe-aee2-47b8efcecd25,LAB-PC01,python,skipped,13.87,,E2,1,4,reexecucao,already_installed,chocolatey,Instalar via Chocolatey: Python 3.11 (python311)
+70a1fa34-4ed3-4cfe-aee2-47b8efcecd25,LAB-PC01,git,changed,26.24,,E2,1,4,reexecucao,installed,exe,Instalar EXE: Git for Windows
+70a1fa34-4ed3-4cfe-aee2-47b8efcecd25,LAB-PC01,node-js,ok,6.66,,E2,1,4,reexecucao,installed,msi,Instalar MSI: Node.js 22 LTS
+70a1fa34-4ed3-4cfe-aee2-47b8efcecd25,LAB-PC01,7-zip,ok,8.98,,E2,1,4,reexecucao,installed,msi,Instalar MSI: 7-Zip (descompactador)
+70a1fa34-4ed3-4cfe-aee2-47b8efcecd25,LAB-PC01,google-chrome,skipped,8.31,,E2,1,4,reexecucao,already_installed,chocolatey,Instalar via Chocolatey: Google Chrome (GoogleChrome)
+70a1fa34-4ed3-4cfe-aee2-47b8efcecd25,LAB-PC01,notepad,changed,12.37,,E2,1,4,reexecucao,installed,exe,Instalar EXE: Notepad++
+70a1fa34-4ed3-4cfe-aee2-47b8efcecd25,LAB-PC01,postgresql,changed,28.66,- postgresql18 (exited 1) - Error while running 'C:\ProgramData\chocolatey\lib\postgresql18\tools\chocolateyInstall.ps1'.,E2,1,4,reexecucao,failed,chocolatey,Instalar via Chocolatey: PostgreSQL (postgresql)
+70a1fa34-4ed3-4cfe-aee2-47b8efcecd25,LAB-PC01,openjdk,skipped,7.75,,E2,1,4,reexecucao,already_installed,chocolatey,Instalar via Chocolatey: OpenJDK (openjdk)
+70a1fa34-4ed3-4cfe-aee2-47b8efcecd25,LAB-PC01,mysql-workbench,skipped,8.01,,E2,1,4,reexecucao,already_installed,chocolatey,Instalar via Chocolatey: MySQL Workbench (mysql.workbench)
+d057ad86-755a-460a-a4fe-0bf998b43c1a,LAB-PC01,chocolatey,changed,28.18,,E2,1,5,primeira,installed,exe,03. Instalar Chocolatey (gerenciador de pacotes)
+d057ad86-755a-460a-a4fe-0bf998b43c1a,LAB-PC01,visual-studio-code,changed,46.5,,E2,1,5,primeira,installed,exe,Instalar EXE: Visual Studio Code
+d057ad86-755a-460a-a4fe-0bf998b43c1a,LAB-PC01,python,changed,72.41,,E2,1,5,primeira,installed,chocolatey,Instalar via Chocolatey: Python 3.11 (python311)
+d057ad86-755a-460a-a4fe-0bf998b43c1a,LAB-PC01,git,changed,21.5,,E2,1,5,primeira,installed,exe,Instalar EXE: Git for Windows
+d057ad86-755a-460a-a4fe-0bf998b43c1a,LAB-PC01,node-js,changed,13.16,,E2,1,5,primeira,installed,msi,Instalar MSI: Node.js 22 LTS
+d057ad86-755a-460a-a4fe-0bf998b43c1a,LAB-PC01,7-zip,changed,10.28,,E2,1,5,primeira,installed,msi,Instalar MSI: 7-Zip (descompactador)
+d057ad86-755a-460a-a4fe-0bf998b43c1a,LAB-PC01,google-chrome,changed,52.98,,E2,1,5,primeira,installed,chocolatey,Instalar via Chocolatey: Google Chrome (GoogleChrome)
+d057ad86-755a-460a-a4fe-0bf998b43c1a,LAB-PC01,notepad,changed,11.02,,E2,1,5,primeira,installed,exe,Instalar EXE: Notepad++
+d057ad86-755a-460a-a4fe-0bf998b43c1a,LAB-PC01,postgresql,changed,43.95,- postgresql18 (exited 1) - Error while running 'C:\ProgramData\chocolatey\lib\postgresql18\tools\chocolateyInstall.ps1'.,E2,1,5,primeira,failed,chocolatey,Instalar via Chocolatey: PostgreSQL (postgresql)
+d057ad86-755a-460a-a4fe-0bf998b43c1a,LAB-PC01,openjdk,changed,25.07,,E2,1,5,primeira,installed,chocolatey,Instalar via Chocolatey: OpenJDK (openjdk)
+d057ad86-755a-460a-a4fe-0bf998b43c1a,LAB-PC01,mysql-workbench,changed,83.28,,E2,1,5,primeira,installed,chocolatey,Instalar via Chocolatey: MySQL Workbench (mysql.workbench)
+29e42f4d-6e6a-4c20-99a1-1f1fa6f4d544,LAB-PC01,chocolatey,skipped,9.66,,E2,1,5,reexecucao,already_installed,exe,03. Instalar Chocolatey (gerenciador de pacotes)
+29e42f4d-6e6a-4c20-99a1-1f1fa6f4d544,LAB-PC01,visual-studio-code,changed,41.89,,E2,1,5,reexecucao,installed,exe,Instalar EXE: Visual Studio Code
+29e42f4d-6e6a-4c20-99a1-1f1fa6f4d544,LAB-PC01,python,skipped,13.83,,E2,1,5,reexecucao,already_installed,chocolatey,Instalar via Chocolatey: Python 3.11 (python311)
+29e42f4d-6e6a-4c20-99a1-1f1fa6f4d544,LAB-PC01,git,changed,22.07,,E2,1,5,reexecucao,installed,exe,Instalar EXE: Git for Windows
+29e42f4d-6e6a-4c20-99a1-1f1fa6f4d544,LAB-PC01,node-js,ok,8.59,,E2,1,5,reexecucao,installed,msi,Instalar MSI: Node.js 22 LTS
+29e42f4d-6e6a-4c20-99a1-1f1fa6f4d544,LAB-PC01,7-zip,ok,10.14,,E2,1,5,reexecucao,installed,msi,Instalar MSI: 7-Zip (descompactador)
+29e42f4d-6e6a-4c20-99a1-1f1fa6f4d544,LAB-PC01,google-chrome,skipped,8.63,,E2,1,5,reexecucao,already_installed,chocolatey,Instalar via Chocolatey: Google Chrome (GoogleChrome)
+29e42f4d-6e6a-4c20-99a1-1f1fa6f4d544,LAB-PC01,notepad,changed,10.82,,E2,1,5,reexecucao,installed,exe,Instalar EXE: Notepad++
+29e42f4d-6e6a-4c20-99a1-1f1fa6f4d544,LAB-PC01,postgresql,changed,29.13,- postgresql18 (exited 1) - Error while running 'C:\ProgramData\chocolatey\lib\postgresql18\tools\chocolateyInstall.ps1'.,E2,1,5,reexecucao,failed,chocolatey,Instalar via Chocolatey: PostgreSQL (postgresql)
+29e42f4d-6e6a-4c20-99a1-1f1fa6f4d544,LAB-PC01,openjdk,skipped,7.77,,E2,1,5,reexecucao,already_installed,chocolatey,Instalar via Chocolatey: OpenJDK (openjdk)
+29e42f4d-6e6a-4c20-99a1-1f1fa6f4d544,LAB-PC01,mysql-workbench,skipped,7.99,,E2,1,5,reexecucao,already_installed,chocolatey,Instalar via Chocolatey: MySQL Workbench (mysql.workbench)
+c90cdf17-fcb8-4569-bcc5-c06ab15f1016,LAB-PC01,chocolatey,changed,45.69,,E2,2,1,primeira,installed,exe,03. Instalar Chocolatey (gerenciador de pacotes)
+c90cdf17-fcb8-4569-bcc5-c06ab15f1016,LAB-PC01,visual-studio-code,changed,54.51,,E2,2,1,primeira,installed,exe,Instalar EXE: Visual Studio Code
+c90cdf17-fcb8-4569-bcc5-c06ab15f1016,LAB-PC01,python,changed,75.01,,E2,2,1,primeira,installed,chocolatey,Instalar via Chocolatey: Python 3.11 (python311)
+c90cdf17-fcb8-4569-bcc5-c06ab15f1016,LAB-PC01,git,changed,23.09,,E2,2,1,primeira,installed,exe,Instalar EXE: Git for Windows
+c90cdf17-fcb8-4569-bcc5-c06ab15f1016,LAB-PC01,node-js,changed,14.1,,E2,2,1,primeira,installed,msi,Instalar MSI: Node.js 22 LTS
+c90cdf17-fcb8-4569-bcc5-c06ab15f1016,LAB-PC01,7-zip,changed,10.91,,E2,2,1,primeira,installed,msi,Instalar MSI: 7-Zip (descompactador)
+c90cdf17-fcb8-4569-bcc5-c06ab15f1016,LAB-PC01,google-chrome,changed,49.01,,E2,2,1,primeira,installed,chocolatey,Instalar via Chocolatey: Google Chrome (GoogleChrome)
+c90cdf17-fcb8-4569-bcc5-c06ab15f1016,LAB-PC01,notepad,changed,11.82,,E2,2,1,primeira,installed,exe,Instalar EXE: Notepad++
+c90cdf17-fcb8-4569-bcc5-c06ab15f1016,LAB-PC01,postgresql,changed,46.6,- postgresql18 (exited 1) - Error while running 'C:\ProgramData\chocolatey\lib\postgresql18\tools\chocolateyInstall.ps1'.,E2,2,1,primeira,failed,chocolatey,Instalar via Chocolatey: PostgreSQL (postgresql)
+c90cdf17-fcb8-4569-bcc5-c06ab15f1016,LAB-PC01,openjdk,changed,25.27,,E2,2,1,primeira,installed,chocolatey,Instalar via Chocolatey: OpenJDK (openjdk)
+c90cdf17-fcb8-4569-bcc5-c06ab15f1016,LAB-PC01,mysql-workbench,changed,86.62,,E2,2,1,primeira,installed,chocolatey,Instalar via Chocolatey: MySQL Workbench (mysql.workbench)
+c90cdf17-fcb8-4569-bcc5-c06ab15f1016,LAB-PC02,chocolatey,changed,34.94,,E2,2,1,primeira,installed,exe,03. Instalar Chocolatey (gerenciador de pacotes)
+c90cdf17-fcb8-4569-bcc5-c06ab15f1016,LAB-PC02,visual-studio-code,changed,61.27,,E2,2,1,primeira,installed,exe,Instalar EXE: Visual Studio Code
+c90cdf17-fcb8-4569-bcc5-c06ab15f1016,LAB-PC02,python,changed,79.73,,E2,2,1,primeira,installed,chocolatey,Instalar via Chocolatey: Python 3.11 (python311)
+c90cdf17-fcb8-4569-bcc5-c06ab15f1016,LAB-PC02,git,changed,23.33,,E2,2,1,primeira,installed,exe,Instalar EXE: Git for Windows
+c90cdf17-fcb8-4569-bcc5-c06ab15f1016,LAB-PC02,node-js,changed,14.66,,E2,2,1,primeira,installed,msi,Instalar MSI: Node.js 22 LTS
+c90cdf17-fcb8-4569-bcc5-c06ab15f1016,LAB-PC02,7-zip,changed,12.19,,E2,2,1,primeira,installed,msi,Instalar MSI: 7-Zip (descompactador)
+c90cdf17-fcb8-4569-bcc5-c06ab15f1016,LAB-PC02,google-chrome,changed,56.36,,E2,2,1,primeira,installed,chocolatey,Instalar via Chocolatey: Google Chrome (GoogleChrome)
+c90cdf17-fcb8-4569-bcc5-c06ab15f1016,LAB-PC02,notepad,changed,12.21,,E2,2,1,primeira,installed,exe,Instalar EXE: Notepad++
+c90cdf17-fcb8-4569-bcc5-c06ab15f1016,LAB-PC02,postgresql,changed,46.33,- postgresql18 (exited 1) - Error while running 'C:\ProgramData\chocolatey\lib\postgresql18\tools\chocolateyInstall.ps1'.,E2,2,1,primeira,failed,chocolatey,Instalar via Chocolatey: PostgreSQL (postgresql)
+c90cdf17-fcb8-4569-bcc5-c06ab15f1016,LAB-PC02,openjdk,changed,27.58,,E2,2,1,primeira,installed,chocolatey,Instalar via Chocolatey: OpenJDK (openjdk)
+c90cdf17-fcb8-4569-bcc5-c06ab15f1016,LAB-PC02,mysql-workbench,changed,86.85,,E2,2,1,primeira,installed,chocolatey,Instalar via Chocolatey: MySQL Workbench (mysql.workbench)
+d61d7c13-01c2-402e-bfa0-9e930e278fce,LAB-PC01,chocolatey,skipped,13.53,,E2,2,1,reexecucao,already_installed,exe,03. Instalar Chocolatey (gerenciador de pacotes)
+d61d7c13-01c2-402e-bfa0-9e930e278fce,LAB-PC01,visual-studio-code,changed,48.03,,E2,2,1,reexecucao,installed,exe,Instalar EXE: Visual Studio Code
+d61d7c13-01c2-402e-bfa0-9e930e278fce,LAB-PC01,python,skipped,14.82,,E2,2,1,reexecucao,already_installed,chocolatey,Instalar via Chocolatey: Python 3.11 (python311)
+d61d7c13-01c2-402e-bfa0-9e930e278fce,LAB-PC01,git,changed,24.3,,E2,2,1,reexecucao,installed,exe,Instalar EXE: Git for Windows
+d61d7c13-01c2-402e-bfa0-9e930e278fce,LAB-PC01,node-js,ok,6.73,,E2,2,1,reexecucao,installed,msi,Instalar MSI: Node.js 22 LTS
+d61d7c13-01c2-402e-bfa0-9e930e278fce,LAB-PC01,7-zip,ok,8.84,,E2,2,1,reexecucao,installed,msi,Instalar MSI: 7-Zip (descompactador)
+d61d7c13-01c2-402e-bfa0-9e930e278fce,LAB-PC01,google-chrome,skipped,9.06,,E2,2,1,reexecucao,already_installed,chocolatey,Instalar via Chocolatey: Google Chrome (GoogleChrome)
+d61d7c13-01c2-402e-bfa0-9e930e278fce,LAB-PC01,notepad,changed,12.08,,E2,2,1,reexecucao,installed,exe,Instalar EXE: Notepad++
+d61d7c13-01c2-402e-bfa0-9e930e278fce,LAB-PC01,postgresql,changed,29.62,- postgresql18 (exited 1) - Error while running 'C:\ProgramData\chocolatey\lib\postgresql18\tools\chocolateyInstall.ps1'.,E2,2,1,reexecucao,failed,chocolatey,Instalar via Chocolatey: PostgreSQL (postgresql)
+d61d7c13-01c2-402e-bfa0-9e930e278fce,LAB-PC01,openjdk,skipped,8.34,,E2,2,1,reexecucao,already_installed,chocolatey,Instalar via Chocolatey: OpenJDK (openjdk)
+d61d7c13-01c2-402e-bfa0-9e930e278fce,LAB-PC01,mysql-workbench,skipped,8.54,,E2,2,1,reexecucao,already_installed,chocolatey,Instalar via Chocolatey: MySQL Workbench (mysql.workbench)
+d61d7c13-01c2-402e-bfa0-9e930e278fce,LAB-PC02,chocolatey,skipped,11.36,,E2,2,1,reexecucao,already_installed,exe,03. Instalar Chocolatey (gerenciador de pacotes)
+d61d7c13-01c2-402e-bfa0-9e930e278fce,LAB-PC02,visual-studio-code,changed,57.11,,E2,2,1,reexecucao,installed,exe,Instalar EXE: Visual Studio Code
+d61d7c13-01c2-402e-bfa0-9e930e278fce,LAB-PC02,python,skipped,20.08,,E2,2,1,reexecucao,already_installed,chocolatey,Instalar via Chocolatey: Python 3.11 (python311)
+d61d7c13-01c2-402e-bfa0-9e930e278fce,LAB-PC02,git,changed,30.92,,E2,2,1,reexecucao,installed,exe,Instalar EXE: Git for Windows
+d61d7c13-01c2-402e-bfa0-9e930e278fce,LAB-PC02,node-js,ok,10.34,,E2,2,1,reexecucao,installed,msi,Instalar MSI: Node.js 22 LTS
+d61d7c13-01c2-402e-bfa0-9e930e278fce,LAB-PC02,7-zip,ok,15.4,,E2,2,1,reexecucao,installed,msi,Instalar MSI: 7-Zip (descompactador)
+d61d7c13-01c2-402e-bfa0-9e930e278fce,LAB-PC02,google-chrome,skipped,12.86,,E2,2,1,reexecucao,already_installed,chocolatey,Instalar via Chocolatey: Google Chrome (GoogleChrome)
+d61d7c13-01c2-402e-bfa0-9e930e278fce,LAB-PC02,notepad,changed,14.01,,E2,2,1,reexecucao,installed,exe,Instalar EXE: Notepad++
+d61d7c13-01c2-402e-bfa0-9e930e278fce,LAB-PC02,postgresql,changed,35.18,- postgresql18 (exited 1) - Error while running 'C:\ProgramData\chocolatey\lib\postgresql18\tools\chocolateyInstall.ps1'.,E2,2,1,reexecucao,failed,chocolatey,Instalar via Chocolatey: PostgreSQL (postgresql)
+d61d7c13-01c2-402e-bfa0-9e930e278fce,LAB-PC02,openjdk,skipped,11.0,,E2,2,1,reexecucao,already_installed,chocolatey,Instalar via Chocolatey: OpenJDK (openjdk)
+d61d7c13-01c2-402e-bfa0-9e930e278fce,LAB-PC02,mysql-workbench,skipped,11.39,,E2,2,1,reexecucao,already_installed,chocolatey,Instalar via Chocolatey: MySQL Workbench (mysql.workbench)
+9b1c7045-eaa7-40dd-af4a-290440e36814,LAB-PC01,chocolatey,changed,27.65,,E2,2,2,primeira,installed,exe,03. Instalar Chocolatey (gerenciador de pacotes)
+9b1c7045-eaa7-40dd-af4a-290440e36814,LAB-PC01,visual-studio-code,changed,50.18,,E2,2,2,primeira,installed,exe,Instalar EXE: Visual Studio Code
+9b1c7045-eaa7-40dd-af4a-290440e36814,LAB-PC01,python,changed,77.55,,E2,2,2,primeira,installed,chocolatey,Instalar via Chocolatey: Python 3.11 (python311)
+9b1c7045-eaa7-40dd-af4a-290440e36814,LAB-PC01,git,changed,22.51,,E2,2,2,primeira,installed,exe,Instalar EXE: Git for Windows
+9b1c7045-eaa7-40dd-af4a-290440e36814,LAB-PC01,node-js,changed,14.45,,E2,2,2,primeira,installed,msi,Instalar MSI: Node.js 22 LTS
+9b1c7045-eaa7-40dd-af4a-290440e36814,LAB-PC01,7-zip,changed,11.26,,E2,2,2,primeira,installed,msi,Instalar MSI: 7-Zip (descompactador)
+9b1c7045-eaa7-40dd-af4a-290440e36814,LAB-PC01,google-chrome,changed,49.58,,E2,2,2,primeira,installed,chocolatey,Instalar via Chocolatey: Google Chrome (GoogleChrome)
+9b1c7045-eaa7-40dd-af4a-290440e36814,LAB-PC01,notepad,changed,11.53,,E2,2,2,primeira,installed,exe,Instalar EXE: Notepad++
+9b1c7045-eaa7-40dd-af4a-290440e36814,LAB-PC01,postgresql,changed,45.25,- postgresql18 (exited 1) - Error while running 'C:\ProgramData\chocolatey\lib\postgresql18\tools\chocolateyInstall.ps1'.,E2,2,2,primeira,failed,chocolatey,Instalar via Chocolatey: PostgreSQL (postgresql)
+9b1c7045-eaa7-40dd-af4a-290440e36814,LAB-PC01,openjdk,changed,24.89,,E2,2,2,primeira,installed,chocolatey,Instalar via Chocolatey: OpenJDK (openjdk)
+9b1c7045-eaa7-40dd-af4a-290440e36814,LAB-PC01,mysql-workbench,changed,90.09,,E2,2,2,primeira,installed,chocolatey,Instalar via Chocolatey: MySQL Workbench (mysql.workbench)
+9b1c7045-eaa7-40dd-af4a-290440e36814,LAB-PC02,chocolatey,changed,34.69,,E2,2,2,primeira,installed,exe,03. Instalar Chocolatey (gerenciador de pacotes)
+9b1c7045-eaa7-40dd-af4a-290440e36814,LAB-PC02,visual-studio-code,changed,52.01,,E2,2,2,primeira,installed,exe,Instalar EXE: Visual Studio Code
+9b1c7045-eaa7-40dd-af4a-290440e36814,LAB-PC02,python,changed,78.8,,E2,2,2,primeira,installed,chocolatey,Instalar via Chocolatey: Python 3.11 (python311)
+9b1c7045-eaa7-40dd-af4a-290440e36814,LAB-PC02,git,changed,23.12,,E2,2,2,primeira,installed,exe,Instalar EXE: Git for Windows
+9b1c7045-eaa7-40dd-af4a-290440e36814,LAB-PC02,node-js,changed,14.06,,E2,2,2,primeira,installed,msi,Instalar MSI: Node.js 22 LTS
+9b1c7045-eaa7-40dd-af4a-290440e36814,LAB-PC02,7-zip,changed,11.82,,E2,2,2,primeira,installed,msi,Instalar MSI: 7-Zip (descompactador)
+9b1c7045-eaa7-40dd-af4a-290440e36814,LAB-PC02,google-chrome,changed,56.08,,E2,2,2,primeira,installed,chocolatey,Instalar via Chocolatey: Google Chrome (GoogleChrome)
+9b1c7045-eaa7-40dd-af4a-290440e36814,LAB-PC02,notepad,changed,12.61,,E2,2,2,primeira,installed,exe,Instalar EXE: Notepad++
+9b1c7045-eaa7-40dd-af4a-290440e36814,LAB-PC02,postgresql,changed,48.65,- postgresql18 (exited 1) - Error while running 'C:\ProgramData\chocolatey\lib\postgresql18\tools\chocolateyInstall.ps1'.,E2,2,2,primeira,failed,chocolatey,Instalar via Chocolatey: PostgreSQL (postgresql)
+9b1c7045-eaa7-40dd-af4a-290440e36814,LAB-PC02,openjdk,changed,31.52,,E2,2,2,primeira,installed,chocolatey,Instalar via Chocolatey: OpenJDK (openjdk)
+9b1c7045-eaa7-40dd-af4a-290440e36814,LAB-PC02,mysql-workbench,changed,88.81,,E2,2,2,primeira,installed,chocolatey,Instalar via Chocolatey: MySQL Workbench (mysql.workbench)
+3522bdc7-70b9-4498-8ee0-562d8084d316,LAB-PC01,chocolatey,skipped,11.1,,E2,2,2,reexecucao,already_installed,exe,03. Instalar Chocolatey (gerenciador de pacotes)
+3522bdc7-70b9-4498-8ee0-562d8084d316,LAB-PC01,visual-studio-code,changed,48.22,,E2,2,2,reexecucao,installed,exe,Instalar EXE: Visual Studio Code
+3522bdc7-70b9-4498-8ee0-562d8084d316,LAB-PC01,python,skipped,15.19,,E2,2,2,reexecucao,already_installed,chocolatey,Instalar via Chocolatey: Python 3.11 (python311)
+3522bdc7-70b9-4498-8ee0-562d8084d316,LAB-PC01,git,changed,26.15,,E2,2,2,reexecucao,installed,exe,Instalar EXE: Git for Windows
+3522bdc7-70b9-4498-8ee0-562d8084d316,LAB-PC01,node-js,ok,7.04,,E2,2,2,reexecucao,installed,msi,Instalar MSI: Node.js 22 LTS
+3522bdc7-70b9-4498-8ee0-562d8084d316,LAB-PC01,7-zip,ok,8.95,,E2,2,2,reexecucao,installed,msi,Instalar MSI: 7-Zip (descompactador)
+3522bdc7-70b9-4498-8ee0-562d8084d316,LAB-PC01,google-chrome,skipped,8.78,,E2,2,2,reexecucao,already_installed,chocolatey,Instalar via Chocolatey: Google Chrome (GoogleChrome)
+3522bdc7-70b9-4498-8ee0-562d8084d316,LAB-PC01,notepad,changed,12.58,,E2,2,2,reexecucao,installed,exe,Instalar EXE: Notepad++
+3522bdc7-70b9-4498-8ee0-562d8084d316,LAB-PC01,postgresql,changed,29.65,- postgresql18 (exited 1) - Error while running 'C:\ProgramData\chocolatey\lib\postgresql18\tools\chocolateyInstall.ps1'.,E2,2,2,reexecucao,failed,chocolatey,Instalar via Chocolatey: PostgreSQL (postgresql)
+3522bdc7-70b9-4498-8ee0-562d8084d316,LAB-PC01,openjdk,skipped,8.29,,E2,2,2,reexecucao,already_installed,chocolatey,Instalar via Chocolatey: OpenJDK (openjdk)
+3522bdc7-70b9-4498-8ee0-562d8084d316,LAB-PC01,mysql-workbench,skipped,8.58,,E2,2,2,reexecucao,already_installed,chocolatey,Instalar via Chocolatey: MySQL Workbench (mysql.workbench)
+3522bdc7-70b9-4498-8ee0-562d8084d316,LAB-PC02,chocolatey,skipped,11.25,,E2,2,2,reexecucao,already_installed,exe,03. Instalar Chocolatey (gerenciador de pacotes)
+3522bdc7-70b9-4498-8ee0-562d8084d316,LAB-PC02,visual-studio-code,changed,53.36,,E2,2,2,reexecucao,installed,exe,Instalar EXE: Visual Studio Code
+3522bdc7-70b9-4498-8ee0-562d8084d316,LAB-PC02,python,skipped,22.15,,E2,2,2,reexecucao,already_installed,chocolatey,Instalar via Chocolatey: Python 3.11 (python311)
+3522bdc7-70b9-4498-8ee0-562d8084d316,LAB-PC02,git,changed,35.05,,E2,2,2,reexecucao,installed,exe,Instalar EXE: Git for Windows
+3522bdc7-70b9-4498-8ee0-562d8084d316,LAB-PC02,node-js,ok,10.94,,E2,2,2,reexecucao,installed,msi,Instalar MSI: Node.js 22 LTS
+3522bdc7-70b9-4498-8ee0-562d8084d316,LAB-PC02,7-zip,ok,13.94,,E2,2,2,reexecucao,installed,msi,Instalar MSI: 7-Zip (descompactador)
+3522bdc7-70b9-4498-8ee0-562d8084d316,LAB-PC02,google-chrome,skipped,12.19,,E2,2,2,reexecucao,already_installed,chocolatey,Instalar via Chocolatey: Google Chrome (GoogleChrome)
+3522bdc7-70b9-4498-8ee0-562d8084d316,LAB-PC02,notepad,changed,14.26,,E2,2,2,reexecucao,installed,exe,Instalar EXE: Notepad++
+3522bdc7-70b9-4498-8ee0-562d8084d316,LAB-PC02,postgresql,changed,35.4,- postgresql18 (exited 1) - Error while running 'C:\ProgramData\chocolatey\lib\postgresql18\tools\chocolateyInstall.ps1'.,E2,2,2,reexecucao,failed,chocolatey,Instalar via Chocolatey: PostgreSQL (postgresql)
+3522bdc7-70b9-4498-8ee0-562d8084d316,LAB-PC02,openjdk,skipped,10.46,,E2,2,2,reexecucao,already_installed,chocolatey,Instalar via Chocolatey: OpenJDK (openjdk)
+3522bdc7-70b9-4498-8ee0-562d8084d316,LAB-PC02,mysql-workbench,skipped,15.02,,E2,2,2,reexecucao,already_installed,chocolatey,Instalar via Chocolatey: MySQL Workbench (mysql.workbench)
+d353c808-19e1-4522-ab3f-b8e5bfc18ce5,LAB-PC01,chocolatey,changed,40.59,,E2,2,3,primeira,installed,exe,03. Instalar Chocolatey (gerenciador de pacotes)
+d353c808-19e1-4522-ab3f-b8e5bfc18ce5,LAB-PC01,visual-studio-code,changed,57.1,,E2,2,3,primeira,installed,exe,Instalar EXE: Visual Studio Code
+d353c808-19e1-4522-ab3f-b8e5bfc18ce5,LAB-PC01,python,changed,78.87,,E2,2,3,primeira,installed,chocolatey,Instalar via Chocolatey: Python 3.11 (python311)
+d353c808-19e1-4522-ab3f-b8e5bfc18ce5,LAB-PC01,git,changed,22.9,,E2,2,3,primeira,installed,exe,Instalar EXE: Git for Windows
+d353c808-19e1-4522-ab3f-b8e5bfc18ce5,LAB-PC01,node-js,changed,14.28,,E2,2,3,primeira,installed,msi,Instalar MSI: Node.js 22 LTS
+d353c808-19e1-4522-ab3f-b8e5bfc18ce5,LAB-PC01,7-zip,changed,11.06,,E2,2,3,primeira,installed,msi,Instalar MSI: 7-Zip (descompactador)
+d353c808-19e1-4522-ab3f-b8e5bfc18ce5,LAB-PC01,google-chrome,changed,49.96,,E2,2,3,primeira,installed,chocolatey,Instalar via Chocolatey: Google Chrome (GoogleChrome)
+d353c808-19e1-4522-ab3f-b8e5bfc18ce5,LAB-PC01,notepad,changed,11.67,,E2,2,3,primeira,installed,exe,Instalar EXE: Notepad++
+d353c808-19e1-4522-ab3f-b8e5bfc18ce5,LAB-PC01,postgresql,changed,44.73,- postgresql18 (exited 1) - Error while running 'C:\ProgramData\chocolatey\lib\postgresql18\tools\chocolateyInstall.ps1'.,E2,2,3,primeira,failed,chocolatey,Instalar via Chocolatey: PostgreSQL (postgresql)
+d353c808-19e1-4522-ab3f-b8e5bfc18ce5,LAB-PC01,openjdk,changed,24.9,,E2,2,3,primeira,installed,chocolatey,Instalar via Chocolatey: OpenJDK (openjdk)
+d353c808-19e1-4522-ab3f-b8e5bfc18ce5,LAB-PC01,mysql-workbench,changed,92.85,,E2,2,3,primeira,installed,chocolatey,Instalar via Chocolatey: MySQL Workbench (mysql.workbench)
+d353c808-19e1-4522-ab3f-b8e5bfc18ce5,LAB-PC02,chocolatey,changed,32.06,,E2,2,3,primeira,installed,exe,03. Instalar Chocolatey (gerenciador de pacotes)
+d353c808-19e1-4522-ab3f-b8e5bfc18ce5,LAB-PC02,visual-studio-code,changed,55.59,,E2,2,3,primeira,installed,exe,Instalar EXE: Visual Studio Code
+d353c808-19e1-4522-ab3f-b8e5bfc18ce5,LAB-PC02,python,changed,87.39,,E2,2,3,primeira,installed,chocolatey,Instalar via Chocolatey: Python 3.11 (python311)
+d353c808-19e1-4522-ab3f-b8e5bfc18ce5,LAB-PC02,git,changed,23.08,,E2,2,3,primeira,installed,exe,Instalar EXE: Git for Windows
+d353c808-19e1-4522-ab3f-b8e5bfc18ce5,LAB-PC02,node-js,changed,14.79,,E2,2,3,primeira,installed,msi,Instalar MSI: Node.js 22 LTS
+d353c808-19e1-4522-ab3f-b8e5bfc18ce5,LAB-PC02,7-zip,changed,11.71,,E2,2,3,primeira,installed,msi,Instalar MSI: 7-Zip (descompactador)
+d353c808-19e1-4522-ab3f-b8e5bfc18ce5,LAB-PC02,google-chrome,changed,56.21,,E2,2,3,primeira,installed,chocolatey,Instalar via Chocolatey: Google Chrome (GoogleChrome)
+d353c808-19e1-4522-ab3f-b8e5bfc18ce5,LAB-PC02,notepad,changed,12.57,,E2,2,3,primeira,installed,exe,Instalar EXE: Notepad++
+d353c808-19e1-4522-ab3f-b8e5bfc18ce5,LAB-PC02,postgresql,changed,49.36,- postgresql18 (exited 1) - Error while running 'C:\ProgramData\chocolatey\lib\postgresql18\tools\chocolateyInstall.ps1'.,E2,2,3,primeira,failed,chocolatey,Instalar via Chocolatey: PostgreSQL (postgresql)
+d353c808-19e1-4522-ab3f-b8e5bfc18ce5,LAB-PC02,openjdk,changed,26.84,,E2,2,3,primeira,installed,chocolatey,Instalar via Chocolatey: OpenJDK (openjdk)
+d353c808-19e1-4522-ab3f-b8e5bfc18ce5,LAB-PC02,mysql-workbench,changed,88.13,,E2,2,3,primeira,installed,chocolatey,Instalar via Chocolatey: MySQL Workbench (mysql.workbench)
+38802f04-4817-4a72-8ede-367bde118c23,LAB-PC01,chocolatey,skipped,10.85,,E2,2,3,reexecucao,already_installed,exe,03. Instalar Chocolatey (gerenciador de pacotes)
+38802f04-4817-4a72-8ede-367bde118c23,LAB-PC01,visual-studio-code,changed,47.2,,E2,2,3,reexecucao,installed,exe,Instalar EXE: Visual Studio Code
+38802f04-4817-4a72-8ede-367bde118c23,LAB-PC01,python,skipped,14.78,,E2,2,3,reexecucao,already_installed,chocolatey,Instalar via Chocolatey: Python 3.11 (python311)
+38802f04-4817-4a72-8ede-367bde118c23,LAB-PC01,git,changed,28.42,,E2,2,3,reexecucao,installed,exe,Instalar EXE: Git for Windows
+38802f04-4817-4a72-8ede-367bde118c23,LAB-PC01,node-js,ok,6.78,,E2,2,3,reexecucao,installed,msi,Instalar MSI: Node.js 22 LTS
+38802f04-4817-4a72-8ede-367bde118c23,LAB-PC01,7-zip,ok,9.07,,E2,2,3,reexecucao,installed,msi,Instalar MSI: 7-Zip (descompactador)
+38802f04-4817-4a72-8ede-367bde118c23,LAB-PC01,google-chrome,skipped,9.01,,E2,2,3,reexecucao,already_installed,chocolatey,Instalar via Chocolatey: Google Chrome (GoogleChrome)
+38802f04-4817-4a72-8ede-367bde118c23,LAB-PC01,notepad,changed,11.92,,E2,2,3,reexecucao,installed,exe,Instalar EXE: Notepad++
+38802f04-4817-4a72-8ede-367bde118c23,LAB-PC01,postgresql,changed,29.68,- postgresql18 (exited 1) - Error while running 'C:\ProgramData\chocolatey\lib\postgresql18\tools\chocolateyInstall.ps1'.,E2,2,3,reexecucao,failed,chocolatey,Instalar via Chocolatey: PostgreSQL (postgresql)
+38802f04-4817-4a72-8ede-367bde118c23,LAB-PC01,openjdk,skipped,8.39,,E2,2,3,reexecucao,already_installed,chocolatey,Instalar via Chocolatey: OpenJDK (openjdk)
+38802f04-4817-4a72-8ede-367bde118c23,LAB-PC01,mysql-workbench,skipped,8.44,,E2,2,3,reexecucao,already_installed,chocolatey,Instalar via Chocolatey: MySQL Workbench (mysql.workbench)
+38802f04-4817-4a72-8ede-367bde118c23,LAB-PC02,chocolatey,skipped,12.03,,E2,2,3,reexecucao,already_installed,exe,03. Instalar Chocolatey (gerenciador de pacotes)
+38802f04-4817-4a72-8ede-367bde118c23,LAB-PC02,visual-studio-code,changed,60.66,,E2,2,3,reexecucao,installed,exe,Instalar EXE: Visual Studio Code
+38802f04-4817-4a72-8ede-367bde118c23,LAB-PC02,python,skipped,21.71,,E2,2,3,reexecucao,already_installed,chocolatey,Instalar via Chocolatey: Python 3.11 (python311)
+38802f04-4817-4a72-8ede-367bde118c23,LAB-PC02,git,changed,33.49,,E2,2,3,reexecucao,installed,exe,Instalar EXE: Git for Windows
+38802f04-4817-4a72-8ede-367bde118c23,LAB-PC02,node-js,ok,11.04,,E2,2,3,reexecucao,installed,msi,Instalar MSI: Node.js 22 LTS
+38802f04-4817-4a72-8ede-367bde118c23,LAB-PC02,7-zip,ok,14.07,,E2,2,3,reexecucao,installed,msi,Instalar MSI: 7-Zip (descompactador)
+38802f04-4817-4a72-8ede-367bde118c23,LAB-PC02,google-chrome,skipped,12.83,,E2,2,3,reexecucao,already_installed,chocolatey,Instalar via Chocolatey: Google Chrome (GoogleChrome)
+38802f04-4817-4a72-8ede-367bde118c23,LAB-PC02,notepad,changed,14.18,,E2,2,3,reexecucao,installed,exe,Instalar EXE: Notepad++
+38802f04-4817-4a72-8ede-367bde118c23,LAB-PC02,postgresql,changed,35.13,- postgresql18 (exited 1) - Error while running 'C:\ProgramData\chocolatey\lib\postgresql18\tools\chocolateyInstall.ps1'.,E2,2,3,reexecucao,failed,chocolatey,Instalar via Chocolatey: PostgreSQL (postgresql)
+38802f04-4817-4a72-8ede-367bde118c23,LAB-PC02,openjdk,skipped,15.13,,E2,2,3,reexecucao,already_installed,chocolatey,Instalar via Chocolatey: OpenJDK (openjdk)
+38802f04-4817-4a72-8ede-367bde118c23,LAB-PC02,mysql-workbench,skipped,11.62,,E2,2,3,reexecucao,already_installed,chocolatey,Instalar via Chocolatey: MySQL Workbench (mysql.workbench)
+76e1f7d2-5afb-4098-aad3-458338b13d1c,LAB-PC01,chocolatey,changed,27.28,,E2,2,4,primeira,installed,exe,03. Instalar Chocolatey (gerenciador de pacotes)
+76e1f7d2-5afb-4098-aad3-458338b13d1c,LAB-PC01,visual-studio-code,changed,54.88,,E2,2,4,primeira,installed,exe,Instalar EXE: Visual Studio Code
+76e1f7d2-5afb-4098-aad3-458338b13d1c,LAB-PC01,python,changed,75.03,,E2,2,4,primeira,installed,chocolatey,Instalar via Chocolatey: Python 3.11 (python311)
+76e1f7d2-5afb-4098-aad3-458338b13d1c,LAB-PC01,git,changed,22.33,,E2,2,4,primeira,installed,exe,Instalar EXE: Git for Windows
+76e1f7d2-5afb-4098-aad3-458338b13d1c,LAB-PC01,node-js,changed,14.18,,E2,2,4,primeira,installed,msi,Instalar MSI: Node.js 22 LTS
+76e1f7d2-5afb-4098-aad3-458338b13d1c,LAB-PC01,7-zip,changed,11.33,,E2,2,4,primeira,installed,msi,Instalar MSI: 7-Zip (descompactador)
+76e1f7d2-5afb-4098-aad3-458338b13d1c,LAB-PC01,google-chrome,changed,47.56,,E2,2,4,primeira,installed,chocolatey,Instalar via Chocolatey: Google Chrome (GoogleChrome)
+76e1f7d2-5afb-4098-aad3-458338b13d1c,LAB-PC01,notepad,changed,11.4,,E2,2,4,primeira,installed,exe,Instalar EXE: Notepad++
+76e1f7d2-5afb-4098-aad3-458338b13d1c,LAB-PC01,postgresql,changed,50.66,- postgresql18 (exited 1) - Error while running 'C:\ProgramData\chocolatey\lib\postgresql18\tools\chocolateyInstall.ps1'.,E2,2,4,primeira,failed,chocolatey,Instalar via Chocolatey: PostgreSQL (postgresql)
+76e1f7d2-5afb-4098-aad3-458338b13d1c,LAB-PC01,openjdk,changed,26.29,,E2,2,4,primeira,installed,chocolatey,Instalar via Chocolatey: OpenJDK (openjdk)
+76e1f7d2-5afb-4098-aad3-458338b13d1c,LAB-PC01,mysql-workbench,changed,92.62,,E2,2,4,primeira,installed,chocolatey,Instalar via Chocolatey: MySQL Workbench (mysql.workbench)
+76e1f7d2-5afb-4098-aad3-458338b13d1c,LAB-PC02,chocolatey,changed,40.09,,E2,2,4,primeira,installed,exe,03. Instalar Chocolatey (gerenciador de pacotes)
+76e1f7d2-5afb-4098-aad3-458338b13d1c,LAB-PC02,visual-studio-code,changed,56.89,,E2,2,4,primeira,installed,exe,Instalar EXE: Visual Studio Code
+76e1f7d2-5afb-4098-aad3-458338b13d1c,LAB-PC02,python,changed,78.52,,E2,2,4,primeira,installed,chocolatey,Instalar via Chocolatey: Python 3.11 (python311)
+76e1f7d2-5afb-4098-aad3-458338b13d1c,LAB-PC02,git,changed,22.36,,E2,2,4,primeira,installed,exe,Instalar EXE: Git for Windows
+76e1f7d2-5afb-4098-aad3-458338b13d1c,LAB-PC02,node-js,changed,14.17,,E2,2,4,primeira,installed,msi,Instalar MSI: Node.js 22 LTS
+76e1f7d2-5afb-4098-aad3-458338b13d1c,LAB-PC02,7-zip,changed,11.58,,E2,2,4,primeira,installed,msi,Instalar MSI: 7-Zip (descompactador)
+76e1f7d2-5afb-4098-aad3-458338b13d1c,LAB-PC02,google-chrome,changed,52.18,,E2,2,4,primeira,installed,chocolatey,Instalar via Chocolatey: Google Chrome (GoogleChrome)
+76e1f7d2-5afb-4098-aad3-458338b13d1c,LAB-PC02,notepad,changed,13.24,,E2,2,4,primeira,installed,exe,Instalar EXE: Notepad++
+76e1f7d2-5afb-4098-aad3-458338b13d1c,LAB-PC02,postgresql,changed,49.23,- postgresql18 (exited 1) - Error while running 'C:\ProgramData\chocolatey\lib\postgresql18\tools\chocolateyInstall.ps1'.,E2,2,4,primeira,failed,chocolatey,Instalar via Chocolatey: PostgreSQL (postgresql)
+76e1f7d2-5afb-4098-aad3-458338b13d1c,LAB-PC02,openjdk,changed,30.36,,E2,2,4,primeira,installed,chocolatey,Instalar via Chocolatey: OpenJDK (openjdk)
+76e1f7d2-5afb-4098-aad3-458338b13d1c,LAB-PC02,mysql-workbench,changed,88.09,,E2,2,4,primeira,installed,chocolatey,Instalar via Chocolatey: MySQL Workbench (mysql.workbench)
+0ef438f2-257e-4441-bcd2-e1d0914375b7,LAB-PC01,chocolatey,skipped,14.22,,E2,2,4,reexecucao,already_installed,exe,03. Instalar Chocolatey (gerenciador de pacotes)
+0ef438f2-257e-4441-bcd2-e1d0914375b7,LAB-PC01,visual-studio-code,changed,53.31,,E2,2,4,reexecucao,installed,exe,Instalar EXE: Visual Studio Code
+0ef438f2-257e-4441-bcd2-e1d0914375b7,LAB-PC01,python,skipped,14.99,,E2,2,4,reexecucao,already_installed,chocolatey,Instalar via Chocolatey: Python 3.11 (python311)
+0ef438f2-257e-4441-bcd2-e1d0914375b7,LAB-PC01,git,changed,30.38,,E2,2,4,reexecucao,installed,exe,Instalar EXE: Git for Windows
+0ef438f2-257e-4441-bcd2-e1d0914375b7,LAB-PC01,node-js,ok,7.02,,E2,2,4,reexecucao,installed,msi,Instalar MSI: Node.js 22 LTS
+0ef438f2-257e-4441-bcd2-e1d0914375b7,LAB-PC01,7-zip,ok,9.14,,E2,2,4,reexecucao,installed,msi,Instalar MSI: 7-Zip (descompactador)
+0ef438f2-257e-4441-bcd2-e1d0914375b7,LAB-PC01,google-chrome,skipped,8.81,,E2,2,4,reexecucao,already_installed,chocolatey,Instalar via Chocolatey: Google Chrome (GoogleChrome)
+0ef438f2-257e-4441-bcd2-e1d0914375b7,LAB-PC01,notepad,changed,11.63,,E2,2,4,reexecucao,installed,exe,Instalar EXE: Notepad++
+0ef438f2-257e-4441-bcd2-e1d0914375b7,LAB-PC01,postgresql,changed,29.36,- postgresql18 (exited 1) - Error while running 'C:\ProgramData\chocolatey\lib\postgresql18\tools\chocolateyInstall.ps1'.,E2,2,4,reexecucao,failed,chocolatey,Instalar via Chocolatey: PostgreSQL (postgresql)
+0ef438f2-257e-4441-bcd2-e1d0914375b7,LAB-PC01,openjdk,skipped,8.22,,E2,2,4,reexecucao,already_installed,chocolatey,Instalar via Chocolatey: OpenJDK (openjdk)
+0ef438f2-257e-4441-bcd2-e1d0914375b7,LAB-PC01,mysql-workbench,skipped,8.53,,E2,2,4,reexecucao,already_installed,chocolatey,Instalar via Chocolatey: MySQL Workbench (mysql.workbench)
+0ef438f2-257e-4441-bcd2-e1d0914375b7,LAB-PC02,chocolatey,skipped,13.79,,E2,2,4,reexecucao,already_installed,exe,03. Instalar Chocolatey (gerenciador de pacotes)
+0ef438f2-257e-4441-bcd2-e1d0914375b7,LAB-PC02,visual-studio-code,changed,62.1,,E2,2,4,reexecucao,installed,exe,Instalar EXE: Visual Studio Code
+0ef438f2-257e-4441-bcd2-e1d0914375b7,LAB-PC02,python,skipped,21.5,,E2,2,4,reexecucao,already_installed,chocolatey,Instalar via Chocolatey: Python 3.11 (python311)
+0ef438f2-257e-4441-bcd2-e1d0914375b7,LAB-PC02,git,changed,35.93,,E2,2,4,reexecucao,installed,exe,Instalar EXE: Git for Windows
+0ef438f2-257e-4441-bcd2-e1d0914375b7,LAB-PC02,node-js,ok,11.15,,E2,2,4,reexecucao,installed,msi,Instalar MSI: Node.js 22 LTS
+0ef438f2-257e-4441-bcd2-e1d0914375b7,LAB-PC02,7-zip,ok,12.72,,E2,2,4,reexecucao,installed,msi,Instalar MSI: 7-Zip (descompactador)
+0ef438f2-257e-4441-bcd2-e1d0914375b7,LAB-PC02,google-chrome,skipped,11.31,,E2,2,4,reexecucao,already_installed,chocolatey,Instalar via Chocolatey: Google Chrome (GoogleChrome)
+0ef438f2-257e-4441-bcd2-e1d0914375b7,LAB-PC02,notepad,changed,14.18,,E2,2,4,reexecucao,installed,exe,Instalar EXE: Notepad++
+0ef438f2-257e-4441-bcd2-e1d0914375b7,LAB-PC02,postgresql,changed,36.46,- postgresql18 (exited 1) - Error while running 'C:\ProgramData\chocolatey\lib\postgresql18\tools\chocolateyInstall.ps1'.,E2,2,4,reexecucao,failed,chocolatey,Instalar via Chocolatey: PostgreSQL (postgresql)
+0ef438f2-257e-4441-bcd2-e1d0914375b7,LAB-PC02,openjdk,skipped,13.17,,E2,2,4,reexecucao,already_installed,chocolatey,Instalar via Chocolatey: OpenJDK (openjdk)
+0ef438f2-257e-4441-bcd2-e1d0914375b7,LAB-PC02,mysql-workbench,skipped,12.85,,E2,2,4,reexecucao,already_installed,chocolatey,Instalar via Chocolatey: MySQL Workbench (mysql.workbench)
+5cb27615-df67-4937-86fe-ee3748d38f0f,LAB-PC01,chocolatey,changed,48.96,,E2,2,5,primeira,installed,exe,03. Instalar Chocolatey (gerenciador de pacotes)
+5cb27615-df67-4937-86fe-ee3748d38f0f,LAB-PC01,visual-studio-code,changed,59.55,,E2,2,5,primeira,installed,exe,Instalar EXE: Visual Studio Code
+5cb27615-df67-4937-86fe-ee3748d38f0f,LAB-PC01,python,changed,73.25,,E2,2,5,primeira,installed,chocolatey,Instalar via Chocolatey: Python 3.11 (python311)
+5cb27615-df67-4937-86fe-ee3748d38f0f,LAB-PC01,git,changed,23.28,,E2,2,5,primeira,installed,exe,Instalar EXE: Git for Windows
+5cb27615-df67-4937-86fe-ee3748d38f0f,LAB-PC01,node-js,changed,14.46,,E2,2,5,primeira,installed,msi,Instalar MSI: Node.js 22 LTS
+5cb27615-df67-4937-86fe-ee3748d38f0f,LAB-PC01,7-zip,changed,10.54,,E2,2,5,primeira,installed,msi,Instalar MSI: 7-Zip (descompactador)
+5cb27615-df67-4937-86fe-ee3748d38f0f,LAB-PC01,google-chrome,changed,55.57,,E2,2,5,primeira,installed,chocolatey,Instalar via Chocolatey: Google Chrome (GoogleChrome)
+5cb27615-df67-4937-86fe-ee3748d38f0f,LAB-PC01,notepad,changed,11.67,,E2,2,5,primeira,installed,exe,Instalar EXE: Notepad++
+5cb27615-df67-4937-86fe-ee3748d38f0f,LAB-PC01,postgresql,changed,54.35,- postgresql18 (exited 1) - Error while running 'C:\ProgramData\chocolatey\lib\postgresql18\tools\chocolateyInstall.ps1'.,E2,2,5,primeira,failed,chocolatey,Instalar via Chocolatey: PostgreSQL (postgresql)
+5cb27615-df67-4937-86fe-ee3748d38f0f,LAB-PC01,openjdk,changed,29.14,,E2,2,5,primeira,installed,chocolatey,Instalar via Chocolatey: OpenJDK (openjdk)
+5cb27615-df67-4937-86fe-ee3748d38f0f,LAB-PC01,mysql-workbench,changed,99.82,,E2,2,5,primeira,installed,chocolatey,Instalar via Chocolatey: MySQL Workbench (mysql.workbench)
+5cb27615-df67-4937-86fe-ee3748d38f0f,LAB-PC02,chocolatey,changed,32.33,,E2,2,5,primeira,installed,exe,03. Instalar Chocolatey (gerenciador de pacotes)
+5cb27615-df67-4937-86fe-ee3748d38f0f,LAB-PC02,visual-studio-code,changed,53.24,,E2,2,5,primeira,installed,exe,Instalar EXE: Visual Studio Code
+5cb27615-df67-4937-86fe-ee3748d38f0f,LAB-PC02,python,changed,89.02,,E2,2,5,primeira,installed,chocolatey,Instalar via Chocolatey: Python 3.11 (python311)
+5cb27615-df67-4937-86fe-ee3748d38f0f,LAB-PC02,git,changed,23.55,,E2,2,5,primeira,installed,exe,Instalar EXE: Git for Windows
+5cb27615-df67-4937-86fe-ee3748d38f0f,LAB-PC02,node-js,changed,14.92,,E2,2,5,primeira,installed,msi,Instalar MSI: Node.js 22 LTS
+5cb27615-df67-4937-86fe-ee3748d38f0f,LAB-PC02,7-zip,changed,11.84,,E2,2,5,primeira,installed,msi,Instalar MSI: 7-Zip (descompactador)
+5cb27615-df67-4937-86fe-ee3748d38f0f,LAB-PC02,google-chrome,changed,57.23,,E2,2,5,primeira,installed,chocolatey,Instalar via Chocolatey: Google Chrome (GoogleChrome)
+5cb27615-df67-4937-86fe-ee3748d38f0f,LAB-PC02,notepad,changed,12.6,,E2,2,5,primeira,installed,exe,Instalar EXE: Notepad++
+5cb27615-df67-4937-86fe-ee3748d38f0f,LAB-PC02,postgresql,changed,56.71,- postgresql18 (exited 1) - Error while running 'C:\ProgramData\chocolatey\lib\postgresql18\tools\chocolateyInstall.ps1'.,E2,2,5,primeira,failed,chocolatey,Instalar via Chocolatey: PostgreSQL (postgresql)
+5cb27615-df67-4937-86fe-ee3748d38f0f,LAB-PC02,openjdk,changed,28.37,,E2,2,5,primeira,installed,chocolatey,Instalar via Chocolatey: OpenJDK (openjdk)
+5cb27615-df67-4937-86fe-ee3748d38f0f,LAB-PC02,mysql-workbench,changed,90.5,,E2,2,5,primeira,installed,chocolatey,Instalar via Chocolatey: MySQL Workbench (mysql.workbench)
+40f05806-4ba5-417a-9fb1-48595ae5e429,LAB-PC01,chocolatey,skipped,10.28,,E2,2,5,reexecucao,already_installed,exe,03. Instalar Chocolatey (gerenciador de pacotes)
+40f05806-4ba5-417a-9fb1-48595ae5e429,LAB-PC01,visual-studio-code,changed,47.39,,E2,2,5,reexecucao,installed,exe,Instalar EXE: Visual Studio Code
+40f05806-4ba5-417a-9fb1-48595ae5e429,LAB-PC01,python,skipped,16.06,,E2,2,5,reexecucao,already_installed,chocolatey,Instalar via Chocolatey: Python 3.11 (python311)
+40f05806-4ba5-417a-9fb1-48595ae5e429,LAB-PC01,git,changed,25.14,,E2,2,5,reexecucao,installed,exe,Instalar EXE: Git for Windows
+40f05806-4ba5-417a-9fb1-48595ae5e429,LAB-PC01,node-js,ok,6.65,,E2,2,5,reexecucao,installed,msi,Instalar MSI: Node.js 22 LTS
+40f05806-4ba5-417a-9fb1-48595ae5e429,LAB-PC01,7-zip,ok,8.78,,E2,2,5,reexecucao,installed,msi,Instalar MSI: 7-Zip (descompactador)
+40f05806-4ba5-417a-9fb1-48595ae5e429,LAB-PC01,google-chrome,skipped,8.89,,E2,2,5,reexecucao,already_installed,chocolatey,Instalar via Chocolatey: Google Chrome (GoogleChrome)
+40f05806-4ba5-417a-9fb1-48595ae5e429,LAB-PC01,notepad,changed,11.75,,E2,2,5,reexecucao,installed,exe,Instalar EXE: Notepad++
+40f05806-4ba5-417a-9fb1-48595ae5e429,LAB-PC01,postgresql,changed,29.38,- postgresql18 (exited 1) - Error while running 'C:\ProgramData\chocolatey\lib\postgresql18\tools\chocolateyInstall.ps1'.,E2,2,5,reexecucao,failed,chocolatey,Instalar via Chocolatey: PostgreSQL (postgresql)
+40f05806-4ba5-417a-9fb1-48595ae5e429,LAB-PC01,openjdk,skipped,8.23,,E2,2,5,reexecucao,already_installed,chocolatey,Instalar via Chocolatey: OpenJDK (openjdk)
+40f05806-4ba5-417a-9fb1-48595ae5e429,LAB-PC01,mysql-workbench,skipped,8.72,,E2,2,5,reexecucao,already_installed,chocolatey,Instalar via Chocolatey: MySQL Workbench (mysql.workbench)
+40f05806-4ba5-417a-9fb1-48595ae5e429,LAB-PC02,chocolatey,skipped,15.41,,E2,2,5,reexecucao,already_installed,exe,03. Instalar Chocolatey (gerenciador de pacotes)
+40f05806-4ba5-417a-9fb1-48595ae5e429,LAB-PC02,visual-studio-code,changed,60.98,,E2,2,5,reexecucao,installed,exe,Instalar EXE: Visual Studio Code
+40f05806-4ba5-417a-9fb1-48595ae5e429,LAB-PC02,python,skipped,24.15,,E2,2,5,reexecucao,already_installed,chocolatey,Instalar via Chocolatey: Python 3.11 (python311)
+40f05806-4ba5-417a-9fb1-48595ae5e429,LAB-PC02,git,changed,32.5,,E2,2,5,reexecucao,installed,exe,Instalar EXE: Git for Windows
+40f05806-4ba5-417a-9fb1-48595ae5e429,LAB-PC02,node-js,ok,8.38,,E2,2,5,reexecucao,installed,msi,Instalar MSI: Node.js 22 LTS
+40f05806-4ba5-417a-9fb1-48595ae5e429,LAB-PC02,7-zip,ok,11.36,,E2,2,5,reexecucao,installed,msi,Instalar MSI: 7-Zip (descompactador)
+40f05806-4ba5-417a-9fb1-48595ae5e429,LAB-PC02,google-chrome,skipped,10.82,,E2,2,5,reexecucao,already_installed,chocolatey,Instalar via Chocolatey: Google Chrome (GoogleChrome)
+40f05806-4ba5-417a-9fb1-48595ae5e429,LAB-PC02,notepad,changed,19.92,,E2,2,5,reexecucao,installed,exe,Instalar EXE: Notepad++
+40f05806-4ba5-417a-9fb1-48595ae5e429,LAB-PC02,postgresql,changed,36.0,- postgresql18 (exited 1) - Error while running 'C:\ProgramData\chocolatey\lib\postgresql18\tools\chocolateyInstall.ps1'.,E2,2,5,reexecucao,failed,chocolatey,Instalar via Chocolatey: PostgreSQL (postgresql)
+40f05806-4ba5-417a-9fb1-48595ae5e429,LAB-PC02,openjdk,skipped,11.94,,E2,2,5,reexecucao,already_installed,chocolatey,Instalar via Chocolatey: OpenJDK (openjdk)
+40f05806-4ba5-417a-9fb1-48595ae5e429,LAB-PC02,mysql-workbench,skipped,12.28,,E2,2,5,reexecucao,already_installed,chocolatey,Instalar via Chocolatey: MySQL Workbench (mysql.workbench)
+3d1f716c-44b2-4fd3-8ff7-afd07466f358,LAB-PC01,chocolatey,changed,39.12,,E2,3,1,primeira,installed,exe,03. Instalar Chocolatey (gerenciador de pacotes)
+3d1f716c-44b2-4fd3-8ff7-afd07466f358,LAB-PC01,visual-studio-code,changed,61.36,,E2,3,1,primeira,installed,exe,Instalar EXE: Visual Studio Code
+3d1f716c-44b2-4fd3-8ff7-afd07466f358,LAB-PC01,python,changed,83.39,,E2,3,1,primeira,installed,chocolatey,Instalar via Chocolatey: Python 3.11 (python311)
+3d1f716c-44b2-4fd3-8ff7-afd07466f358,LAB-PC01,git,changed,26.08,,E2,3,1,primeira,installed,exe,Instalar EXE: Git for Windows
+3d1f716c-44b2-4fd3-8ff7-afd07466f358,LAB-PC01,node-js,changed,15.68,,E2,3,1,primeira,installed,msi,Instalar MSI: Node.js 22 LTS
+3d1f716c-44b2-4fd3-8ff7-afd07466f358,LAB-PC01,7-zip,changed,11.95,,E2,3,1,primeira,installed,msi,Instalar MSI: 7-Zip (descompactador)
+3d1f716c-44b2-4fd3-8ff7-afd07466f358,LAB-PC01,google-chrome,changed,52.32,,E2,3,1,primeira,installed,chocolatey,Instalar via Chocolatey: Google Chrome (GoogleChrome)
+3d1f716c-44b2-4fd3-8ff7-afd07466f358,LAB-PC01,notepad,changed,12.62,,E2,3,1,primeira,installed,exe,Instalar EXE: Notepad++
+3d1f716c-44b2-4fd3-8ff7-afd07466f358,LAB-PC01,postgresql,changed,56.91,- postgresql18 (exited 1) - Error while running 'C:\ProgramData\chocolatey\lib\postgresql18\tools\chocolateyInstall.ps1'.,E2,3,1,primeira,failed,chocolatey,Instalar via Chocolatey: PostgreSQL (postgresql)
+3d1f716c-44b2-4fd3-8ff7-afd07466f358,LAB-PC01,openjdk,changed,25.13,,E2,3,1,primeira,installed,chocolatey,Instalar via Chocolatey: OpenJDK (openjdk)
+3d1f716c-44b2-4fd3-8ff7-afd07466f358,LAB-PC01,mysql-workbench,changed,101.36,,E2,3,1,primeira,installed,chocolatey,Instalar via Chocolatey: MySQL Workbench (mysql.workbench)
+3d1f716c-44b2-4fd3-8ff7-afd07466f358,LAB-PC02,chocolatey,changed,35.61,,E2,3,1,primeira,installed,exe,03. Instalar Chocolatey (gerenciador de pacotes)
+3d1f716c-44b2-4fd3-8ff7-afd07466f358,LAB-PC02,visual-studio-code,changed,65.87,,E2,3,1,primeira,installed,exe,Instalar EXE: Visual Studio Code
+3d1f716c-44b2-4fd3-8ff7-afd07466f358,LAB-PC02,python,changed,82.5,,E2,3,1,primeira,installed,chocolatey,Instalar via Chocolatey: Python 3.11 (python311)
+3d1f716c-44b2-4fd3-8ff7-afd07466f358,LAB-PC02,git,changed,26.74,,E2,3,1,primeira,installed,exe,Instalar EXE: Git for Windows
+3d1f716c-44b2-4fd3-8ff7-afd07466f358,LAB-PC02,node-js,changed,16.57,,E2,3,1,primeira,installed,msi,Instalar MSI: Node.js 22 LTS
+3d1f716c-44b2-4fd3-8ff7-afd07466f358,LAB-PC02,7-zip,changed,12.75,,E2,3,1,primeira,installed,msi,Instalar MSI: 7-Zip (descompactador)
+3d1f716c-44b2-4fd3-8ff7-afd07466f358,LAB-PC02,google-chrome,changed,61.56,,E2,3,1,primeira,installed,chocolatey,Instalar via Chocolatey: Google Chrome (GoogleChrome)
+3d1f716c-44b2-4fd3-8ff7-afd07466f358,LAB-PC02,notepad,changed,13.16,,E2,3,1,primeira,installed,exe,Instalar EXE: Notepad++
+3d1f716c-44b2-4fd3-8ff7-afd07466f358,LAB-PC02,postgresql,changed,50.34,- postgresql18 (exited 1) - Error while running 'C:\ProgramData\chocolatey\lib\postgresql18\tools\chocolateyInstall.ps1'.,E2,3,1,primeira,failed,chocolatey,Instalar via Chocolatey: PostgreSQL (postgresql)
+3d1f716c-44b2-4fd3-8ff7-afd07466f358,LAB-PC02,openjdk,changed,28.68,,E2,3,1,primeira,installed,chocolatey,Instalar via Chocolatey: OpenJDK (openjdk)
+3d1f716c-44b2-4fd3-8ff7-afd07466f358,LAB-PC02,mysql-workbench,changed,116.34,,E2,3,1,primeira,installed,chocolatey,Instalar via Chocolatey: MySQL Workbench (mysql.workbench)
+3d1f716c-44b2-4fd3-8ff7-afd07466f358,LAB-PC03,chocolatey,changed,39.29,,E2,3,1,primeira,installed,exe,03. Instalar Chocolatey (gerenciador de pacotes)
+3d1f716c-44b2-4fd3-8ff7-afd07466f358,LAB-PC03,visual-studio-code,changed,61.81,,E2,3,1,primeira,installed,exe,Instalar EXE: Visual Studio Code
+3d1f716c-44b2-4fd3-8ff7-afd07466f358,LAB-PC03,python,changed,78.22,,E2,3,1,primeira,installed,chocolatey,Instalar via Chocolatey: Python 3.11 (python311)
+3d1f716c-44b2-4fd3-8ff7-afd07466f358,LAB-PC03,git,changed,25.19,,E2,3,1,primeira,installed,exe,Instalar EXE: Git for Windows
+3d1f716c-44b2-4fd3-8ff7-afd07466f358,LAB-PC03,node-js,changed,14.33,,E2,3,1,primeira,installed,msi,Instalar MSI: Node.js 22 LTS
+3d1f716c-44b2-4fd3-8ff7-afd07466f358,LAB-PC03,7-zip,changed,11.97,,E2,3,1,primeira,installed,msi,Instalar MSI: 7-Zip (descompactador)
+3d1f716c-44b2-4fd3-8ff7-afd07466f358,LAB-PC03,google-chrome,changed,53.63,,E2,3,1,primeira,installed,chocolatey,Instalar via Chocolatey: Google Chrome (GoogleChrome)
+3d1f716c-44b2-4fd3-8ff7-afd07466f358,LAB-PC03,notepad,changed,12.73,,E2,3,1,primeira,installed,exe,Instalar EXE: Notepad++
+3d1f716c-44b2-4fd3-8ff7-afd07466f358,LAB-PC03,postgresql,changed,48.98,- postgresql18 (exited 1) - Error while running 'C:\ProgramData\chocolatey\lib\postgresql18\tools\chocolateyInstall.ps1'.,E2,3,1,primeira,failed,chocolatey,Instalar via Chocolatey: PostgreSQL (postgresql)
+3d1f716c-44b2-4fd3-8ff7-afd07466f358,LAB-PC03,openjdk,changed,26.88,,E2,3,1,primeira,installed,chocolatey,Instalar via Chocolatey: OpenJDK (openjdk)
+3d1f716c-44b2-4fd3-8ff7-afd07466f358,LAB-PC03,mysql-workbench,changed,91.4,,E2,3,1,primeira,installed,chocolatey,Instalar via Chocolatey: MySQL Workbench (mysql.workbench)
+354046fb-6e49-4069-b303-8f3c95d5a146,LAB-PC01,chocolatey,skipped,12.2,,E2,3,1,reexecucao,already_installed,exe,03. Instalar Chocolatey (gerenciador de pacotes)
+354046fb-6e49-4069-b303-8f3c95d5a146,LAB-PC01,visual-studio-code,changed,56.31,,E2,3,1,reexecucao,installed,exe,Instalar EXE: Visual Studio Code
+354046fb-6e49-4069-b303-8f3c95d5a146,LAB-PC01,python,skipped,17.51,,E2,3,1,reexecucao,already_installed,chocolatey,Instalar via Chocolatey: Python 3.11 (python311)
+354046fb-6e49-4069-b303-8f3c95d5a146,LAB-PC01,git,changed,28.18,,E2,3,1,reexecucao,installed,exe,Instalar EXE: Git for Windows
+354046fb-6e49-4069-b303-8f3c95d5a146,LAB-PC01,node-js,ok,7.48,,E2,3,1,reexecucao,installed,msi,Instalar MSI: Node.js 22 LTS
+354046fb-6e49-4069-b303-8f3c95d5a146,LAB-PC01,7-zip,ok,10.58,,E2,3,1,reexecucao,installed,msi,Instalar MSI: 7-Zip (descompactador)
+354046fb-6e49-4069-b303-8f3c95d5a146,LAB-PC01,google-chrome,skipped,10.22,,E2,3,1,reexecucao,already_installed,chocolatey,Instalar via Chocolatey: Google Chrome (GoogleChrome)
+354046fb-6e49-4069-b303-8f3c95d5a146,LAB-PC01,notepad,changed,13.92,,E2,3,1,reexecucao,installed,exe,Instalar EXE: Notepad++
+354046fb-6e49-4069-b303-8f3c95d5a146,LAB-PC01,postgresql,changed,32.14,- postgresql18 (exited 1) - Error while running 'C:\ProgramData\chocolatey\lib\postgresql18\tools\chocolateyInstall.ps1'.,E2,3,1,reexecucao,failed,chocolatey,Instalar via Chocolatey: PostgreSQL (postgresql)
+354046fb-6e49-4069-b303-8f3c95d5a146,LAB-PC01,openjdk,skipped,9.45,,E2,3,1,reexecucao,already_installed,chocolatey,Instalar via Chocolatey: OpenJDK (openjdk)
+354046fb-6e49-4069-b303-8f3c95d5a146,LAB-PC01,mysql-workbench,skipped,9.92,,E2,3,1,reexecucao,already_installed,chocolatey,Instalar via Chocolatey: MySQL Workbench (mysql.workbench)
+354046fb-6e49-4069-b303-8f3c95d5a146,LAB-PC02,chocolatey,skipped,17.82,,E2,3,1,reexecucao,already_installed,exe,03. Instalar Chocolatey (gerenciador de pacotes)
+354046fb-6e49-4069-b303-8f3c95d5a146,LAB-PC02,visual-studio-code,changed,75.51,,E2,3,1,reexecucao,installed,exe,Instalar EXE: Visual Studio Code
+354046fb-6e49-4069-b303-8f3c95d5a146,LAB-PC02,python,skipped,22.89,,E2,3,1,reexecucao,already_installed,chocolatey,Instalar via Chocolatey: Python 3.11 (python311)
+354046fb-6e49-4069-b303-8f3c95d5a146,LAB-PC02,git,changed,35.28,,E2,3,1,reexecucao,installed,exe,Instalar EXE: Git for Windows
+354046fb-6e49-4069-b303-8f3c95d5a146,LAB-PC02,node-js,ok,13.32,,E2,3,1,reexecucao,installed,msi,Instalar MSI: Node.js 22 LTS
+354046fb-6e49-4069-b303-8f3c95d5a146,LAB-PC02,7-zip,ok,15.41,,E2,3,1,reexecucao,installed,msi,Instalar MSI: 7-Zip (descompactador)
+354046fb-6e49-4069-b303-8f3c95d5a146,LAB-PC02,google-chrome,skipped,12.66,,E2,3,1,reexecucao,already_installed,chocolatey,Instalar via Chocolatey: Google Chrome (GoogleChrome)
+354046fb-6e49-4069-b303-8f3c95d5a146,LAB-PC02,notepad,changed,24.35,,E2,3,1,reexecucao,installed,exe,Instalar EXE: Notepad++
+354046fb-6e49-4069-b303-8f3c95d5a146,LAB-PC02,postgresql,changed,39.49,- postgresql18 (exited 1) - Error while running 'C:\ProgramData\chocolatey\lib\postgresql18\tools\chocolateyInstall.ps1'.,E2,3,1,reexecucao,failed,chocolatey,Instalar via Chocolatey: PostgreSQL (postgresql)
+354046fb-6e49-4069-b303-8f3c95d5a146,LAB-PC02,openjdk,skipped,12.46,,E2,3,1,reexecucao,already_installed,chocolatey,Instalar via Chocolatey: OpenJDK (openjdk)
+354046fb-6e49-4069-b303-8f3c95d5a146,LAB-PC02,mysql-workbench,skipped,12.15,,E2,3,1,reexecucao,already_installed,chocolatey,Instalar via Chocolatey: MySQL Workbench (mysql.workbench)
+354046fb-6e49-4069-b303-8f3c95d5a146,LAB-PC03,chocolatey,skipped,21.5,,E2,3,1,reexecucao,already_installed,exe,03. Instalar Chocolatey (gerenciador de pacotes)
+354046fb-6e49-4069-b303-8f3c95d5a146,LAB-PC03,visual-studio-code,changed,76.85,,E2,3,1,reexecucao,installed,exe,Instalar EXE: Visual Studio Code
+354046fb-6e49-4069-b303-8f3c95d5a146,LAB-PC03,python,skipped,22.16,,E2,3,1,reexecucao,already_installed,chocolatey,Instalar via Chocolatey: Python 3.11 (python311)
+354046fb-6e49-4069-b303-8f3c95d5a146,LAB-PC03,git,changed,52.65,,E2,3,1,reexecucao,installed,exe,Instalar EXE: Git for Windows
+354046fb-6e49-4069-b303-8f3c95d5a146,LAB-PC03,node-js,ok,8.72,,E2,3,1,reexecucao,installed,msi,Instalar MSI: Node.js 22 LTS
+354046fb-6e49-4069-b303-8f3c95d5a146,LAB-PC03,7-zip,ok,13.39,,E2,3,1,reexecucao,installed,msi,Instalar MSI: 7-Zip (descompactador)
+354046fb-6e49-4069-b303-8f3c95d5a146,LAB-PC03,google-chrome,skipped,11.26,,E2,3,1,reexecucao,already_installed,chocolatey,Instalar via Chocolatey: Google Chrome (GoogleChrome)
+354046fb-6e49-4069-b303-8f3c95d5a146,LAB-PC03,notepad,changed,16.1,,E2,3,1,reexecucao,installed,exe,Instalar EXE: Notepad++
+354046fb-6e49-4069-b303-8f3c95d5a146,LAB-PC03,postgresql,changed,30.85,- postgresql18 (exited 1) - Error while running 'C:\ProgramData\chocolatey\lib\postgresql18\tools\chocolateyInstall.ps1'.,E2,3,1,reexecucao,failed,chocolatey,Instalar via Chocolatey: PostgreSQL (postgresql)
+354046fb-6e49-4069-b303-8f3c95d5a146,LAB-PC03,openjdk,skipped,9.52,,E2,3,1,reexecucao,already_installed,chocolatey,Instalar via Chocolatey: OpenJDK (openjdk)
+354046fb-6e49-4069-b303-8f3c95d5a146,LAB-PC03,mysql-workbench,skipped,9.85,,E2,3,1,reexecucao,already_installed,chocolatey,Instalar via Chocolatey: MySQL Workbench (mysql.workbench)
+b7149ae4-7ef1-4748-b9ea-0a952aead43d,LAB-PC01,chocolatey,changed,40.03,,E2,3,2,primeira,installed,exe,03. Instalar Chocolatey (gerenciador de pacotes)
+b7149ae4-7ef1-4748-b9ea-0a952aead43d,LAB-PC01,visual-studio-code,changed,52.87,,E2,3,2,primeira,installed,exe,Instalar EXE: Visual Studio Code
+b7149ae4-7ef1-4748-b9ea-0a952aead43d,LAB-PC01,python,changed,80.56,,E2,3,2,primeira,installed,chocolatey,Instalar via Chocolatey: Python 3.11 (python311)
+b7149ae4-7ef1-4748-b9ea-0a952aead43d,LAB-PC01,git,changed,25.84,,E2,3,2,primeira,installed,exe,Instalar EXE: Git for Windows
+b7149ae4-7ef1-4748-b9ea-0a952aead43d,LAB-PC01,node-js,changed,15.51,,E2,3,2,primeira,installed,msi,Instalar MSI: Node.js 22 LTS
+b7149ae4-7ef1-4748-b9ea-0a952aead43d,LAB-PC01,7-zip,changed,12.47,,E2,3,2,primeira,installed,msi,Instalar MSI: 7-Zip (descompactador)
+b7149ae4-7ef1-4748-b9ea-0a952aead43d,LAB-PC01,google-chrome,changed,53.31,,E2,3,2,primeira,installed,chocolatey,Instalar via Chocolatey: Google Chrome (GoogleChrome)
+b7149ae4-7ef1-4748-b9ea-0a952aead43d,LAB-PC01,notepad,changed,12.45,,E2,3,2,primeira,installed,exe,Instalar EXE: Notepad++
+b7149ae4-7ef1-4748-b9ea-0a952aead43d,LAB-PC01,postgresql,changed,58.89,- postgresql18 (exited 1) - Error while running 'C:\ProgramData\chocolatey\lib\postgresql18\tools\chocolateyInstall.ps1'.,E2,3,2,primeira,failed,chocolatey,Instalar via Chocolatey: PostgreSQL (postgresql)
+b7149ae4-7ef1-4748-b9ea-0a952aead43d,LAB-PC01,openjdk,changed,25.58,,E2,3,2,primeira,installed,chocolatey,Instalar via Chocolatey: OpenJDK (openjdk)
+b7149ae4-7ef1-4748-b9ea-0a952aead43d,LAB-PC01,mysql-workbench,changed,97.11,,E2,3,2,primeira,installed,chocolatey,Instalar via Chocolatey: MySQL Workbench (mysql.workbench)
+b7149ae4-7ef1-4748-b9ea-0a952aead43d,LAB-PC02,chocolatey,changed,33.74,,E2,3,2,primeira,installed,exe,03. Instalar Chocolatey (gerenciador de pacotes)
+b7149ae4-7ef1-4748-b9ea-0a952aead43d,LAB-PC02,visual-studio-code,changed,54.43,,E2,3,2,primeira,installed,exe,Instalar EXE: Visual Studio Code
+b7149ae4-7ef1-4748-b9ea-0a952aead43d,LAB-PC02,python,changed,88.18,,E2,3,2,primeira,installed,chocolatey,Instalar via Chocolatey: Python 3.11 (python311)
+b7149ae4-7ef1-4748-b9ea-0a952aead43d,LAB-PC02,git,changed,26.54,,E2,3,2,primeira,installed,exe,Instalar EXE: Git for Windows
+b7149ae4-7ef1-4748-b9ea-0a952aead43d,LAB-PC02,node-js,changed,16.89,,E2,3,2,primeira,installed,msi,Instalar MSI: Node.js 22 LTS
+b7149ae4-7ef1-4748-b9ea-0a952aead43d,LAB-PC02,7-zip,changed,12.73,,E2,3,2,primeira,installed,msi,Instalar MSI: 7-Zip (descompactador)
+b7149ae4-7ef1-4748-b9ea-0a952aead43d,LAB-PC02,google-chrome,changed,61.53,,E2,3,2,primeira,installed,chocolatey,Instalar via Chocolatey: Google Chrome (GoogleChrome)
+b7149ae4-7ef1-4748-b9ea-0a952aead43d,LAB-PC02,notepad,changed,13.71,,E2,3,2,primeira,installed,exe,Instalar EXE: Notepad++
+b7149ae4-7ef1-4748-b9ea-0a952aead43d,LAB-PC02,postgresql,changed,48.29,- postgresql18 (exited 1) - Error while running 'C:\ProgramData\chocolatey\lib\postgresql18\tools\chocolateyInstall.ps1'.,E2,3,2,primeira,failed,chocolatey,Instalar via Chocolatey: PostgreSQL (postgresql)
+b7149ae4-7ef1-4748-b9ea-0a952aead43d,LAB-PC02,openjdk,changed,27.58,,E2,3,2,primeira,installed,chocolatey,Instalar via Chocolatey: OpenJDK (openjdk)
+b7149ae4-7ef1-4748-b9ea-0a952aead43d,LAB-PC02,mysql-workbench,changed,107.26,,E2,3,2,primeira,installed,chocolatey,Instalar via Chocolatey: MySQL Workbench (mysql.workbench)
+b7149ae4-7ef1-4748-b9ea-0a952aead43d,LAB-PC03,chocolatey,changed,29.29,,E2,3,2,primeira,installed,exe,03. Instalar Chocolatey (gerenciador de pacotes)
+b7149ae4-7ef1-4748-b9ea-0a952aead43d,LAB-PC03,visual-studio-code,changed,58.22,,E2,3,2,primeira,installed,exe,Instalar EXE: Visual Studio Code
+b7149ae4-7ef1-4748-b9ea-0a952aead43d,LAB-PC03,python,changed,83.91,,E2,3,2,primeira,installed,chocolatey,Instalar via Chocolatey: Python 3.11 (python311)
+b7149ae4-7ef1-4748-b9ea-0a952aead43d,LAB-PC03,git,changed,26.0,,E2,3,2,primeira,installed,exe,Instalar EXE: Git for Windows
+b7149ae4-7ef1-4748-b9ea-0a952aead43d,LAB-PC03,node-js,changed,15.0,,E2,3,2,primeira,installed,msi,Instalar MSI: Node.js 22 LTS
+b7149ae4-7ef1-4748-b9ea-0a952aead43d,LAB-PC03,7-zip,changed,12.47,,E2,3,2,primeira,installed,msi,Instalar MSI: 7-Zip (descompactador)
+b7149ae4-7ef1-4748-b9ea-0a952aead43d,LAB-PC03,google-chrome,changed,54.96,,E2,3,2,primeira,installed,chocolatey,Instalar via Chocolatey: Google Chrome (GoogleChrome)
+b7149ae4-7ef1-4748-b9ea-0a952aead43d,LAB-PC03,notepad,changed,12.07,,E2,3,2,primeira,installed,exe,Instalar EXE: Notepad++
+b7149ae4-7ef1-4748-b9ea-0a952aead43d,LAB-PC03,postgresql,changed,47.77,- postgresql18 (exited 1) - Error while running 'C:\ProgramData\chocolatey\lib\postgresql18\tools\chocolateyInstall.ps1'.,E2,3,2,primeira,failed,chocolatey,Instalar via Chocolatey: PostgreSQL (postgresql)
+b7149ae4-7ef1-4748-b9ea-0a952aead43d,LAB-PC03,openjdk,changed,23.45,,E2,3,2,primeira,installed,chocolatey,Instalar via Chocolatey: OpenJDK (openjdk)
+b7149ae4-7ef1-4748-b9ea-0a952aead43d,LAB-PC03,mysql-workbench,changed,91.6,,E2,3,2,primeira,installed,chocolatey,Instalar via Chocolatey: MySQL Workbench (mysql.workbench)
+e8567233-c587-4acc-886f-eda46f8af69b,LAB-PC01,chocolatey,skipped,14.47,,E2,3,2,reexecucao,already_installed,exe,03. Instalar Chocolatey (gerenciador de pacotes)
+e8567233-c587-4acc-886f-eda46f8af69b,LAB-PC01,visual-studio-code,changed,51.59,,E2,3,2,reexecucao,installed,exe,Instalar EXE: Visual Studio Code
+e8567233-c587-4acc-886f-eda46f8af69b,LAB-PC01,python,skipped,17.46,,E2,3,2,reexecucao,already_installed,chocolatey,Instalar via Chocolatey: Python 3.11 (python311)
+e8567233-c587-4acc-886f-eda46f8af69b,LAB-PC01,git,changed,27.71,,E2,3,2,reexecucao,installed,exe,Instalar EXE: Git for Windows
+e8567233-c587-4acc-886f-eda46f8af69b,LAB-PC01,node-js,ok,7.95,,E2,3,2,reexecucao,installed,msi,Instalar MSI: Node.js 22 LTS
+e8567233-c587-4acc-886f-eda46f8af69b,LAB-PC01,7-zip,ok,10.25,,E2,3,2,reexecucao,installed,msi,Instalar MSI: 7-Zip (descompactador)
+e8567233-c587-4acc-886f-eda46f8af69b,LAB-PC01,google-chrome,skipped,10.07,,E2,3,2,reexecucao,already_installed,chocolatey,Instalar via Chocolatey: Google Chrome (GoogleChrome)
+e8567233-c587-4acc-886f-eda46f8af69b,LAB-PC01,notepad,changed,12.98,,E2,3,2,reexecucao,installed,exe,Instalar EXE: Notepad++
+e8567233-c587-4acc-886f-eda46f8af69b,LAB-PC01,postgresql,changed,31.92,- postgresql18 (exited 1) - Error while running 'C:\ProgramData\chocolatey\lib\postgresql18\tools\chocolateyInstall.ps1'.,E2,3,2,reexecucao,failed,chocolatey,Instalar via Chocolatey: PostgreSQL (postgresql)
+e8567233-c587-4acc-886f-eda46f8af69b,LAB-PC01,openjdk,skipped,9.92,,E2,3,2,reexecucao,already_installed,chocolatey,Instalar via Chocolatey: OpenJDK (openjdk)
+e8567233-c587-4acc-886f-eda46f8af69b,LAB-PC01,mysql-workbench,skipped,9.9,,E2,3,2,reexecucao,already_installed,chocolatey,Instalar via Chocolatey: MySQL Workbench (mysql.workbench)
+e8567233-c587-4acc-886f-eda46f8af69b,LAB-PC02,chocolatey,skipped,41.27,,E2,3,2,reexecucao,already_installed,exe,03. Instalar Chocolatey (gerenciador de pacotes)
+e8567233-c587-4acc-886f-eda46f8af69b,LAB-PC02,visual-studio-code,changed,86.79,,E2,3,2,reexecucao,installed,exe,Instalar EXE: Visual Studio Code
+e8567233-c587-4acc-886f-eda46f8af69b,LAB-PC02,python,skipped,23.93,,E2,3,2,reexecucao,already_installed,chocolatey,Instalar via Chocolatey: Python 3.11 (python311)
+e8567233-c587-4acc-886f-eda46f8af69b,LAB-PC02,git,changed,32.9,,E2,3,2,reexecucao,installed,exe,Instalar EXE: Git for Windows
+e8567233-c587-4acc-886f-eda46f8af69b,LAB-PC02,node-js,ok,9.76,,E2,3,2,reexecucao,installed,msi,Instalar MSI: Node.js 22 LTS
+e8567233-c587-4acc-886f-eda46f8af69b,LAB-PC02,7-zip,ok,13.34,,E2,3,2,reexecucao,installed,msi,Instalar MSI: 7-Zip (descompactador)
+e8567233-c587-4acc-886f-eda46f8af69b,LAB-PC02,google-chrome,skipped,12.14,,E2,3,2,reexecucao,already_installed,chocolatey,Instalar via Chocolatey: Google Chrome (GoogleChrome)
+e8567233-c587-4acc-886f-eda46f8af69b,LAB-PC02,notepad,changed,21.82,,E2,3,2,reexecucao,installed,exe,Instalar EXE: Notepad++
+e8567233-c587-4acc-886f-eda46f8af69b,LAB-PC02,postgresql,changed,39.89,- postgresql18 (exited 1) - Error while running 'C:\ProgramData\chocolatey\lib\postgresql18\tools\chocolateyInstall.ps1'.,E2,3,2,reexecucao,failed,chocolatey,Instalar via Chocolatey: PostgreSQL (postgresql)
+e8567233-c587-4acc-886f-eda46f8af69b,LAB-PC02,openjdk,skipped,12.12,,E2,3,2,reexecucao,already_installed,chocolatey,Instalar via Chocolatey: OpenJDK (openjdk)
+e8567233-c587-4acc-886f-eda46f8af69b,LAB-PC02,mysql-workbench,skipped,12.06,,E2,3,2,reexecucao,already_installed,chocolatey,Instalar via Chocolatey: MySQL Workbench (mysql.workbench)
+e8567233-c587-4acc-886f-eda46f8af69b,LAB-PC03,chocolatey,skipped,17.98,,E2,3,2,reexecucao,already_installed,exe,03. Instalar Chocolatey (gerenciador de pacotes)
+e8567233-c587-4acc-886f-eda46f8af69b,LAB-PC03,visual-studio-code,changed,86.77,,E2,3,2,reexecucao,installed,exe,Instalar EXE: Visual Studio Code
+e8567233-c587-4acc-886f-eda46f8af69b,LAB-PC03,python,skipped,21.11,,E2,3,2,reexecucao,already_installed,chocolatey,Instalar via Chocolatey: Python 3.11 (python311)
+e8567233-c587-4acc-886f-eda46f8af69b,LAB-PC03,git,changed,45.74,,E2,3,2,reexecucao,installed,exe,Instalar EXE: Git for Windows
+e8567233-c587-4acc-886f-eda46f8af69b,LAB-PC03,node-js,ok,9.6,,E2,3,2,reexecucao,installed,msi,Instalar MSI: Node.js 22 LTS
+e8567233-c587-4acc-886f-eda46f8af69b,LAB-PC03,7-zip,ok,11.81,,E2,3,2,reexecucao,installed,msi,Instalar MSI: 7-Zip (descompactador)
+e8567233-c587-4acc-886f-eda46f8af69b,LAB-PC03,google-chrome,skipped,10.93,,E2,3,2,reexecucao,already_installed,chocolatey,Instalar via Chocolatey: Google Chrome (GoogleChrome)
+e8567233-c587-4acc-886f-eda46f8af69b,LAB-PC03,notepad,changed,16.3,,E2,3,2,reexecucao,installed,exe,Instalar EXE: Notepad++
+e8567233-c587-4acc-886f-eda46f8af69b,LAB-PC03,postgresql,changed,30.48,- postgresql18 (exited 1) - Error while running 'C:\ProgramData\chocolatey\lib\postgresql18\tools\chocolateyInstall.ps1'.,E2,3,2,reexecucao,failed,chocolatey,Instalar via Chocolatey: PostgreSQL (postgresql)
+e8567233-c587-4acc-886f-eda46f8af69b,LAB-PC03,openjdk,skipped,9.59,,E2,3,2,reexecucao,already_installed,chocolatey,Instalar via Chocolatey: OpenJDK (openjdk)
+e8567233-c587-4acc-886f-eda46f8af69b,LAB-PC03,mysql-workbench,skipped,9.97,,E2,3,2,reexecucao,already_installed,chocolatey,Instalar via Chocolatey: MySQL Workbench (mysql.workbench)
+211283f3-aa30-4bec-98e5-b0d0a794709d,LAB-PC01,chocolatey,changed,31.21,,E2,3,3,primeira,installed,exe,03. Instalar Chocolatey (gerenciador de pacotes)
+211283f3-aa30-4bec-98e5-b0d0a794709d,LAB-PC01,visual-studio-code,changed,51.69,,E2,3,3,primeira,installed,exe,Instalar EXE: Visual Studio Code
+211283f3-aa30-4bec-98e5-b0d0a794709d,LAB-PC01,python,changed,86.3,,E2,3,3,primeira,installed,chocolatey,Instalar via Chocolatey: Python 3.11 (python311)
+211283f3-aa30-4bec-98e5-b0d0a794709d,LAB-PC01,git,changed,24.44,,E2,3,3,primeira,installed,exe,Instalar EXE: Git for Windows
+211283f3-aa30-4bec-98e5-b0d0a794709d,LAB-PC01,node-js,changed,15.93,,E2,3,3,primeira,installed,msi,Instalar MSI: Node.js 22 LTS
+211283f3-aa30-4bec-98e5-b0d0a794709d,LAB-PC01,7-zip,changed,12.05,,E2,3,3,primeira,installed,msi,Instalar MSI: 7-Zip (descompactador)
+211283f3-aa30-4bec-98e5-b0d0a794709d,LAB-PC01,google-chrome,changed,54.69,,E2,3,3,primeira,installed,chocolatey,Instalar via Chocolatey: Google Chrome (GoogleChrome)
+211283f3-aa30-4bec-98e5-b0d0a794709d,LAB-PC01,notepad,changed,13.19,,E2,3,3,primeira,installed,exe,Instalar EXE: Notepad++
+211283f3-aa30-4bec-98e5-b0d0a794709d,LAB-PC01,postgresql,changed,49.97,- postgresql18 (exited 1) - Error while running 'C:\ProgramData\chocolatey\lib\postgresql18\tools\chocolateyInstall.ps1'.,E2,3,3,primeira,failed,chocolatey,Instalar via Chocolatey: PostgreSQL (postgresql)
+211283f3-aa30-4bec-98e5-b0d0a794709d,LAB-PC01,openjdk,changed,30.23,,E2,3,3,primeira,installed,chocolatey,Instalar via Chocolatey: OpenJDK (openjdk)
+211283f3-aa30-4bec-98e5-b0d0a794709d,LAB-PC01,mysql-workbench,changed,102.46,,E2,3,3,primeira,installed,chocolatey,Instalar via Chocolatey: MySQL Workbench (mysql.workbench)
+211283f3-aa30-4bec-98e5-b0d0a794709d,LAB-PC02,chocolatey,changed,42.47,,E2,3,3,primeira,installed,exe,03. Instalar Chocolatey (gerenciador de pacotes)
+211283f3-aa30-4bec-98e5-b0d0a794709d,LAB-PC02,visual-studio-code,changed,54.49,,E2,3,3,primeira,installed,exe,Instalar EXE: Visual Studio Code
+211283f3-aa30-4bec-98e5-b0d0a794709d,LAB-PC02,python,changed,82.97,,E2,3,3,primeira,installed,chocolatey,Instalar via Chocolatey: Python 3.11 (python311)
+211283f3-aa30-4bec-98e5-b0d0a794709d,LAB-PC02,git,changed,25.57,,E2,3,3,primeira,installed,exe,Instalar EXE: Git for Windows
+211283f3-aa30-4bec-98e5-b0d0a794709d,LAB-PC02,node-js,changed,18.07,,E2,3,3,primeira,installed,msi,Instalar MSI: Node.js 22 LTS
+211283f3-aa30-4bec-98e5-b0d0a794709d,LAB-PC02,7-zip,changed,13.7,,E2,3,3,primeira,installed,msi,Instalar MSI: 7-Zip (descompactador)
+211283f3-aa30-4bec-98e5-b0d0a794709d,LAB-PC02,google-chrome,changed,58.98,,E2,3,3,primeira,installed,chocolatey,Instalar via Chocolatey: Google Chrome (GoogleChrome)
+211283f3-aa30-4bec-98e5-b0d0a794709d,LAB-PC02,notepad,changed,13.31,,E2,3,3,primeira,installed,exe,Instalar EXE: Notepad++
+211283f3-aa30-4bec-98e5-b0d0a794709d,LAB-PC02,postgresql,changed,49.65,- postgresql18 (exited 1) - Error while running 'C:\ProgramData\chocolatey\lib\postgresql18\tools\chocolateyInstall.ps1'.,E2,3,3,primeira,failed,chocolatey,Instalar via Chocolatey: PostgreSQL (postgresql)
+211283f3-aa30-4bec-98e5-b0d0a794709d,LAB-PC02,openjdk,changed,28.23,,E2,3,3,primeira,installed,chocolatey,Instalar via Chocolatey: OpenJDK (openjdk)
+211283f3-aa30-4bec-98e5-b0d0a794709d,LAB-PC02,mysql-workbench,changed,104.27,,E2,3,3,primeira,installed,chocolatey,Instalar via Chocolatey: MySQL Workbench (mysql.workbench)
+211283f3-aa30-4bec-98e5-b0d0a794709d,LAB-PC03,chocolatey,changed,38.14,,E2,3,3,primeira,installed,exe,03. Instalar Chocolatey (gerenciador de pacotes)
+211283f3-aa30-4bec-98e5-b0d0a794709d,LAB-PC03,visual-studio-code,changed,57.17,,E2,3,3,primeira,installed,exe,Instalar EXE: Visual Studio Code
+211283f3-aa30-4bec-98e5-b0d0a794709d,LAB-PC03,python,changed,78.85,,E2,3,3,primeira,installed,chocolatey,Instalar via Chocolatey: Python 3.11 (python311)
+211283f3-aa30-4bec-98e5-b0d0a794709d,LAB-PC03,git,changed,24.41,,E2,3,3,primeira,installed,exe,Instalar EXE: Git for Windows
+211283f3-aa30-4bec-98e5-b0d0a794709d,LAB-PC03,node-js,changed,15.36,,E2,3,3,primeira,installed,msi,Instalar MSI: Node.js 22 LTS
+211283f3-aa30-4bec-98e5-b0d0a794709d,LAB-PC03,7-zip,changed,13.31,,E2,3,3,primeira,installed,msi,Instalar MSI: 7-Zip (descompactador)
+211283f3-aa30-4bec-98e5-b0d0a794709d,LAB-PC03,google-chrome,changed,55.28,,E2,3,3,primeira,installed,chocolatey,Instalar via Chocolatey: Google Chrome (GoogleChrome)
+211283f3-aa30-4bec-98e5-b0d0a794709d,LAB-PC03,notepad,changed,12.56,,E2,3,3,primeira,installed,exe,Instalar EXE: Notepad++
+211283f3-aa30-4bec-98e5-b0d0a794709d,LAB-PC03,postgresql,changed,49.04,- postgresql18 (exited 1) - Error while running 'C:\ProgramData\chocolatey\lib\postgresql18\tools\chocolateyInstall.ps1'.,E2,3,3,primeira,failed,chocolatey,Instalar via Chocolatey: PostgreSQL (postgresql)
+211283f3-aa30-4bec-98e5-b0d0a794709d,LAB-PC03,openjdk,changed,25.28,,E2,3,3,primeira,installed,chocolatey,Instalar via Chocolatey: OpenJDK (openjdk)
+211283f3-aa30-4bec-98e5-b0d0a794709d,LAB-PC03,mysql-workbench,changed,111.24,,E2,3,3,primeira,installed,chocolatey,Instalar via Chocolatey: MySQL Workbench (mysql.workbench)
+2a08443a-42e7-4b3a-b7f8-2eccbdfdd623,LAB-PC01,chocolatey,skipped,13.84,,E2,3,3,reexecucao,already_installed,exe,03. Instalar Chocolatey (gerenciador de pacotes)
+2a08443a-42e7-4b3a-b7f8-2eccbdfdd623,LAB-PC01,visual-studio-code,changed,53.44,,E2,3,3,reexecucao,installed,exe,Instalar EXE: Visual Studio Code
+2a08443a-42e7-4b3a-b7f8-2eccbdfdd623,LAB-PC01,python,skipped,17.21,,E2,3,3,reexecucao,already_installed,chocolatey,Instalar via Chocolatey: Python 3.11 (python311)
+2a08443a-42e7-4b3a-b7f8-2eccbdfdd623,LAB-PC01,git,changed,28.17,,E2,3,3,reexecucao,installed,exe,Instalar EXE: Git for Windows
+2a08443a-42e7-4b3a-b7f8-2eccbdfdd623,LAB-PC01,node-js,ok,7.58,,E2,3,3,reexecucao,installed,msi,Instalar MSI: Node.js 22 LTS
+2a08443a-42e7-4b3a-b7f8-2eccbdfdd623,LAB-PC01,7-zip,ok,9.97,,E2,3,3,reexecucao,installed,msi,Instalar MSI: 7-Zip (descompactador)
+2a08443a-42e7-4b3a-b7f8-2eccbdfdd623,LAB-PC01,google-chrome,skipped,10.0,,E2,3,3,reexecucao,already_installed,chocolatey,Instalar via Chocolatey: Google Chrome (GoogleChrome)
+2a08443a-42e7-4b3a-b7f8-2eccbdfdd623,LAB-PC01,notepad,changed,13.93,,E2,3,3,reexecucao,installed,exe,Instalar EXE: Notepad++
+2a08443a-42e7-4b3a-b7f8-2eccbdfdd623,LAB-PC01,postgresql,changed,31.84,- postgresql18 (exited 1) - Error while running 'C:\ProgramData\chocolatey\lib\postgresql18\tools\chocolateyInstall.ps1'.,E2,3,3,reexecucao,failed,chocolatey,Instalar via Chocolatey: PostgreSQL (postgresql)
+2a08443a-42e7-4b3a-b7f8-2eccbdfdd623,LAB-PC01,openjdk,skipped,9.41,,E2,3,3,reexecucao,already_installed,chocolatey,Instalar via Chocolatey: OpenJDK (openjdk)
+2a08443a-42e7-4b3a-b7f8-2eccbdfdd623,LAB-PC01,mysql-workbench,skipped,9.79,,E2,3,3,reexecucao,already_installed,chocolatey,Instalar via Chocolatey: MySQL Workbench (mysql.workbench)
+2a08443a-42e7-4b3a-b7f8-2eccbdfdd623,LAB-PC02,chocolatey,skipped,17.41,,E2,3,3,reexecucao,already_installed,exe,03. Instalar Chocolatey (gerenciador de pacotes)
+2a08443a-42e7-4b3a-b7f8-2eccbdfdd623,LAB-PC02,visual-studio-code,changed,83.08,,E2,3,3,reexecucao,installed,exe,Instalar EXE: Visual Studio Code
+2a08443a-42e7-4b3a-b7f8-2eccbdfdd623,LAB-PC02,python,skipped,26.84,,E2,3,3,reexecucao,already_installed,chocolatey,Instalar via Chocolatey: Python 3.11 (python311)
+2a08443a-42e7-4b3a-b7f8-2eccbdfdd623,LAB-PC02,git,changed,33.1,,E2,3,3,reexecucao,installed,exe,Instalar EXE: Git for Windows
+2a08443a-42e7-4b3a-b7f8-2eccbdfdd623,LAB-PC02,node-js,ok,9.08,,E2,3,3,reexecucao,installed,msi,Instalar MSI: Node.js 22 LTS
+2a08443a-42e7-4b3a-b7f8-2eccbdfdd623,LAB-PC02,7-zip,ok,12.61,,E2,3,3,reexecucao,installed,msi,Instalar MSI: 7-Zip (descompactador)
+2a08443a-42e7-4b3a-b7f8-2eccbdfdd623,LAB-PC02,google-chrome,skipped,13.23,,E2,3,3,reexecucao,already_installed,chocolatey,Instalar via Chocolatey: Google Chrome (GoogleChrome)
+2a08443a-42e7-4b3a-b7f8-2eccbdfdd623,LAB-PC02,notepad,changed,15.32,,E2,3,3,reexecucao,installed,exe,Instalar EXE: Notepad++
+2a08443a-42e7-4b3a-b7f8-2eccbdfdd623,LAB-PC02,postgresql,changed,42.56,- postgresql18 (exited 1) - Error while running 'C:\ProgramData\chocolatey\lib\postgresql18\tools\chocolateyInstall.ps1'.,E2,3,3,reexecucao,failed,chocolatey,Instalar via Chocolatey: PostgreSQL (postgresql)
+2a08443a-42e7-4b3a-b7f8-2eccbdfdd623,LAB-PC02,openjdk,skipped,12.55,,E2,3,3,reexecucao,already_installed,chocolatey,Instalar via Chocolatey: OpenJDK (openjdk)
+2a08443a-42e7-4b3a-b7f8-2eccbdfdd623,LAB-PC02,mysql-workbench,skipped,12.39,,E2,3,3,reexecucao,already_installed,chocolatey,Instalar via Chocolatey: MySQL Workbench (mysql.workbench)
+2a08443a-42e7-4b3a-b7f8-2eccbdfdd623,LAB-PC03,chocolatey,skipped,21.02,,E2,3,3,reexecucao,already_installed,exe,03. Instalar Chocolatey (gerenciador de pacotes)
+2a08443a-42e7-4b3a-b7f8-2eccbdfdd623,LAB-PC03,visual-studio-code,changed,93.72,,E2,3,3,reexecucao,installed,exe,Instalar EXE: Visual Studio Code
+2a08443a-42e7-4b3a-b7f8-2eccbdfdd623,LAB-PC03,python,skipped,21.38,,E2,3,3,reexecucao,already_installed,chocolatey,Instalar via Chocolatey: Python 3.11 (python311)
+2a08443a-42e7-4b3a-b7f8-2eccbdfdd623,LAB-PC03,git,changed,44.69,,E2,3,3,reexecucao,installed,exe,Instalar EXE: Git for Windows
+2a08443a-42e7-4b3a-b7f8-2eccbdfdd623,LAB-PC03,node-js,ok,9.16,,E2,3,3,reexecucao,installed,msi,Instalar MSI: Node.js 22 LTS
+2a08443a-42e7-4b3a-b7f8-2eccbdfdd623,LAB-PC03,7-zip,ok,11.4,,E2,3,3,reexecucao,installed,msi,Instalar MSI: 7-Zip (descompactador)
+2a08443a-42e7-4b3a-b7f8-2eccbdfdd623,LAB-PC03,google-chrome,skipped,11.44,,E2,3,3,reexecucao,already_installed,chocolatey,Instalar via Chocolatey: Google Chrome (GoogleChrome)
+2a08443a-42e7-4b3a-b7f8-2eccbdfdd623,LAB-PC03,notepad,changed,103.32,,E2,3,3,reexecucao,installed,exe,Instalar EXE: Notepad++
+2a08443a-42e7-4b3a-b7f8-2eccbdfdd623,LAB-PC03,postgresql,changed,34.17,- postgresql18 (exited 1) - Error while running 'C:\ProgramData\chocolatey\lib\postgresql18\tools\chocolateyInstall.ps1'.,E2,3,3,reexecucao,failed,chocolatey,Instalar via Chocolatey: PostgreSQL (postgresql)
+2a08443a-42e7-4b3a-b7f8-2eccbdfdd623,LAB-PC03,openjdk,skipped,11.27,,E2,3,3,reexecucao,already_installed,chocolatey,Instalar via Chocolatey: OpenJDK (openjdk)
+2a08443a-42e7-4b3a-b7f8-2eccbdfdd623,LAB-PC03,mysql-workbench,skipped,12.98,,E2,3,3,reexecucao,already_installed,chocolatey,Instalar via Chocolatey: MySQL Workbench (mysql.workbench)
+f2544b42-41a3-4e3c-b3ed-b6cf48af855e,LAB-PC01,chocolatey,changed,33.01,,E2,3,4,primeira,installed,exe,03. Instalar Chocolatey (gerenciador de pacotes)
+f2544b42-41a3-4e3c-b3ed-b6cf48af855e,LAB-PC01,visual-studio-code,changed,50.48,,E2,3,4,primeira,installed,exe,Instalar EXE: Visual Studio Code
+f2544b42-41a3-4e3c-b3ed-b6cf48af855e,LAB-PC01,python,changed,85.82,,E2,3,4,primeira,installed,chocolatey,Instalar via Chocolatey: Python 3.11 (python311)
+f2544b42-41a3-4e3c-b3ed-b6cf48af855e,LAB-PC01,git,changed,25.02,,E2,3,4,primeira,installed,exe,Instalar EXE: Git for Windows
+f2544b42-41a3-4e3c-b3ed-b6cf48af855e,LAB-PC01,node-js,changed,16.26,,E2,3,4,primeira,installed,msi,Instalar MSI: Node.js 22 LTS
+f2544b42-41a3-4e3c-b3ed-b6cf48af855e,LAB-PC01,7-zip,changed,11.45,,E2,3,4,primeira,installed,msi,Instalar MSI: 7-Zip (descompactador)
+f2544b42-41a3-4e3c-b3ed-b6cf48af855e,LAB-PC01,google-chrome,changed,50.46,,E2,3,4,primeira,installed,chocolatey,Instalar via Chocolatey: Google Chrome (GoogleChrome)
+f2544b42-41a3-4e3c-b3ed-b6cf48af855e,LAB-PC01,notepad,changed,11.38,,E2,3,4,primeira,installed,exe,Instalar EXE: Notepad++
+f2544b42-41a3-4e3c-b3ed-b6cf48af855e,LAB-PC01,postgresql,changed,45.48,- postgresql18 (exited 1) - Error while running 'C:\ProgramData\chocolatey\lib\postgresql18\tools\chocolateyInstall.ps1'.,E2,3,4,primeira,failed,chocolatey,Instalar via Chocolatey: PostgreSQL (postgresql)
+f2544b42-41a3-4e3c-b3ed-b6cf48af855e,LAB-PC01,openjdk,changed,11.43,- openjdk (exited 1) - openjdk not installed. An error occurred during installation:,E2,3,4,primeira,failed,chocolatey,Instalar via Chocolatey: OpenJDK (openjdk)
+f2544b42-41a3-4e3c-b3ed-b6cf48af855e,LAB-PC01,mysql-workbench,changed,79.95,,E2,3,4,primeira,installed,chocolatey,Instalar via Chocolatey: MySQL Workbench (mysql.workbench)
+f2544b42-41a3-4e3c-b3ed-b6cf48af855e,LAB-PC02,chocolatey,changed,37.37,,E2,3,4,primeira,installed,exe,03. Instalar Chocolatey (gerenciador de pacotes)
+f2544b42-41a3-4e3c-b3ed-b6cf48af855e,LAB-PC02,visual-studio-code,changed,54.58,,E2,3,4,primeira,installed,exe,Instalar EXE: Visual Studio Code
+f2544b42-41a3-4e3c-b3ed-b6cf48af855e,LAB-PC02,python,changed,47.48,A validação final não encontrou o executável esperado.,E2,3,4,primeira,failed,chocolatey,Instalar via Chocolatey: Python 3.11 (python311)
+f2544b42-41a3-4e3c-b3ed-b6cf48af855e,LAB-PC02,git,changed,25.85,,E2,3,4,primeira,installed,exe,Instalar EXE: Git for Windows
+f2544b42-41a3-4e3c-b3ed-b6cf48af855e,LAB-PC02,node-js,changed,17.23,,E2,3,4,primeira,installed,msi,Instalar MSI: Node.js 22 LTS
+f2544b42-41a3-4e3c-b3ed-b6cf48af855e,LAB-PC02,7-zip,changed,12.86,,E2,3,4,primeira,installed,msi,Instalar MSI: 7-Zip (descompactador)
+f2544b42-41a3-4e3c-b3ed-b6cf48af855e,LAB-PC02,google-chrome,changed,53.49,,E2,3,4,primeira,installed,chocolatey,Instalar via Chocolatey: Google Chrome (GoogleChrome)
+f2544b42-41a3-4e3c-b3ed-b6cf48af855e,LAB-PC02,notepad,changed,12.63,,E2,3,4,primeira,installed,exe,Instalar EXE: Notepad++
+f2544b42-41a3-4e3c-b3ed-b6cf48af855e,LAB-PC02,postgresql,changed,12.03,A validação final não encontrou o executável esperado.,E2,3,4,primeira,failed,chocolatey,Instalar via Chocolatey: PostgreSQL (postgresql)
+f2544b42-41a3-4e3c-b3ed-b6cf48af855e,LAB-PC02,openjdk,changed,14.43,- openjdk (exited 1) - openjdk not installed. An error occurred during installation:,E2,3,4,primeira,failed,chocolatey,Instalar via Chocolatey: OpenJDK (openjdk)
+f2544b42-41a3-4e3c-b3ed-b6cf48af855e,LAB-PC02,mysql-workbench,changed,12.34,A validação final não encontrou o executável esperado.,E2,3,4,primeira,failed,chocolatey,Instalar via Chocolatey: MySQL Workbench (mysql.workbench)
+f2544b42-41a3-4e3c-b3ed-b6cf48af855e,LAB-PC03,chocolatey,changed,29.97,,E2,3,4,primeira,installed,exe,03. Instalar Chocolatey (gerenciador de pacotes)
+f2544b42-41a3-4e3c-b3ed-b6cf48af855e,LAB-PC03,visual-studio-code,changed,54.35,,E2,3,4,primeira,installed,exe,Instalar EXE: Visual Studio Code
+f2544b42-41a3-4e3c-b3ed-b6cf48af855e,LAB-PC03,python,changed,47.26,- python311 (exited 1) - python311 not installed. An error occurred during installation:,E2,3,4,primeira,failed,chocolatey,Instalar via Chocolatey: Python 3.11 (python311)
+f2544b42-41a3-4e3c-b3ed-b6cf48af855e,LAB-PC03,git,changed,23.55,,E2,3,4,primeira,installed,exe,Instalar EXE: Git for Windows
+f2544b42-41a3-4e3c-b3ed-b6cf48af855e,LAB-PC03,node-js,changed,14.87,,E2,3,4,primeira,installed,msi,Instalar MSI: Node.js 22 LTS
+f2544b42-41a3-4e3c-b3ed-b6cf48af855e,LAB-PC03,7-zip,changed,11.59,,E2,3,4,primeira,installed,msi,Instalar MSI: 7-Zip (descompactador)
+f2544b42-41a3-4e3c-b3ed-b6cf48af855e,LAB-PC03,google-chrome,changed,23.75,- GoogleChrome (exited 1) - GoogleChrome not installed. An error occurred during installation:,E2,3,4,primeira,failed,chocolatey,Instalar via Chocolatey: Google Chrome (GoogleChrome)
+f2544b42-41a3-4e3c-b3ed-b6cf48af855e,LAB-PC03,notepad,changed,12.43,,E2,3,4,primeira,installed,exe,Instalar EXE: Notepad++
+f2544b42-41a3-4e3c-b3ed-b6cf48af855e,LAB-PC03,postgresql,changed,10.53,A validação final não encontrou o executável esperado.,E2,3,4,primeira,failed,chocolatey,Instalar via Chocolatey: PostgreSQL (postgresql)
+f2544b42-41a3-4e3c-b3ed-b6cf48af855e,LAB-PC03,openjdk,changed,12.61,- openjdk (exited 1) - openjdk not installed. An error occurred during installation:,E2,3,4,primeira,failed,chocolatey,Instalar via Chocolatey: OpenJDK (openjdk)
+f2544b42-41a3-4e3c-b3ed-b6cf48af855e,LAB-PC03,mysql-workbench,changed,10.36,- mysql.workbench (exited 1) - mysql.workbench not installed. An error occurred during installation:,E2,3,4,primeira,failed,chocolatey,Instalar via Chocolatey: MySQL Workbench (mysql.workbench)
+842f36ce-f085-4dd8-9657-cfb62a362b43,LAB-PC01,chocolatey,skipped,11.31,,E2,3,4,reexecucao,already_installed,exe,03. Instalar Chocolatey (gerenciador de pacotes)
+842f36ce-f085-4dd8-9657-cfb62a362b43,LAB-PC01,visual-studio-code,changed,53.92,,E2,3,4,reexecucao,installed,exe,Instalar EXE: Visual Studio Code
+842f36ce-f085-4dd8-9657-cfb62a362b43,LAB-PC01,python,skipped,17.77,,E2,3,4,reexecucao,already_installed,chocolatey,Instalar via Chocolatey: Python 3.11 (python311)
+842f36ce-f085-4dd8-9657-cfb62a362b43,LAB-PC01,git,changed,29.07,,E2,3,4,reexecucao,installed,exe,Instalar EXE: Git for Windows
+842f36ce-f085-4dd8-9657-cfb62a362b43,LAB-PC01,node-js,ok,7.68,,E2,3,4,reexecucao,installed,msi,Instalar MSI: Node.js 22 LTS
+842f36ce-f085-4dd8-9657-cfb62a362b43,LAB-PC01,7-zip,ok,10.19,,E2,3,4,reexecucao,installed,msi,Instalar MSI: 7-Zip (descompactador)
+842f36ce-f085-4dd8-9657-cfb62a362b43,LAB-PC01,google-chrome,skipped,10.96,,E2,3,4,reexecucao,already_installed,chocolatey,Instalar via Chocolatey: Google Chrome (GoogleChrome)
+842f36ce-f085-4dd8-9657-cfb62a362b43,LAB-PC01,notepad,changed,15.14,,E2,3,4,reexecucao,installed,exe,Instalar EXE: Notepad++
+842f36ce-f085-4dd8-9657-cfb62a362b43,LAB-PC01,postgresql,changed,11.42,A validação final não encontrou o executável esperado.,E2,3,4,reexecucao,failed,chocolatey,Instalar via Chocolatey: PostgreSQL (postgresql)
+842f36ce-f085-4dd8-9657-cfb62a362b43,LAB-PC01,openjdk,changed,27.46,,E2,3,4,reexecucao,installed,chocolatey,Instalar via Chocolatey: OpenJDK (openjdk)
+842f36ce-f085-4dd8-9657-cfb62a362b43,LAB-PC01,mysql-workbench,skipped,9.98,,E2,3,4,reexecucao,already_installed,chocolatey,Instalar via Chocolatey: MySQL Workbench (mysql.workbench)
+842f36ce-f085-4dd8-9657-cfb62a362b43,LAB-PC02,chocolatey,skipped,12.37,,E2,3,4,reexecucao,already_installed,exe,03. Instalar Chocolatey (gerenciador de pacotes)
+842f36ce-f085-4dd8-9657-cfb62a362b43,LAB-PC02,visual-studio-code,changed,55.21,,E2,3,4,reexecucao,installed,exe,Instalar EXE: Visual Studio Code
+842f36ce-f085-4dd8-9657-cfb62a362b43,LAB-PC02,python,changed,28.33,A validação final não encontrou o executável esperado.,E2,3,4,reexecucao,failed,chocolatey,Instalar via Chocolatey: Python 3.11 (python311)
+842f36ce-f085-4dd8-9657-cfb62a362b43,LAB-PC02,git,changed,41.31,,E2,3,4,reexecucao,installed,exe,Instalar EXE: Git for Windows
+842f36ce-f085-4dd8-9657-cfb62a362b43,LAB-PC02,node-js,ok,18.0,,E2,3,4,reexecucao,installed,msi,Instalar MSI: Node.js 22 LTS
+842f36ce-f085-4dd8-9657-cfb62a362b43,LAB-PC02,7-zip,ok,14.49,,E2,3,4,reexecucao,installed,msi,Instalar MSI: 7-Zip (descompactador)
+842f36ce-f085-4dd8-9657-cfb62a362b43,LAB-PC02,google-chrome,skipped,15.13,,E2,3,4,reexecucao,already_installed,chocolatey,Instalar via Chocolatey: Google Chrome (GoogleChrome)
+842f36ce-f085-4dd8-9657-cfb62a362b43,LAB-PC02,notepad,changed,20.52,,E2,3,4,reexecucao,installed,exe,Instalar EXE: Notepad++
+842f36ce-f085-4dd8-9657-cfb62a362b43,LAB-PC02,postgresql,changed,60.53,- postgresql18 (exited 1) - Error while running 'C:\ProgramData\chocolatey\lib\postgresql18\tools\chocolateyInstall.ps1'.,E2,3,4,reexecucao,failed,chocolatey,Instalar via Chocolatey: PostgreSQL (postgresql)
+842f36ce-f085-4dd8-9657-cfb62a362b43,LAB-PC02,openjdk,changed,18.81,- openjdk (exited 1) - openjdk not installed. An error occurred during installation:,E2,3,4,reexecucao,failed,chocolatey,Instalar via Chocolatey: OpenJDK (openjdk)
+842f36ce-f085-4dd8-9657-cfb62a362b43,LAB-PC02,mysql-workbench,changed,18.77,A validação final não encontrou o executável esperado.,E2,3,4,reexecucao,failed,chocolatey,Instalar via Chocolatey: MySQL Workbench (mysql.workbench)
+842f36ce-f085-4dd8-9657-cfb62a362b43,LAB-PC03,chocolatey,skipped,11.22,,E2,3,4,reexecucao,already_installed,exe,03. Instalar Chocolatey (gerenciador de pacotes)
+842f36ce-f085-4dd8-9657-cfb62a362b43,LAB-PC03,visual-studio-code,changed,67.65,,E2,3,4,reexecucao,installed,exe,Instalar EXE: Visual Studio Code
+842f36ce-f085-4dd8-9657-cfb62a362b43,LAB-PC03,python,changed,86.93,,E2,3,4,reexecucao,installed,chocolatey,Instalar via Chocolatey: Python 3.11 (python311)
+842f36ce-f085-4dd8-9657-cfb62a362b43,LAB-PC03,git,changed,43.16,,E2,3,4,reexecucao,installed,exe,Instalar EXE: Git for Windows
+842f36ce-f085-4dd8-9657-cfb62a362b43,LAB-PC03,node-js,ok,7.37,,E2,3,4,reexecucao,installed,msi,Instalar MSI: Node.js 22 LTS
+842f36ce-f085-4dd8-9657-cfb62a362b43,LAB-PC03,7-zip,ok,15.42,,E2,3,4,reexecucao,installed,msi,Instalar MSI: 7-Zip (descompactador)
+842f36ce-f085-4dd8-9657-cfb62a362b43,LAB-PC03,google-chrome,changed,14.71,- GoogleChrome (exited 1) - GoogleChrome not installed. An error occurred during installation:,E2,3,4,reexecucao,failed,chocolatey,Instalar via Chocolatey: Google Chrome (GoogleChrome)
+842f36ce-f085-4dd8-9657-cfb62a362b43,LAB-PC03,notepad,changed,16.1,,E2,3,4,reexecucao,installed,exe,Instalar EXE: Notepad++
+842f36ce-f085-4dd8-9657-cfb62a362b43,LAB-PC03,postgresql,changed,12.88,A validação final não encontrou o executável esperado.,E2,3,4,reexecucao,failed,chocolatey,Instalar via Chocolatey: PostgreSQL (postgresql)
+842f36ce-f085-4dd8-9657-cfb62a362b43,LAB-PC03,openjdk,changed,17.67,- openjdk (exited 1) - openjdk not installed. An error occurred during installation:,E2,3,4,reexecucao,failed,chocolatey,Instalar via Chocolatey: OpenJDK (openjdk)
+842f36ce-f085-4dd8-9657-cfb62a362b43,LAB-PC03,mysql-workbench,changed,11.29,- mysql.workbench (exited 1) - mysql.workbench not installed. An error occurred during installation:,E2,3,4,reexecucao,failed,chocolatey,Instalar via Chocolatey: MySQL Workbench (mysql.workbench)
+445912d9-7248-4cd3-8234-8c75342038b8,LAB-PC01,chocolatey,changed,31.52,,E2,3,5,primeira,installed,exe,03. Instalar Chocolatey (gerenciador de pacotes)
+445912d9-7248-4cd3-8234-8c75342038b8,LAB-PC01,visual-studio-code,changed,49.08,,E2,3,5,primeira,installed,exe,Instalar EXE: Visual Studio Code
+445912d9-7248-4cd3-8234-8c75342038b8,LAB-PC01,python,changed,82.65,,E2,3,5,primeira,installed,chocolatey,Instalar via Chocolatey: Python 3.11 (python311)
+445912d9-7248-4cd3-8234-8c75342038b8,LAB-PC01,git,changed,24.79,,E2,3,5,primeira,installed,exe,Instalar EXE: Git for Windows
+445912d9-7248-4cd3-8234-8c75342038b8,LAB-PC01,node-js,changed,15.31,,E2,3,5,primeira,installed,msi,Instalar MSI: Node.js 22 LTS
+445912d9-7248-4cd3-8234-8c75342038b8,LAB-PC01,7-zip,changed,10.86,,E2,3,5,primeira,installed,msi,Instalar MSI: 7-Zip (descompactador)
+445912d9-7248-4cd3-8234-8c75342038b8,LAB-PC01,google-chrome,changed,13.64,- GoogleChrome (exited 1) - GoogleChrome not installed. An error occurred during installation:,E2,3,5,primeira,failed,chocolatey,Instalar via Chocolatey: Google Chrome (GoogleChrome)
+445912d9-7248-4cd3-8234-8c75342038b8,LAB-PC01,notepad,changed,11.34,,E2,3,5,primeira,installed,exe,Instalar EXE: Notepad++
+445912d9-7248-4cd3-8234-8c75342038b8,LAB-PC01,postgresql,changed,9.63,A validação final não encontrou o executável esperado.,E2,3,5,primeira,failed,chocolatey,Instalar via Chocolatey: PostgreSQL (postgresql)
+445912d9-7248-4cd3-8234-8c75342038b8,LAB-PC01,openjdk,changed,27.54,,E2,3,5,primeira,installed,chocolatey,Instalar via Chocolatey: OpenJDK (openjdk)
+445912d9-7248-4cd3-8234-8c75342038b8,LAB-PC01,mysql-workbench,changed,9.6,- mysql.workbench (exited 1) - mysql.workbench not installed. An error occurred during installation:,E2,3,5,primeira,failed,chocolatey,Instalar via Chocolatey: MySQL Workbench (mysql.workbench)
+445912d9-7248-4cd3-8234-8c75342038b8,LAB-PC02,chocolatey,changed,41.65,,E2,3,5,primeira,installed,exe,03. Instalar Chocolatey (gerenciador de pacotes)
+445912d9-7248-4cd3-8234-8c75342038b8,LAB-PC02,visual-studio-code,changed,48.65,,E2,3,5,primeira,installed,exe,Instalar EXE: Visual Studio Code
+445912d9-7248-4cd3-8234-8c75342038b8,LAB-PC02,python,changed,23.01,A validação final não encontrou o executável esperado.,E2,3,5,primeira,failed,chocolatey,Instalar via Chocolatey: Python 3.11 (python311)
+445912d9-7248-4cd3-8234-8c75342038b8,LAB-PC02,git,changed,25.21,,E2,3,5,primeira,installed,exe,Instalar EXE: Git for Windows
+445912d9-7248-4cd3-8234-8c75342038b8,LAB-PC02,node-js,changed,16.26,,E2,3,5,primeira,installed,msi,Instalar MSI: Node.js 22 LTS
+445912d9-7248-4cd3-8234-8c75342038b8,LAB-PC02,7-zip,changed,13.15,,E2,3,5,primeira,installed,msi,Instalar MSI: 7-Zip (descompactador)
+445912d9-7248-4cd3-8234-8c75342038b8,LAB-PC02,google-chrome,changed,17.48,A validação final não encontrou o executável esperado.,E2,3,5,primeira,failed,chocolatey,Instalar via Chocolatey: Google Chrome (GoogleChrome)
+445912d9-7248-4cd3-8234-8c75342038b8,LAB-PC02,notepad,changed,13.2,,E2,3,5,primeira,installed,exe,Instalar EXE: Notepad++
+445912d9-7248-4cd3-8234-8c75342038b8,LAB-PC02,postgresql,changed,12.19,A validação final não encontrou o executável esperado.,E2,3,5,primeira,failed,chocolatey,Instalar via Chocolatey: PostgreSQL (postgresql)
+445912d9-7248-4cd3-8234-8c75342038b8,LAB-PC02,openjdk,changed,14.79,- openjdk (exited 1) - openjdk not installed. An error occurred during installation:,E2,3,5,primeira,failed,chocolatey,Instalar via Chocolatey: OpenJDK (openjdk)
+445912d9-7248-4cd3-8234-8c75342038b8,LAB-PC02,mysql-workbench,changed,11.63,A validação final não encontrou o executável esperado.,E2,3,5,primeira,failed,chocolatey,Instalar via Chocolatey: MySQL Workbench (mysql.workbench)
+445912d9-7248-4cd3-8234-8c75342038b8,LAB-PC03,chocolatey,changed,53.28,,E2,3,5,primeira,installed,exe,03. Instalar Chocolatey (gerenciador de pacotes)
+445912d9-7248-4cd3-8234-8c75342038b8,LAB-PC03,visual-studio-code,changed,48.9,,E2,3,5,primeira,installed,exe,Instalar EXE: Visual Studio Code
+445912d9-7248-4cd3-8234-8c75342038b8,LAB-PC03,python,changed,19.6,A validação final não encontrou o executável esperado.,E2,3,5,primeira,failed,chocolatey,Instalar via Chocolatey: Python 3.11 (python311)
+445912d9-7248-4cd3-8234-8c75342038b8,LAB-PC03,git,changed,24.18,,E2,3,5,primeira,installed,exe,Instalar EXE: Git for Windows
+445912d9-7248-4cd3-8234-8c75342038b8,LAB-PC03,node-js,changed,15.12,,E2,3,5,primeira,installed,msi,Instalar MSI: Node.js 22 LTS
+445912d9-7248-4cd3-8234-8c75342038b8,LAB-PC03,7-zip,changed,11.51,,E2,3,5,primeira,installed,msi,Instalar MSI: 7-Zip (descompactador)
+445912d9-7248-4cd3-8234-8c75342038b8,LAB-PC03,google-chrome,changed,14.02,A validação final não encontrou o executável esperado.,E2,3,5,primeira,failed,chocolatey,Instalar via Chocolatey: Google Chrome (GoogleChrome)
+445912d9-7248-4cd3-8234-8c75342038b8,LAB-PC03,notepad,changed,12.19,,E2,3,5,primeira,installed,exe,Instalar EXE: Notepad++
+445912d9-7248-4cd3-8234-8c75342038b8,LAB-PC03,postgresql,changed,10.86,A validação final não encontrou o executável esperado.,E2,3,5,primeira,failed,chocolatey,Instalar via Chocolatey: PostgreSQL (postgresql)
+445912d9-7248-4cd3-8234-8c75342038b8,LAB-PC03,openjdk,changed,12.22,- openjdk (exited 1) - openjdk not installed. An error occurred during installation:,E2,3,5,primeira,failed,chocolatey,Instalar via Chocolatey: OpenJDK (openjdk)
+445912d9-7248-4cd3-8234-8c75342038b8,LAB-PC03,mysql-workbench,changed,98.45,,E2,3,5,primeira,installed,chocolatey,Instalar via Chocolatey: MySQL Workbench (mysql.workbench)
+8ce73300-b926-472a-99da-ef82c5ab6286,LAB-PC01,chocolatey,skipped,10.78,,E2,3,5,reexecucao,already_installed,exe,03. Instalar Chocolatey (gerenciador de pacotes)
+8ce73300-b926-472a-99da-ef82c5ab6286,LAB-PC01,visual-studio-code,changed,45.07,,E2,3,5,reexecucao,installed,exe,Instalar EXE: Visual Studio Code
+8ce73300-b926-472a-99da-ef82c5ab6286,LAB-PC01,python,skipped,16.18,,E2,3,5,reexecucao,already_installed,chocolatey,Instalar via Chocolatey: Python 3.11 (python311)
+8ce73300-b926-472a-99da-ef82c5ab6286,LAB-PC01,git,changed,24.31,,E2,3,5,reexecucao,installed,exe,Instalar EXE: Git for Windows
+8ce73300-b926-472a-99da-ef82c5ab6286,LAB-PC01,node-js,ok,7.86,,E2,3,5,reexecucao,installed,msi,Instalar MSI: Node.js 22 LTS
+8ce73300-b926-472a-99da-ef82c5ab6286,LAB-PC01,7-zip,ok,10.59,,E2,3,5,reexecucao,installed,msi,Instalar MSI: 7-Zip (descompactador)
+8ce73300-b926-472a-99da-ef82c5ab6286,LAB-PC01,google-chrome,changed,19.01,- GoogleChrome (exited 1) - GoogleChrome not installed. An error occurred during installation:,E2,3,5,reexecucao,failed,chocolatey,Instalar via Chocolatey: Google Chrome (GoogleChrome)
+8ce73300-b926-472a-99da-ef82c5ab6286,LAB-PC01,notepad,changed,13.97,,E2,3,5,reexecucao,installed,exe,Instalar EXE: Notepad++
+8ce73300-b926-472a-99da-ef82c5ab6286,LAB-PC01,postgresql,changed,12.51,A validação final não encontrou o executável esperado.,E2,3,5,reexecucao,failed,chocolatey,Instalar via Chocolatey: PostgreSQL (postgresql)
+8ce73300-b926-472a-99da-ef82c5ab6286,LAB-PC01,openjdk,skipped,10.95,,E2,3,5,reexecucao,already_installed,chocolatey,Instalar via Chocolatey: OpenJDK (openjdk)
+8ce73300-b926-472a-99da-ef82c5ab6286,LAB-PC01,mysql-workbench,changed,10.52,- mysql.workbench (exited 1) - mysql.workbench not installed. An error occurred during installation:,E2,3,5,reexecucao,failed,chocolatey,Instalar via Chocolatey: MySQL Workbench (mysql.workbench)
+8ce73300-b926-472a-99da-ef82c5ab6286,LAB-PC02,chocolatey,skipped,11.68,,E2,3,5,reexecucao,already_installed,exe,03. Instalar Chocolatey (gerenciador de pacotes)
+8ce73300-b926-472a-99da-ef82c5ab6286,LAB-PC02,visual-studio-code,changed,46.95,,E2,3,5,reexecucao,installed,exe,Instalar EXE: Visual Studio Code
+8ce73300-b926-472a-99da-ef82c5ab6286,LAB-PC02,python,changed,19.52,A validação final não encontrou o executável esperado.,E2,3,5,reexecucao,failed,chocolatey,Instalar via Chocolatey: Python 3.11 (python311)
+8ce73300-b926-472a-99da-ef82c5ab6286,LAB-PC02,git,changed,27.05,,E2,3,5,reexecucao,installed,exe,Instalar EXE: Git for Windows
+8ce73300-b926-472a-99da-ef82c5ab6286,LAB-PC02,node-js,ok,11.9,,E2,3,5,reexecucao,installed,msi,Instalar MSI: Node.js 22 LTS
+8ce73300-b926-472a-99da-ef82c5ab6286,LAB-PC02,7-zip,ok,15.86,,E2,3,5,reexecucao,installed,msi,Instalar MSI: 7-Zip (descompactador)
+8ce73300-b926-472a-99da-ef82c5ab6286,LAB-PC02,google-chrome,changed,21.64,A validação final não encontrou o executável esperado.,E2,3,5,reexecucao,failed,chocolatey,Instalar via Chocolatey: Google Chrome (GoogleChrome)
+8ce73300-b926-472a-99da-ef82c5ab6286,LAB-PC02,notepad,changed,20.48,,E2,3,5,reexecucao,installed,exe,Instalar EXE: Notepad++
+8ce73300-b926-472a-99da-ef82c5ab6286,LAB-PC02,postgresql,changed,90.65,- postgresql18 (exited 1) - Error while running 'C:\ProgramData\chocolatey\lib\postgresql18\tools\chocolateyInstall.ps1'.,E2,3,5,reexecucao,failed,chocolatey,Instalar via Chocolatey: PostgreSQL (postgresql)
+8ce73300-b926-472a-99da-ef82c5ab6286,LAB-PC02,openjdk,changed,16.38,- openjdk (exited 1) - openjdk not installed. An error occurred during installation:,E2,3,5,reexecucao,failed,chocolatey,Instalar via Chocolatey: OpenJDK (openjdk)
+8ce73300-b926-472a-99da-ef82c5ab6286,LAB-PC02,mysql-workbench,changed,13.47,A validação final não encontrou o executável esperado.,E2,3,5,reexecucao,failed,chocolatey,Instalar via Chocolatey: MySQL Workbench (mysql.workbench)
+8ce73300-b926-472a-99da-ef82c5ab6286,LAB-PC03,chocolatey,skipped,10.44,,E2,3,5,reexecucao,already_installed,exe,03. Instalar Chocolatey (gerenciador de pacotes)
+8ce73300-b926-472a-99da-ef82c5ab6286,LAB-PC03,visual-studio-code,changed,44.63,,E2,3,5,reexecucao,installed,exe,Instalar EXE: Visual Studio Code
+8ce73300-b926-472a-99da-ef82c5ab6286,LAB-PC03,python,changed,16.87,- python311 (exited 1) - python311 not installed. An error occurred during installation:,E2,3,5,reexecucao,failed,chocolatey,Instalar via Chocolatey: Python 3.11 (python311)
+8ce73300-b926-472a-99da-ef82c5ab6286,LAB-PC03,git,changed,24.03,,E2,3,5,reexecucao,installed,exe,Instalar EXE: Git for Windows
+8ce73300-b926-472a-99da-ef82c5ab6286,LAB-PC03,node-js,ok,9.55,,E2,3,5,reexecucao,installed,msi,Instalar MSI: Node.js 22 LTS
+8ce73300-b926-472a-99da-ef82c5ab6286,LAB-PC03,7-zip,ok,13.37,,E2,3,5,reexecucao,installed,msi,Instalar MSI: 7-Zip (descompactador)
+8ce73300-b926-472a-99da-ef82c5ab6286,LAB-PC03,google-chrome,changed,19.98,- GoogleChrome (exited 1) - GoogleChrome not installed. An error occurred during installation:,E2,3,5,reexecucao,failed,chocolatey,Instalar via Chocolatey: Google Chrome (GoogleChrome)
+8ce73300-b926-472a-99da-ef82c5ab6286,LAB-PC03,notepad,changed,17.84,,E2,3,5,reexecucao,installed,exe,Instalar EXE: Notepad++
+8ce73300-b926-472a-99da-ef82c5ab6286,LAB-PC03,postgresql,changed,16.82,A validação final não encontrou o executável esperado.,E2,3,5,reexecucao,failed,chocolatey,Instalar via Chocolatey: PostgreSQL (postgresql)
+8ce73300-b926-472a-99da-ef82c5ab6286,LAB-PC03,openjdk,changed,29.33,,E2,3,5,reexecucao,installed,chocolatey,Instalar via Chocolatey: OpenJDK (openjdk)
+8ce73300-b926-472a-99da-ef82c5ab6286,LAB-PC03,mysql-workbench,skipped,9.91,,E2,3,5,reexecucao,already_installed,chocolatey,Instalar via Chocolatey: MySQL Workbench (mysql.workbench)

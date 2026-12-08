@@ -1,0 +1,23 @@
+run_id,host,ferramenta,status,tempo_tarefa_s,mensagem_erro,experiment,n_vms,repetition,execucao,status_validacao,metodo,task_ansible
+cac44fb6-351c-4a4c-bcab-7d3e29b45f72,LAB-PC01,chocolatey,,,A sincronização não chegou à etapa de validação para esta ferramenta.,E2,1,1,primeira,unknown,exe,03. Instalar Chocolatey (gerenciador de pacotes)
+cac44fb6-351c-4a4c-bcab-7d3e29b45f72,LAB-PC01,visual-studio-code,,,A sincronização não chegou à etapa de validação para esta ferramenta.,E2,1,1,primeira,unknown,exe,Instalar EXE: Visual Studio Code
+cac44fb6-351c-4a4c-bcab-7d3e29b45f72,LAB-PC01,python,,,A sincronização não chegou à etapa de validação para esta ferramenta.,E2,1,1,primeira,unknown,exe,Instalar EXE: Python 3.11
+cac44fb6-351c-4a4c-bcab-7d3e29b45f72,LAB-PC01,git,,,A sincronização não chegou à etapa de validação para esta ferramenta.,E2,1,1,primeira,unknown,exe,Instalar EXE: Git for Windows
+cac44fb6-351c-4a4c-bcab-7d3e29b45f72,LAB-PC01,node-js,,,A sincronização não chegou à etapa de validação para esta ferramenta.,E2,1,1,primeira,unknown,msi,Instalar MSI: Node.js 22 LTS
+cac44fb6-351c-4a4c-bcab-7d3e29b45f72,LAB-PC01,7-zip,,,A sincronização não chegou à etapa de validação para esta ferramenta.,E2,1,1,primeira,unknown,msi,Instalar MSI: 7-Zip (descompactador)
+cac44fb6-351c-4a4c-bcab-7d3e29b45f72,LAB-PC01,google-chrome,,,A sincronização não chegou à etapa de validação para esta ferramenta.,E2,1,1,primeira,unknown,chocolatey,Instalar via Chocolatey: Google Chrome (GoogleChrome)
+cac44fb6-351c-4a4c-bcab-7d3e29b45f72,LAB-PC01,notepad,,,A sincronização não chegou à etapa de validação para esta ferramenta.,E2,1,1,primeira,unknown,exe,Instalar EXE: Notepad++
+cac44fb6-351c-4a4c-bcab-7d3e29b45f72,LAB-PC01,postgresql,,,A sincronização não chegou à etapa de validação para esta ferramenta.,E2,1,1,primeira,unknown,chocolatey,Instalar via Chocolatey: PostgreSQL (postgresql)
+cac44fb6-351c-4a4c-bcab-7d3e29b45f72,LAB-PC01,openjdk,,,A sincronização não chegou à etapa de validação para esta ferramenta.,E2,1,1,primeira,unknown,chocolatey,Instalar via Chocolatey: OpenJDK (openjdk)
+cac44fb6-351c-4a4c-bcab-7d3e29b45f72,LAB-PC01,mysql-workbench,,,A sincronização não chegou à etapa de validação para esta ferramenta.,E2,1,1,primeira,unknown,chocolatey,Instalar via Chocolatey: MySQL Workbench (mysql.workbench)
+ea8b6a45-bff5-4d66-b0f6-cdc5951df5e5,LAB-PC01,chocolatey,,,A sincronização não chegou à etapa de validação para esta ferramenta.,E2,1,1,reexecucao,unknown,exe,03. Instalar Chocolatey (gerenciador de pacotes)
+ea8b6a45-bff5-4d66-b0f6-cdc5951df5e5,LAB-PC01,visual-studio-code,,,A sincronização não chegou à etapa de validação para esta ferramenta.,E2,1,1,reexecucao,unknown,exe,Instalar EXE: Visual Studio Code
+ea8b6a45-bff5-4d66-b0f6-cdc5951df5e5,LAB-PC01,python,,,A sincronização não chegou à etapa de validação para esta ferramenta.,E2,1,1,reexecucao,unknown,exe,Instalar EXE: Python 3.11
+ea8b6a45-bff5-4d66-b0f6-cdc5951df5e5,LAB-PC01,git,,,A sincronização não chegou à etapa de validação para esta ferramenta.,E2,1,1,reexecucao,unknown,exe,Instalar EXE: Git for Windows
+ea8b6a45-bff5-4d66-b0f6-cdc5951df5e5,LAB-PC01,node-js,,,A sincronização não chegou à etapa de validação para esta ferramenta.,E2,1,1,reexecucao,unknown,msi,Instalar MSI: Node.js 22 LTS
+ea8b6a45-bff5-4d66-b0f6-cdc5951df5e5,LAB-PC01,7-zip,,,A sincronização não chegou à etapa de validação para esta ferramenta.,E2,1,1,reexecucao,unknown,msi,Instalar MSI: 7-Zip (descompactador)
+ea8b6a45-bff5-4d66-b0f6-cdc5951df5e5,LAB-PC01,google-chrome,,,A sincronização não chegou à etapa de validação para esta ferramenta.,E2,1,1,reexecucao,unknown,chocolatey,Instalar via Chocolatey: Google Chrome (GoogleChrome)
+ea8b6a45-bff5-4d66-b0f6-cdc5951df5e5,LAB-PC01,notepad,,,A sincronização não chegou à etapa de validação para esta ferramenta.,E2,1,1,reexecucao,unknown,exe,Instalar EXE: Notepad++
+ea8b6a45-bff5-4d66-b0f6-cdc5951df5e5,LAB-PC01,postgresql,,,A sincronização não chegou à etapa de validação para esta ferramenta.,E2,1,1,reexecucao,unknown,chocolatey,Instalar via Chocolatey: PostgreSQL (postgresql)
+ea8b6a45-bff5-4d66-b0f6-cdc5951df5e5,LAB-PC01,openjdk,,,A sincronização não chegou à etapa de validação para esta ferramenta.,E2,1,1,reexecucao,unknown,chocolatey,Instalar via Chocolatey: OpenJDK (openjdk)
+ea8b6a45-bff5-4d66-b0f6-cdc5951df5e5,LAB-PC01,mysql-workbench,,,A sincronização não chegou à etapa de validação para esta ferramenta.,E2,1,1,reexecucao,unknown,chocolatey,Instalar via Chocolatey: MySQL Workbench (mysql.workbench)

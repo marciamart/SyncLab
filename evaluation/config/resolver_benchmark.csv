@@ -1,0 +1,35 @@
+tool_input,categoria,pacote_esperado
+Python,obvio,python|python3|python313|python312|python311|url:python.org/ftp/python
+Git,obvio,git|git.install|url:github.com/git-for-windows
+Google Chrome,obvio,googlechrome|url:dl.google.com
+Node.js,obvio,nodejs|nodejs.install|nodejs-lts|url:nodejs.org/dist
+Visual Studio Code,obvio,vscode|vscode.install|url:code.visualstudio.com
+PostgreSQL,obvio,postgresql|postgresql17|postgresql16
+7-Zip,obvio,7zip|7zip.install|url:7-zip.org
+Docker Desktop,obvio,docker-desktop|url:desktop.docker.com
+Firefox,obvio,firefox
+Wireshark,obvio,wireshark
+vscode,informal,vscode|vscode.install|url:code.visualstudio.com
+notepad++,informal,notepadplusplus|notepadplusplus.install|url:notepad-plus-plus
+pgadmin,informal,pgadmin4
+node,informal,nodejs|nodejs.install|nodejs-lts|url:nodejs.org/dist
+chrome,informal,googlechrome|url:dl.google.com
+putty,informal,putty|putty.install
+intellij community,informal,intellijidea-community|url:download.jetbrains.com/idea/ideaIC
+virtual box,informal,virtualbox
+mysql workbench,informal,mysql.workbench
+eclipse java,informal,eclipse|eclipse-java-oxygen
+Java,ambiguo,openjdk|temurin|temurin17|temurin21|microsoft-openjdk|oracle17jdk|jdk8|javaruntime|jre8
+VS,ambiguo,visualstudio2022community|vscode|vscode.install|url:code.visualstudio.com
+SQL,ambiguo,mysql|postgresql|sql-server-express|sqlite|ssms|mysql.workbench
+Office,ambiguo,libreoffice-fresh|libreoffice-still|onlyoffice|office365business
+Python IDE,ambiguo,pycharm-community|spyder|thonny|vscode
+Compilador C,ambiguo,mingw|msys2|llvm|visualstudio2022buildtools|codeblocks
+Banco de dados,ambiguo,postgresql|mysql|mariadb|sqlite|dbeaver
+SuperCompilador Quantico 3000,inexistente,NONE
+FluxoLab Studio Pro,inexistente,NONE
+zxqv-ide,inexistente,NONE
+Hiperfax Desenvolvedor 2024,inexistente,NONE
+labsync-editor-ultra,inexistente,NONE
+QuantumNotepad X9,inexistente,NONE
+Ferramenta Imaginaria UFC,inexistente,NONE

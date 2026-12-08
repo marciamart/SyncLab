@@ -1,0 +1,15 @@
+{
+  "_comentario": "Ferramentas do E2 (sincronizacao). PROPOSTA - a autora define a lista final. 'raw_input' e o que se digita no painel (resolvedor); 'aceitar' sao os nomes/package_name que identificam a ferramenta ja cadastrada no playbook (o catalogo interno instala varias por EXE/MSI com nomes proprios, ex.: python311, nodejs22, notepadpp).",
+  "ferramentas": [
+    {"raw_input": "Visual Studio Code", "aceitar": ["vscode", "vscode.install", "visual-studio-code"]},
+    {"raw_input": "Python",             "aceitar": ["python311", "python", "python3", "python312", "python313"]},
+    {"raw_input": "Git",                "aceitar": ["git", "git.install"]},
+    {"raw_input": "Node.js",            "aceitar": ["nodejs22", "nodejs", "nodejs-lts", "nodejs.install", "node-js"]},
+    {"raw_input": "7-Zip",              "aceitar": ["7zip", "7zip.install", "7-zip"]},
+    {"raw_input": "Google Chrome",      "aceitar": ["googlechrome", "google-chrome"]},
+    {"raw_input": "Notepad++",          "aceitar": ["notepadpp", "notepadplusplus", "notepadplusplus.install", "notepad"]},
+    {"raw_input": "PostgreSQL",         "aceitar": ["postgresql", "postgresql16", "postgresql17"]},
+    {"raw_input": "OpenJDK",            "aceitar": ["openjdk", "temurin", "temurin21", "microsoft-openjdk"]},
+    {"raw_input": "MySQL Workbench",    "aceitar": ["mysql-workbench", "mysql.workbench"]}
+  ]
+}

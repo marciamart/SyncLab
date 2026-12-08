@@ -1,0 +1,23 @@
+run_id,host,ferramenta,status,tempo_tarefa_s,mensagem_erro,experiment,n_vms,repetition,execucao,status_validacao,metodo,task_ansible
+415bdcf7-4dfb-499b-b9fc-1d6ad39c31de,LAB-PC01,chocolatey,changed,27.35,A sincronização não chegou à etapa de validação para esta ferramenta.,E2,1,1,primeira,unknown,exe,03. Instalar Chocolatey (gerenciador de pacotes)
+415bdcf7-4dfb-499b-b9fc-1d6ad39c31de,LAB-PC01,visual-studio-code,ok,10.71,A sincronização não chegou à etapa de validação para esta ferramenta.,E2,1,1,primeira,unknown,exe,Instalar EXE: Visual Studio Code
+415bdcf7-4dfb-499b-b9fc-1d6ad39c31de,LAB-PC01,python,changed,43.49,A sincronização não chegou à etapa de validação para esta ferramenta.,E2,1,1,primeira,unknown,exe,Instalar EXE: Python 3.11
+415bdcf7-4dfb-499b-b9fc-1d6ad39c31de,LAB-PC01,git,changed,23.08,A sincronização não chegou à etapa de validação para esta ferramenta.,E2,1,1,primeira,unknown,exe,Instalar EXE: Git for Windows
+415bdcf7-4dfb-499b-b9fc-1d6ad39c31de,LAB-PC01,node-js,changed,13.13,A sincronização não chegou à etapa de validação para esta ferramenta.,E2,1,1,primeira,unknown,msi,Instalar MSI: Node.js 22 LTS
+415bdcf7-4dfb-499b-b9fc-1d6ad39c31de,LAB-PC01,7-zip,changed,11.84,A sincronização não chegou à etapa de validação para esta ferramenta.,E2,1,1,primeira,unknown,msi,Instalar MSI: 7-Zip (descompactador)
+415bdcf7-4dfb-499b-b9fc-1d6ad39c31de,LAB-PC01,google-chrome,changed,62.09,A sincronização não chegou à etapa de validação para esta ferramenta.,E2,1,1,primeira,unknown,chocolatey,Instalar via Chocolatey: Google Chrome (GoogleChrome)
+415bdcf7-4dfb-499b-b9fc-1d6ad39c31de,LAB-PC01,notepad,changed,12.7,A sincronização não chegou à etapa de validação para esta ferramenta.,E2,1,1,primeira,unknown,exe,Instalar EXE: Notepad++
+415bdcf7-4dfb-499b-b9fc-1d6ad39c31de,LAB-PC01,postgresql,changed,65.68,A sincronização não chegou à etapa de validação para esta ferramenta.,E2,1,1,primeira,unknown,chocolatey,Instalar via Chocolatey: PostgreSQL (postgresql)
+415bdcf7-4dfb-499b-b9fc-1d6ad39c31de,LAB-PC01,openjdk,changed,26.84,A sincronização não chegou à etapa de validação para esta ferramenta.,E2,1,1,primeira,unknown,chocolatey,Instalar via Chocolatey: OpenJDK (openjdk)
+415bdcf7-4dfb-499b-b9fc-1d6ad39c31de,LAB-PC01,mysql-workbench,changed,89.69,A sincronização não chegou à etapa de validação para esta ferramenta.,E2,1,1,primeira,unknown,chocolatey,Instalar via Chocolatey: MySQL Workbench (mysql.workbench)
+00b21e05-10bf-4d9d-83f1-ee50fb7f1b28,LAB-PC01,chocolatey,skipped,15.93,A sincronização não chegou à etapa de validação para esta ferramenta.,E2,1,1,reexecucao,unknown,exe,03. Instalar Chocolatey (gerenciador de pacotes)
+00b21e05-10bf-4d9d-83f1-ee50fb7f1b28,LAB-PC01,visual-studio-code,ok,9.28,A sincronização não chegou à etapa de validação para esta ferramenta.,E2,1,1,reexecucao,unknown,exe,Instalar EXE: Visual Studio Code
+00b21e05-10bf-4d9d-83f1-ee50fb7f1b28,LAB-PC01,python,changed,12.02,A sincronização não chegou à etapa de validação para esta ferramenta.,E2,1,1,reexecucao,unknown,exe,Instalar EXE: Python 3.11
+00b21e05-10bf-4d9d-83f1-ee50fb7f1b28,LAB-PC01,git,changed,22.31,A sincronização não chegou à etapa de validação para esta ferramenta.,E2,1,1,reexecucao,unknown,exe,Instalar EXE: Git for Windows
+00b21e05-10bf-4d9d-83f1-ee50fb7f1b28,LAB-PC01,node-js,ok,6.52,A sincronização não chegou à etapa de validação para esta ferramenta.,E2,1,1,reexecucao,unknown,msi,Instalar MSI: Node.js 22 LTS
+00b21e05-10bf-4d9d-83f1-ee50fb7f1b28,LAB-PC01,7-zip,ok,8.49,A sincronização não chegou à etapa de validação para esta ferramenta.,E2,1,1,reexecucao,unknown,msi,Instalar MSI: 7-Zip (descompactador)
+00b21e05-10bf-4d9d-83f1-ee50fb7f1b28,LAB-PC01,google-chrome,skipped,8.69,A sincronização não chegou à etapa de validação para esta ferramenta.,E2,1,1,reexecucao,unknown,chocolatey,Instalar via Chocolatey: Google Chrome (GoogleChrome)
+00b21e05-10bf-4d9d-83f1-ee50fb7f1b28,LAB-PC01,notepad,changed,11.3,A sincronização não chegou à etapa de validação para esta ferramenta.,E2,1,1,reexecucao,unknown,exe,Instalar EXE: Notepad++
+00b21e05-10bf-4d9d-83f1-ee50fb7f1b28,LAB-PC01,postgresql,changed,27.67,A sincronização não chegou à etapa de validação para esta ferramenta.,E2,1,1,reexecucao,unknown,chocolatey,Instalar via Chocolatey: PostgreSQL (postgresql)
+00b21e05-10bf-4d9d-83f1-ee50fb7f1b28,LAB-PC01,openjdk,skipped,8.01,A sincronização não chegou à etapa de validação para esta ferramenta.,E2,1,1,reexecucao,unknown,chocolatey,Instalar via Chocolatey: OpenJDK (openjdk)
+00b21e05-10bf-4d9d-83f1-ee50fb7f1b28,LAB-PC01,mysql-workbench,skipped,8.31,A sincronização não chegou à etapa de validação para esta ferramenta.,E2,1,1,reexecucao,unknown,chocolatey,Instalar via Chocolatey: MySQL Workbench (mysql.workbench)

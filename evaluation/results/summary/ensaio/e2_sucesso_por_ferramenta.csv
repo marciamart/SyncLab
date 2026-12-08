@@ -1,0 +1,12 @@
+ferramenta,tentativas,sucessos,tempo_medio_s,tempo_dp_s,taxa_sucesso
+7-zip,1,1,10.46,,1.0
+chocolatey,1,1,28.19,,1.0
+git,1,1,21.59,,1.0
+google-chrome,1,1,52.47,,1.0
+mysql-workbench,1,1,92.85,,1.0
+node-js,1,1,13.26,,1.0
+notepad,1,1,11.29,,1.0
+openjdk,1,1,24.34,,1.0
+postgresql,1,0,46.66,,0.0
+python,1,1,77.5,,1.0
+visual-studio-code,1,1,48.55,,1.0
